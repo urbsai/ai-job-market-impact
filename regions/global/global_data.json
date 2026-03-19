@@ -1,0 +1,7198 @@
+[
+  {
+    "country_name": "China",
+    "iso3": "CHN",
+    "total_employed_thousands": 738287.4,
+    "avg_exposure": 4.6,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 13751.0,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 74757.1,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 68975.3,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 29277.8,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 134508.7,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 112709.8,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 66975.4,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 12541,
+    "services_pct_gdp": 54.6,
+    "estimated_at_risk_workers": 81615432,
+    "estimated_gdp_at_risk_usd": 1023539138540
+  },
+  {
+    "country_name": "India",
+    "iso3": "IND",
+    "total_employed_thousands": 583107.0,
+    "avg_exposure": 4.2,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 10989.0,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 36988.5,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 27022.4,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 9779.4,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 79505.2,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 95285.0,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 54498.2,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 2530,
+    "services_pct_gdp": 49.5,
+    "estimated_at_risk_workers": 32738165,
+    "estimated_gdp_at_risk_usd": 82827558575
+  },
+  {
+    "country_name": "United States of America",
+    "iso3": "USA",
+    "total_employed_thousands": 169754.8,
+    "avg_exposure": 5.7,
+    "has_dedicated_dataset": true,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 15547.4,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 39564.7,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 30064.6,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 18936.4,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 26736.3,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 10924.6,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 8804.8,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 82035,
+    "services_pct_gdp": 77.6,
+    "estimated_at_risk_workers": 43973746,
+    "estimated_gdp_at_risk_usd": 3607386290901
+  },
+  {
+    "country_name": "Indonesia",
+    "iso3": "IDN",
+    "total_employed_thousands": 140099.6,
+    "avg_exposure": 4.6,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 2131.9,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 12399.6,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 7785.4,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 5780.3,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 31792.1,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 19553.5,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 11889.0,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 4876,
+    "services_pct_gdp": 42.9,
+    "estimated_at_risk_workers": 12950428,
+    "estimated_gdp_at_risk_usd": 63146286597
+  },
+  {
+    "country_name": "Nigeria",
+    "iso3": "NGA",
+    "total_employed_thousands": 110260.7,
+    "avg_exposure": 4.6,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 989.4,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 10189.2,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 4163.7,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 1498.3,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 31453.5,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 7944.8,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 4684.3,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 2139,
+    "services_pct_gdp": 51.7,
+    "estimated_at_risk_workers": 6466902,
+    "estimated_gdp_at_risk_usd": 13832704372
+  },
+  {
+    "country_name": "Brazil",
+    "iso3": "BRA",
+    "total_employed_thousands": 100766.8,
+    "avg_exposure": 5.2,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 5474.1,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 14233.0,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 13161.7,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 8403.9,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 20810.5,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 10764.9,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 7519.5,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 10378,
+    "services_pct_gdp": 59.2,
+    "estimated_at_risk_workers": 18380651,
+    "estimated_gdp_at_risk_usd": 190754397630
+  },
+  {
+    "country_name": "Pakistan",
+    "iso3": "PAK",
+    "total_employed_thousands": 79125.2,
+    "avg_exposure": 4.3,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 1367.5,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 6297.0,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 3747.0,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 1662.2,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 9779.6,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 14497.7,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 7482.0,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 1360,
+    "services_pct_gdp": 51.0,
+    "estimated_at_risk_workers": 5218020,
+    "estimated_gdp_at_risk_usd": 7096506536
+  },
+  {
+    "country_name": "Russian Federation",
+    "iso3": "RUS",
+    "total_employed_thousands": 72223.0,
+    "avg_exposure": 5.3,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 2907.6,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 16022.9,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 8886.3,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 4041.5,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 11455.7,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 7380.2,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 5682.6,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 14159,
+    "services_pct_gdp": 56.7,
+    "estimated_at_risk_workers": 12821517,
+    "estimated_gdp_at_risk_usd": 181539861071
+  },
+  {
+    "country_name": "Bangladesh",
+    "iso3": "BGD",
+    "total_employed_thousands": 71245.1,
+    "avg_exposure": 4.2,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 1048.1,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 4026.4,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 3088.4,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 1371.5,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 7966.5,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 11064.3,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 5770.8,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 2551,
+    "services_pct_gdp": 51.1,
+    "estimated_at_risk_workers": 3931393,
+    "estimated_gdp_at_risk_usd": 10028982699
+  },
+  {
+    "country_name": "Japan",
+    "iso3": "JPN",
+    "total_employed_thousands": 68133.7,
+    "avg_exposure": 5.5,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 1284.2,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 14605.5,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 10855.3,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 7847.5,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 10734.5,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 5867.4,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 4607.0,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 33836,
+    "services_pct_gdp": 69.8,
+    "estimated_at_risk_workers": 16989635,
+    "estimated_gdp_at_risk_usd": 574861281418
+  },
+  {
+    "country_name": "Mexico",
+    "iso3": "MEX",
+    "total_employed_thousands": 59257.4,
+    "avg_exposure": 4.8,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 1931.2,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 6379.9,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 4761.1,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 3565.3,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 12213.0,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 8110.9,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 6093.9,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 13861,
+    "services_pct_gdp": 57.6,
+    "estimated_at_risk_workers": 7566716,
+    "estimated_gdp_at_risk_usd": 104882252043
+  },
+  {
+    "country_name": "Viet Nam",
+    "iso3": "VNM",
+    "total_employed_thousands": 55671.1,
+    "avg_exposure": 4.7,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 686.5,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 6066.3,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 3832.5,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 2016.2,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 8672.4,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 7459.4,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 4756.8,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 4323,
+    "services_pct_gdp": 42.3,
+    "estimated_at_risk_workers": 5533831,
+    "estimated_gdp_at_risk_usd": 23922750273
+  },
+  {
+    "country_name": "Ethiopia",
+    "iso3": "ETH",
+    "total_employed_thousands": 53249.9,
+    "avg_exposure": 4.6,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 274.2,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 1631.3,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 686.2,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 318.0,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 6726.3,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 1390.2,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 1016.0,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 1056,
+    "services_pct_gdp": 37.0,
+    "estimated_at_risk_workers": 1121574,
+    "estimated_gdp_at_risk_usd": 1184382432
+  },
+  {
+    "country_name": "Philippines",
+    "iso3": "PHL",
+    "total_employed_thousands": 50283.7,
+    "avg_exposure": 4.8,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 1478.3,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 6066.4,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 3629.1,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 2101.5,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 11119.0,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 6281.2,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 3884.2,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 3804,
+    "services_pct_gdp": 62.4,
+    "estimated_at_risk_workers": 5535088,
+    "estimated_gdp_at_risk_usd": 21055474786
+  },
+  {
+    "country_name": "Germany",
+    "iso3": "DEU",
+    "total_employed_thousands": 42844.5,
+    "avg_exposure": 5.5,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 3004.4,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 8758.8,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 7116.2,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 4397.3,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 6280.8,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 3756.1,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 2826.2,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 54777,
+    "services_pct_gdp": 63.6,
+    "estimated_at_risk_workers": 10130403,
+    "estimated_gdp_at_risk_usd": 554913061122
+  },
+  {
+    "country_name": "Thailand",
+    "iso3": "THA",
+    "total_employed_thousands": 40521.9,
+    "avg_exposure": 4.8,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 913.3,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 3997.0,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 2839.7,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 2145.8,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 7735.5,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 4920.8,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 3345.8,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 7195,
+    "services_pct_gdp": 58.5,
+    "estimated_at_risk_workers": 4593523,
+    "estimated_gdp_at_risk_usd": 33050397799
+  },
+  {
+    "country_name": "Congo, Democratic Republic of the",
+    "iso3": "COD",
+    "total_employed_thousands": 35870.6,
+    "avg_exposure": 4.4,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 189.1,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 2282.2,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 562.8,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 186.1,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 8024.9,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 3016.4,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 1476.4,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 660,
+    "services_pct_gdp": 45.9,
+    "estimated_at_risk_workers": 1146125,
+    "estimated_gdp_at_risk_usd": 756442827
+  },
+  {
+    "country_name": "United Kingdom of Great Britain and Northern Ireland",
+    "iso3": "GBR",
+    "total_employed_thousands": 33823.3,
+    "avg_exposure": 5.6,
+    "has_dedicated_dataset": true,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 3027.2,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 8979.4,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 5197.7,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 3277.1,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 5637.4,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 2770.7,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 2227.1,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 48866,
+    "services_pct_gdp": 72.9,
+    "estimated_at_risk_workers": 8287509,
+    "estimated_gdp_at_risk_usd": 404977404332
+  },
+  {
+    "country_name": "Türkiye",
+    "iso3": "TUR",
+    "total_employed_thousands": 33707.4,
+    "avg_exposure": 5.0,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 819.8,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 5439.5,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 3447.4,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 2255.5,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 6224.1,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 4519.6,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 3012.3,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 13375,
+    "services_pct_gdp": 54.4,
+    "estimated_at_risk_workers": 5414174,
+    "estimated_gdp_at_risk_usd": 72414581103
+  },
+  {
+    "country_name": "Egypt",
+    "iso3": "EGY",
+    "total_employed_thousands": 33152.1,
+    "avg_exposure": 5.1,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 782.5,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 4775.2,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 5148.2,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 2416.3,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 4849.9,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 4044.9,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 2870.1,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 3457,
+    "services_pct_gdp": 51.6,
+    "estimated_at_risk_workers": 6066264,
+    "estimated_gdp_at_risk_usd": 20971075725
+  },
+  {
+    "country_name": "Tanzania, United Republic of",
+    "iso3": "TZA",
+    "total_employed_thousands": 31929.8,
+    "avg_exposure": 4.3,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 217.6,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 1353.5,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 351.6,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 115.7,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 5832.4,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 2230.8,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 1274.8,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 1224,
+    "services_pct_gdp": 28.7,
+    "estimated_at_risk_workers": 692427,
+    "estimated_gdp_at_risk_usd": 847530458
+  },
+  {
+    "country_name": "France",
+    "iso3": "FRA",
+    "total_employed_thousands": 29420.7,
+    "avg_exposure": 5.5,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 2183.7,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 7336.4,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 5332.1,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 2387.4,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 4275.4,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 2813.3,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 1856.6,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 44408,
+    "services_pct_gdp": 70.6,
+    "estimated_at_risk_workers": 6929697,
+    "estimated_gdp_at_risk_usd": 307733995558
+  },
+  {
+    "country_name": "Republic of Korea",
+    "iso3": "KOR",
+    "total_employed_thousands": 28756.8,
+    "avg_exposure": 5.5,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 1269.3,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 7022.3,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 3958.5,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 3128.0,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 4779.1,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 2390.6,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 2222.8,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 32422,
+    "services_pct_gdp": 57.7,
+    "estimated_at_risk_workers": 7002413,
+    "estimated_gdp_at_risk_usd": 227032250219
+  },
+  {
+    "country_name": "Iran (Islamic Republic of)",
+    "iso3": "IRN",
+    "total_employed_thousands": 27018.1,
+    "avg_exposure": 4.9,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 631.1,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 4099.0,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 2729.6,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 1557.6,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 4803.6,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 4134.0,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 2718.6,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 5049,
+    "services_pct_gdp": 47.6,
+    "estimated_at_risk_workers": 3992324,
+    "estimated_gdp_at_risk_usd": 20157241461
+  },
+  {
+    "country_name": "Colombia",
+    "iso3": "COL",
+    "total_employed_thousands": 24030.9,
+    "avg_exposure": 5.2,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 1113.8,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 3380.9,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 3244.5,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 2106.8,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 5750.9,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 2513.6,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 1741.0,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 7001,
+    "services_pct_gdp": 56.7,
+    "estimated_at_risk_workers": 4525479,
+    "estimated_gdp_at_risk_usd": 31682878339
+  },
+  {
+    "country_name": "Italy",
+    "iso3": "ITA",
+    "total_employed_thousands": 23550.0,
+    "avg_exposure": 5.3,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 1102.7,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 5305.7,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 3854.7,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 1787.0,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 3531.7,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 2707.7,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 1674.8,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 39277,
+    "services_pct_gdp": 64.3,
+    "estimated_at_risk_workers": 5071385,
+    "estimated_gdp_at_risk_usd": 199188778800
+  },
+  {
+    "country_name": "Kenya",
+    "iso3": "KEN",
+    "total_employed_thousands": 23140.8,
+    "avg_exposure": 4.6,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 335.2,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 1913.6,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 783.8,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 362.8,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 5009.3,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 2085.5,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 1196.1,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 2142,
+    "services_pct_gdp": 55.1,
+    "estimated_at_risk_workers": 1296693,
+    "estimated_gdp_at_risk_usd": 2777516265
+  },
+  {
+    "country_name": "Myanmar",
+    "iso3": "MMR",
+    "total_employed_thousands": 22067.3,
+    "avg_exposure": 4.3,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 225.7,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 1368.8,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 625.3,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 324.3,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 2784.3,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 2890.4,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 2021.2,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 1233,
+    "services_pct_gdp": 39.7,
+    "estimated_at_risk_workers": 1019036,
+    "estimated_gdp_at_risk_usd": 1256471597
+  },
+  {
+    "country_name": "Uganda",
+    "iso3": "UGA",
+    "total_employed_thousands": 21625.1,
+    "avg_exposure": 4.2,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 177.8,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 945.5,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 400.4,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 131.3,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 3996.5,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 2159.5,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 929.9,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 1002,
+    "services_pct_gdp": 42.5,
+    "estimated_at_risk_workers": 598158,
+    "estimated_gdp_at_risk_usd": 599354633
+  },
+  {
+    "country_name": "Spain",
+    "iso3": "ESP",
+    "total_employed_thousands": 21381.0,
+    "avg_exposure": 5.3,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 857.8,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 4289.5,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 2659.9,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 2152.8,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 4476.2,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 2297.4,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 1610.9,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 33493,
+    "services_pct_gdp": 68.7,
+    "estimated_at_risk_workers": 4619430,
+    "estimated_gdp_at_risk_usd": 154718583020
+  },
+  {
+    "country_name": "Canada",
+    "iso3": "CAN",
+    "total_employed_thousands": 20816.4,
+    "avg_exposure": 5.5,
+    "has_dedicated_dataset": true,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 1619.7,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 4906.1,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 3028.2,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 2302.1,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 4044.4,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 1985.4,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 1177.5,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 53247,
+    "services_pct_gdp": 64.7,
+    "estimated_at_risk_workers": 5117492,
+    "estimated_gdp_at_risk_usd": 272491078250
+  },
+  {
+    "country_name": "Argentina",
+    "iso3": "ARG",
+    "total_employed_thousands": 20577.0,
+    "avg_exposure": 5.1,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 1012.2,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 2226.2,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 2167.1,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 2417.4,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 5367.4,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 2567.0,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 1635.5,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 14262,
+    "services_pct_gdp": 53.2,
+    "estimated_at_risk_workers": 4022708,
+    "estimated_gdp_at_risk_usd": 57371862415
+  },
+  {
+    "country_name": "Peru",
+    "iso3": "PER",
+    "total_employed_thousands": 17653.2,
+    "avg_exposure": 4.9,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 697.7,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 1848.0,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 1431.4,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 820.3,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 4058.6,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 1816.8,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 1255.2,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 7888,
+    "services_pct_gdp": 51.2,
+    "estimated_at_risk_workers": 2000968,
+    "estimated_gdp_at_risk_usd": 15783631759
+  },
+  {
+    "country_name": "Poland",
+    "iso3": "POL",
+    "total_employed_thousands": 17352.7,
+    "avg_exposure": 5.4,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 886.9,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 4327.1,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 2381.8,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 1264.7,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 2326.9,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 1808.8,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 1543.5,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 22145,
+    "services_pct_gdp": 58.2,
+    "estimated_at_risk_workers": 3628363,
+    "estimated_gdp_at_risk_usd": 80350096999
+  },
+  {
+    "country_name": "South Africa",
+    "iso3": "ZAF",
+    "total_employed_thousands": 16967.0,
+    "avg_exposure": 5.3,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 904.2,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 3052.3,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 1972.7,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 1478.2,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 3309.6,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 1485.1,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 1277.5,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 6034,
+    "services_pct_gdp": 62.7,
+    "estimated_at_risk_workers": 3266452,
+    "estimated_gdp_at_risk_usd": 19709773425
+  },
+  {
+    "country_name": "Malaysia",
+    "iso3": "MYS",
+    "total_employed_thousands": 16707.7,
+    "avg_exposure": 5.4,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 1174.3,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 2973.2,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 2547.4,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 1619.6,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 2887.9,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 1659.4,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 1167.8,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 12570,
+    "services_pct_gdp": 53.2,
+    "estimated_at_risk_workers": 3620191,
+    "estimated_gdp_at_risk_usd": 45505803407
+  },
+  {
+    "country_name": "Nepal",
+    "iso3": "NPL",
+    "total_employed_thousands": 16166.6,
+    "avg_exposure": 4.5,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 213.7,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 1221.5,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 1003.0,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 314.2,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 1803.2,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 2193.1,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 1183.0,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 1382,
+    "services_pct_gdp": 55.4,
+    "estimated_at_risk_workers": 1118109,
+    "estimated_gdp_at_risk_usd": 1545226359
+  },
+  {
+    "country_name": "Madagascar",
+    "iso3": "MDG",
+    "total_employed_thousands": 16089.8,
+    "avg_exposure": 4.0,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 78.0,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 418.8,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 201.1,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 137.6,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 1075.6,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 1428.9,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 221.2,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 509,
+    "services_pct_gdp": 48.5,
+    "estimated_at_risk_workers": 354206,
+    "estimated_gdp_at_risk_usd": 180290830
+  },
+  {
+    "country_name": "Saudi Arabia",
+    "iso3": "SAU",
+    "total_employed_thousands": 15022.9,
+    "avg_exposure": 5.0,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 694.9,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 2270.8,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 2123.0,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 736.3,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 2025.0,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 2037.4,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 985.6,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 36157,
+    "services_pct_gdp": 44.8,
+    "estimated_at_risk_workers": 2337595,
+    "estimated_gdp_at_risk_usd": 84520409322
+  },
+  {
+    "country_name": "Ukraine",
+    "iso3": "UKR",
+    "total_employed_thousands": 14810.3,
+    "avg_exposure": 5.3,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 631.5,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 2886.3,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 2010.4,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 589.1,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 1840.0,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 1215.1,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 919.3,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 5131,
+    "services_pct_gdp": 45.1,
+    "estimated_at_risk_workers": 2340027,
+    "estimated_gdp_at_risk_usd": 12006679213
+  },
+  {
+    "country_name": "Uzbekistan",
+    "iso3": "UZB",
+    "total_employed_thousands": 14081.9,
+    "avg_exposure": 5.1,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 363.5,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 2208.8,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 1268.1,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 423.5,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 2143.3,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 1133.2,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 549.8,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 2595,
+    "services_pct_gdp": 39.5,
+    "estimated_at_risk_workers": 1651664,
+    "estimated_gdp_at_risk_usd": 4286068317
+  },
+  {
+    "country_name": "Australia",
+    "iso3": "AUS",
+    "total_employed_thousands": 14065.7,
+    "avg_exposure": 5.5,
+    "has_dedicated_dataset": true,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 1618.6,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 3472.9,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 1878.4,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 1239.2,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 2332.6,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 1361.8,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 832.0,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 65058,
+    "services_pct_gdp": 63.6,
+    "estimated_at_risk_workers": 3122530,
+    "estimated_gdp_at_risk_usd": 203145527919
+  },
+  {
+    "country_name": "Angola",
+    "iso3": "AGO",
+    "total_employed_thousands": 13573.9,
+    "avg_exposure": 4.5,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 165.3,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 645.0,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 370.9,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 103.1,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 3216.2,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 810.3,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 533.6,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 2916,
+    "services_pct_gdp": 41.8,
+    "estimated_at_risk_workers": 461988,
+    "estimated_gdp_at_risk_usd": 1347156218
+  },
+  {
+    "country_name": "Mozambique",
+    "iso3": "MOZ",
+    "total_employed_thousands": 12890.1,
+    "avg_exposure": 4.3,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 67.5,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 410.1,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 103.6,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 78.5,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 3177.5,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 800.3,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 517.2,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 579,
+    "services_pct_gdp": 39.1,
+    "estimated_at_risk_workers": 252032,
+    "estimated_gdp_at_risk_usd": 145926412
+  },
+  {
+    "country_name": "Algeria",
+    "iso3": "DZA",
+    "total_employed_thousands": 12346.0,
+    "avg_exposure": 4.9,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 251.8,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 1765.1,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 1087.6,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 670.1,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 1690.0,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 1718.9,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 900.8,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 5370,
+    "services_pct_gdp": 45.5,
+    "estimated_at_risk_workers": 1682237,
+    "estimated_gdp_at_risk_usd": 9033611694
+  },
+  {
+    "country_name": "Taiwan, China",
+    "iso3": "TWN",
+    "total_employed_thousands": 11693.8,
+    "avg_exposure": 5.5,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 556.9,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 2479.9,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 2272.8,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 1569.8,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 2193.7,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 1178.0,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 870.5,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 32756,
+    "services_pct_gdp": 62.0,
+    "estimated_at_risk_workers": 3299659,
+    "estimated_gdp_at_risk_usd": 108083639807
+  },
+  {
+    "country_name": "Morocco",
+    "iso3": "MAR",
+    "total_employed_thousands": 11359.5,
+    "avg_exposure": 4.1,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 173.2,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 758.4,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 358.8,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 334.7,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 2289.2,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 2575.1,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 495.6,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 3814,
+    "services_pct_gdp": 53.7,
+    "estimated_at_risk_workers": 724730,
+    "estimated_gdp_at_risk_usd": 2764118929
+  },
+  {
+    "country_name": "Venezuela (Bolivarian Republic of)",
+    "iso3": "VEN",
+    "total_employed_thousands": 10766.2,
+    "avg_exposure": 5.0,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 296.0,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 1575.0,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 1284.1,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 736.9,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 2805.7,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 1296.2,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 801.6,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 3659,
+    "estimated_at_risk_workers": 1769670,
+    "estimated_gdp_at_risk_usd": 6475221413
+  },
+  {
+    "country_name": "Iraq",
+    "iso3": "IRQ",
+    "total_employed_thousands": 10530.8,
+    "avg_exposure": 4.9,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 141.1,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 1707.8,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 906.9,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 428.3,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 2065.2,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 1396.5,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 739.9,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 5965,
+    "services_pct_gdp": 43.7,
+    "estimated_at_risk_workers": 1347482,
+    "estimated_gdp_at_risk_usd": 8037731480
+  },
+  {
+    "country_name": "Sudan",
+    "iso3": "SDN",
+    "total_employed_thousands": 9988.5,
+    "avg_exposure": 4.7,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 183.1,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 1244.4,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 274.4,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 291.6,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 2044.5,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 1223.7,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 607.0,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 797,
+    "services_pct_gdp": 41.4,
+    "estimated_at_risk_workers": 801644,
+    "estimated_gdp_at_risk_usd": 638909967
+  },
+  {
+    "country_name": "Netherlands",
+    "iso3": "NLD",
+    "total_employed_thousands": 9610.9,
+    "avg_exposure": 5.8,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 548.8,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 3067.2,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 1758.5,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 900.2,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 1538.5,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 537.6,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 409.7,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 63516,
+    "services_pct_gdp": 70.1,
+    "estimated_at_risk_workers": 2604663,
+    "estimated_gdp_at_risk_usd": 165437750105
+  },
+  {
+    "country_name": "Côte d'Ivoire",
+    "iso3": "CIV",
+    "total_employed_thousands": 9529.9,
+    "avg_exposure": 4.4,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 40.6,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 462.5,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 84.0,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 213.4,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 3073.8,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 737.4,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 594.8,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 2592,
+    "services_pct_gdp": 52.3,
+    "estimated_at_risk_workers": 395531,
+    "estimated_gdp_at_risk_usd": 1025217409
+  },
+  {
+    "country_name": "Chile",
+    "iso3": "CHL",
+    "total_employed_thousands": 9428.3,
+    "avg_exposure": 5.1,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 545.3,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 1437.6,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 915.2,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 643.9,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 1918.3,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 1109.0,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 777.4,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 17093,
+    "services_pct_gdp": 55.3,
+    "estimated_at_risk_workers": 1480393,
+    "estimated_gdp_at_risk_usd": 25304365950
+  },
+  {
+    "country_name": "Cambodia",
+    "iso3": "KHM",
+    "total_employed_thousands": 9247.4,
+    "avg_exposure": 4.3,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 84.1,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 373.1,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 373.1,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 184.8,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 1718.1,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 1045.2,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 728.6,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 2022,
+    "services_pct_gdp": 32.2,
+    "estimated_at_risk_workers": 457936,
+    "estimated_gdp_at_risk_usd": 925946087
+  },
+  {
+    "country_name": "Kazakhstan",
+    "iso3": "KAZ",
+    "total_employed_thousands": 9206.4,
+    "avg_exposure": 5.3,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 276.7,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 1676.4,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 975.4,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 391.5,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 1395.1,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 705.6,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 536.4,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 13587,
+    "services_pct_gdp": 55.4,
+    "estimated_at_risk_workers": 1328988,
+    "estimated_gdp_at_risk_usd": 18056966325
+  },
+  {
+    "country_name": "Ghana",
+    "iso3": "GHA",
+    "total_employed_thousands": 9206.1,
+    "avg_exposure": 4.4,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 103.8,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 688.0,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 286.6,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 145.2,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 2923.2,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 1053.2,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 578.8,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 2384,
+    "services_pct_gdp": 43.1,
+    "estimated_at_risk_workers": 482948,
+    "estimated_gdp_at_risk_usd": 1151347624
+  },
+  {
+    "country_name": "Sri Lanka",
+    "iso3": "LKA",
+    "total_employed_thousands": 8662.8,
+    "avg_exposure": 4.6,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 229.9,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 758.7,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 595.2,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 357.4,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 1384.7,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 1288.8,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 815.0,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 3799,
+    "services_pct_gdp": 59.8,
+    "estimated_at_risk_workers": 845240,
+    "estimated_gdp_at_risk_usd": 3211067902
+  },
+  {
+    "country_name": "Burkina Faso",
+    "iso3": "BFA",
+    "total_employed_thousands": 8483.6,
+    "avg_exposure": 4.3,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 28.3,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 433.3,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 41.2,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 115.1,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 2066.2,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 659.4,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 336.7,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 873,
+    "services_pct_gdp": 47.6,
+    "estimated_at_risk_workers": 270233,
+    "estimated_gdp_at_risk_usd": 235913778
+  },
+  {
+    "country_name": "Ecuador",
+    "iso3": "ECU",
+    "total_employed_thousands": 8282.8,
+    "avg_exposure": 4.7,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 263.3,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 887.6,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 708.5,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 329.4,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 1965.9,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 1162.2,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 798.2,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 6738,
+    "services_pct_gdp": 58.6,
+    "estimated_at_risk_workers": 905156,
+    "estimated_gdp_at_risk_usd": 6098941626
+  },
+  {
+    "country_name": "Afghanistan",
+    "iso3": "AFG",
+    "total_employed_thousands": 7893.6,
+    "avg_exposure": 4.2,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 148.2,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 451.7,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 113.8,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 8.0,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 832.0,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 785.9,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 385.5,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 414,
+    "services_pct_gdp": 46.4,
+    "estimated_at_risk_workers": 199007,
+    "estimated_gdp_at_risk_usd": 82388853
+  },
+  {
+    "country_name": "Romania",
+    "iso3": "ROU",
+    "total_employed_thousands": 7784.3,
+    "avg_exposure": 5.4,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 306.9,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 1357.3,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 693.7,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 345.0,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 666.0,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 601.0,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 455.9,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 18244,
+    "services_pct_gdp": 60.9,
+    "estimated_at_risk_workers": 1064344,
+    "estimated_gdp_at_risk_usd": 19417886569
+  },
+  {
+    "country_name": "Cameroon",
+    "iso3": "CMR",
+    "total_employed_thousands": 7783.7,
+    "avg_exposure": 4.4,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 103.6,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 546.0,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 191.5,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 124.1,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 2499.2,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 828.4,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 487.7,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 1720,
+    "services_pct_gdp": 50.9,
+    "estimated_at_risk_workers": 377280,
+    "estimated_gdp_at_risk_usd": 648921009
+  },
+  {
+    "country_name": "Guatemala",
+    "iso3": "GTM",
+    "total_employed_thousands": 7321.9,
+    "avg_exposure": 4.5,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 194.6,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 606.7,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 449.0,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 229.5,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 1701.8,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 1106.4,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 697.2,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 5758,
+    "services_pct_gdp": 61.4,
+    "estimated_at_risk_workers": 608463,
+    "estimated_gdp_at_risk_usd": 3503529329
+  },
+  {
+    "country_name": "United Arab Emirates",
+    "iso3": "ARE",
+    "total_employed_thousands": 7103.4,
+    "avg_exposure": 4.9,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 574.5,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 975.5,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 844.6,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 428.2,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 1019.3,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 1286.1,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 721.7,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 49851,
+    "services_pct_gdp": 53.8,
+    "estimated_at_risk_workers": 1088228,
+    "estimated_gdp_at_risk_usd": 54249274550
+  },
+  {
+    "country_name": "Niger",
+    "iso3": "NER",
+    "total_employed_thousands": 7068.1,
+    "avg_exposure": 4.3,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 13.8,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 229.4,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 28.1,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 64.9,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 1478.5,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 343.5,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 195.9,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 638,
+    "services_pct_gdp": 46.5,
+    "estimated_at_risk_workers": 149631,
+    "estimated_gdp_at_risk_usd": 95464292
+  },
+  {
+    "country_name": "Malawi",
+    "iso3": "MWI",
+    "total_employed_thousands": 6854.4,
+    "avg_exposure": 4.4,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 28.1,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 246.1,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 96.7,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 26.7,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 1184.2,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 274.5,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 166.6,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 474,
+    "services_pct_gdp": 48.7,
+    "estimated_at_risk_workers": 145109,
+    "estimated_gdp_at_risk_usd": 68781573
+  },
+  {
+    "country_name": "Bolivia (Plurinational State of)",
+    "iso3": "BOL",
+    "total_employed_thousands": 6002.9,
+    "avg_exposure": 4.7,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 207.5,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 544.7,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 442.7,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 200.7,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 1590.3,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 652.3,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 436.2,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 4275,
+    "services_pct_gdp": 53.8,
+    "estimated_at_risk_workers": 557298,
+    "estimated_gdp_at_risk_usd": 2382448343
+  },
+  {
+    "country_name": "Zimbabwe",
+    "iso3": "ZWE",
+    "total_employed_thousands": 5766.4,
+    "avg_exposure": 4.5,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 55.1,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 424.7,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 141.7,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 66.3,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 905.4,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 540.8,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 318.8,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 2195,
+    "services_pct_gdp": 49.6,
+    "estimated_at_risk_workers": 260234,
+    "estimated_gdp_at_risk_usd": 571212910
+  },
+  {
+    "country_name": "Burundi",
+    "iso3": "BDI",
+    "total_employed_thousands": 5610.6,
+    "avg_exposure": 4.3,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 14.1,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 244.3,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 60.3,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 7.0,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 645.9,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 309.1,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 170.4,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 251,
+    "services_pct_gdp": 43.6,
+    "estimated_at_risk_workers": 109789,
+    "estimated_gdp_at_risk_usd": 27557114
+  },
+  {
+    "country_name": "Syrian Arab Republic",
+    "iso3": "SYR",
+    "total_employed_thousands": 5601.1,
+    "avg_exposure": 4.5,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 16.0,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 715.7,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 317.0,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 356.2,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 775.4,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 1317.1,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 518.7,
+        "exposure": 4.1
+      }
+    }
+  },
+  {
+    "country_name": "Yemen",
+    "iso3": "YEM",
+    "total_employed_thousands": 5541.6,
+    "avg_exposure": 4.2,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 38.3,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 348.9,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 129.6,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 98.9,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 721.7,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 770.0,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 320.1,
+        "exposure": 4.1
+      }
+    }
+  },
+  {
+    "country_name": "Zambia",
+    "iso3": "ZMB",
+    "total_employed_thousands": 5429.2,
+    "avg_exposure": 4.5,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 60.8,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 290.6,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 117.6,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 48.9,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 1261.7,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 364.4,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 188.5,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 1331,
+    "services_pct_gdp": 56.8,
+    "estimated_at_risk_workers": 190131,
+    "estimated_gdp_at_risk_usd": 253064363
+  },
+  {
+    "country_name": "Rwanda",
+    "iso3": "RWA",
+    "total_employed_thousands": 5427.1,
+    "avg_exposure": 4.5,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 24.9,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 267.9,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 85.3,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 26.6,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 747.3,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 285.5,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 127.8,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 1027,
+    "services_pct_gdp": 45.7,
+    "estimated_at_risk_workers": 147245,
+    "estimated_gdp_at_risk_usd": 151220475
+  },
+  {
+    "country_name": "Azerbaijan",
+    "iso3": "AZE",
+    "total_employed_thousands": 5238.8,
+    "avg_exposure": 5.1,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 71.8,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 673.4,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 473.1,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 187.8,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 690.3,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 426.7,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 253.7,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 7133,
+    "services_pct_gdp": 39.8,
+    "estimated_at_risk_workers": 597983,
+    "estimated_gdp_at_risk_usd": 4265416258
+  },
+  {
+    "country_name": "Sweden",
+    "iso3": "SWE",
+    "total_employed_thousands": 5221.4,
+    "avg_exposure": 5.6,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 330.5,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 1752.7,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 959.8,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 306.8,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 849.3,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 431.6,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 278.4,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 54950,
+    "services_pct_gdp": 65.5,
+    "estimated_at_risk_workers": 1262159,
+    "estimated_gdp_at_risk_usd": 69355636526
+  },
+  {
+    "country_name": "Belgium",
+    "iso3": "BEL",
+    "total_employed_thousands": 5118.4,
+    "avg_exposure": 5.6,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 433.1,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 1379.8,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 825.6,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 484.7,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 719.6,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 463.6,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 277.4,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 55291,
+    "services_pct_gdp": 70.3,
+    "estimated_at_risk_workers": 1265735,
+    "estimated_gdp_at_risk_usd": 69983774449
+  },
+  {
+    "country_name": "Czechia",
+    "iso3": "CZE",
+    "total_employed_thousands": 5097.1,
+    "avg_exposure": 5.1,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 272.6,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 1079.6,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 763.5,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 360.7,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 713.5,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 851.3,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 507.5,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 31762,
+    "services_pct_gdp": 59.7,
+    "estimated_at_risk_workers": 1020385,
+    "estimated_gdp_at_risk_usd": 32409478506
+  },
+  {
+    "country_name": "Portugal",
+    "iso3": "PRT",
+    "total_employed_thousands": 5073.2,
+    "avg_exposure": 5.5,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 259.8,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 1415.3,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 697.4,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 468.2,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 866.1,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 527.3,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 334.8,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 27635,
+    "services_pct_gdp": 66.3,
+    "estimated_at_risk_workers": 1207559,
+    "estimated_gdp_at_risk_usd": 33370896811
+  },
+  {
+    "country_name": "Mali",
+    "iso3": "MLI",
+    "total_employed_thousands": 4979.2,
+    "avg_exposure": 4.3,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 30.1,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 267.7,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 45.7,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 67.8,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 1666.0,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 461.4,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 236.8,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 1044,
+    "services_pct_gdp": 35.9,
+    "estimated_at_risk_workers": 172013,
+    "estimated_gdp_at_risk_usd": 179581167
+  },
+  {
+    "country_name": "Dominican Republic",
+    "iso3": "DOM",
+    "total_employed_thousands": 4869.7,
+    "avg_exposure": 4.9,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 141.1,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 508.6,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 478.1,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 275.1,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 1150.2,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 558.6,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 400.0,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 10630,
+    "services_pct_gdp": 59.6,
+    "estimated_at_risk_workers": 634824,
+    "estimated_gdp_at_risk_usd": 6748182694
+  },
+  {
+    "country_name": "Switzerland",
+    "iso3": "CHE",
+    "total_employed_thousands": 4800.5,
+    "avg_exposure": 5.7,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 363.9,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 1517.5,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 1075.4,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 397.2,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 594.1,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 400.0,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 178.1,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 99994,
+    "services_pct_gdp": 72.3,
+    "estimated_at_risk_workers": 1325378,
+    "estimated_gdp_at_risk_usd": 132529814766
+  },
+  {
+    "country_name": "Cuba",
+    "iso3": "CUB",
+    "total_employed_thousands": 4754.4,
+    "avg_exposure": 5.3,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 102.7,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 1262.3,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 786.7,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 217.8,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 742.7,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 517.8,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 288.6,
+        "exposure": 4.1
+      }
+    },
+    "services_pct_gdp": 73.2
+  },
+  {
+    "country_name": "Guinea",
+    "iso3": "GIN",
+    "total_employed_thousands": 4735.2,
+    "avg_exposure": 4.3,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 19.5,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 250.3,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 63.4,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 29.8,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 1297.3,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 408.1,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 271.0,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 1555,
+    "services_pct_gdp": 37.2,
+    "estimated_at_risk_workers": 135783,
+    "estimated_gdp_at_risk_usd": 211142601
+  },
+  {
+    "country_name": "Hungary",
+    "iso3": "HUN",
+    "total_employed_thousands": 4720.4,
+    "avg_exposure": 5.3,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 267.1,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 995.1,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 539.2,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 325.8,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 600.6,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 476.1,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 402.3,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 22231,
+    "services_pct_gdp": 58.3,
+    "estimated_at_risk_workers": 865840,
+    "estimated_gdp_at_risk_usd": 19248478350
+  },
+  {
+    "country_name": "Benin",
+    "iso3": "BEN",
+    "total_employed_thousands": 4609.3,
+    "avg_exposure": 4.3,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 23.8,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 201.1,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 89.3,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 53.1,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 1735.8,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 372.7,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 294.1,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 1394,
+    "services_pct_gdp": 47.7,
+    "estimated_at_risk_workers": 154107,
+    "estimated_gdp_at_risk_usd": 214825736
+  },
+  {
+    "country_name": "Austria",
+    "iso3": "AUT",
+    "total_employed_thousands": 4487.4,
+    "avg_exposure": 5.4,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 231.5,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 1023.6,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 808.3,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 428.5,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 784.1,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 505.9,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 237.6,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 56580,
+    "services_pct_gdp": 62.6,
+    "estimated_at_risk_workers": 1088855,
+    "estimated_gdp_at_risk_usd": 61607394539
+  },
+  {
+    "country_name": "Haiti",
+    "iso3": "HTI",
+    "total_employed_thousands": 4479.1,
+    "avg_exposure": 4.4,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 14.1,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 212.7,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 76.5,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 31.5,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 735.4,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 311.3,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 175.0,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 1706,
+    "services_pct_gdp": 47.5,
+    "estimated_at_risk_workers": 130914,
+    "estimated_gdp_at_risk_usd": 223338935
+  },
+  {
+    "country_name": "Senegal",
+    "iso3": "SEN",
+    "total_employed_thousands": 4452.3,
+    "avg_exposure": 4.3,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 42.1,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 247.7,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 63.0,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 47.4,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 1525.9,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 432.1,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 211.4,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 1689,
+    "services_pct_gdp": 50.1,
+    "estimated_at_risk_workers": 152389,
+    "estimated_gdp_at_risk_usd": 257385020
+  },
+  {
+    "country_name": "Chad",
+    "iso3": "TCD",
+    "total_employed_thousands": 4413.6,
+    "avg_exposure": 4.2,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 6.5,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 169.2,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 11.4,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 95.5,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 895.2,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 478.9,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 181.5,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 949,
+    "services_pct_gdp": 30.3,
+    "estimated_at_risk_workers": 154140,
+    "estimated_gdp_at_risk_usd": 146279262
+  },
+  {
+    "country_name": "Israel",
+    "iso3": "ISR",
+    "total_employed_thousands": 4306.7,
+    "avg_exposure": 5.5,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 339.0,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 1035.3,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 669.7,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 340.7,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 651.2,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 410.8,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 251.0,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 52004,
+    "services_pct_gdp": 72.1,
+    "estimated_at_risk_workers": 947494,
+    "estimated_gdp_at_risk_usd": 49273474544
+  },
+  {
+    "country_name": "Honduras",
+    "iso3": "HND",
+    "total_employed_thousands": 4275.6,
+    "avg_exposure": 4.6,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 129.8,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 354.8,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 303.1,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 120.1,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 1221.0,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 534.7,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 370.0,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 3227,
+    "services_pct_gdp": 57.6,
+    "estimated_at_risk_workers": 358469,
+    "estimated_gdp_at_risk_usd": 1156778992
+  },
+  {
+    "country_name": "Greece",
+    "iso3": "GRC",
+    "total_employed_thousands": 4216.7,
+    "avg_exposure": 5.4,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 122.9,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 921.7,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 393.6,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 261.1,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 768.2,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 313.7,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 248.8,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 23344,
+    "services_pct_gdp": 68.7,
+    "estimated_at_risk_workers": 717562,
+    "estimated_gdp_at_risk_usd": 16750765143
+  },
+  {
+    "country_name": "Hong Kong, China",
+    "iso3": "HKG",
+    "total_employed_thousands": 3817.9,
+    "avg_exposure": 5.8,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 380.3,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 730.5,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 622.3,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 511.9,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 587.7,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 159.9,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 151.0,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 50562,
+    "services_pct_gdp": 91.4,
+    "estimated_at_risk_workers": 1001954,
+    "estimated_gdp_at_risk_usd": 50660794806
+  },
+  {
+    "country_name": "Lao People's Democratic Republic",
+    "iso3": "LAO",
+    "total_employed_thousands": 3653.6,
+    "avg_exposure": 4.5,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 36.4,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 189.9,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 97.9,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 23.6,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 368.7,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 221.5,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 159.7,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 2067,
+    "services_pct_gdp": 44.0,
+    "estimated_at_risk_workers": 124592,
+    "estimated_gdp_at_risk_usd": 257532638
+  },
+  {
+    "country_name": "Tunisia",
+    "iso3": "TUN",
+    "total_employed_thousands": 3651.6,
+    "avg_exposure": 5.0,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 131.2,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 553.2,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 259.7,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 249.1,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 582.9,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 474.3,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 274.0,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 3951,
+    "services_pct_gdp": 62.1,
+    "estimated_at_risk_workers": 532765,
+    "estimated_gdp_at_risk_usd": 2104953258
+  },
+  {
+    "country_name": "Papua New Guinea",
+    "iso3": "PNG",
+    "total_employed_thousands": 3502.5,
+    "avg_exposure": 4.5,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 39.4,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 107.1,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 29.5,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 16.1,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 299.5,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 120.9,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 110.6,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 2966,
+    "services_pct_gdp": 42.0,
+    "estimated_at_risk_workers": 62429,
+    "estimated_gdp_at_risk_usd": 185164897
+  },
+  {
+    "country_name": "Paraguay",
+    "iso3": "PRY",
+    "total_employed_thousands": 3501.3,
+    "avg_exposure": 4.9,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 141.0,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 411.1,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 412.6,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 151.8,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 789.0,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 418.5,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 299.9,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 6300,
+    "services_pct_gdp": 48.1,
+    "estimated_at_risk_workers": 453374,
+    "estimated_gdp_at_risk_usd": 2856259184
+  },
+  {
+    "country_name": "Somalia",
+    "iso3": "SOM",
+    "total_employed_thousands": 3483.3,
+    "avg_exposure": 4.2,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 13.8,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 132.3,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 29.3,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 21.4,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 1190.1,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 326.4,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 302.6,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 597,
+    "estimated_at_risk_workers": 75678,
+    "estimated_gdp_at_risk_usd": 45179984
+  },
+  {
+    "country_name": "Tajikistan",
+    "iso3": "TJK",
+    "total_employed_thousands": 3255.5,
+    "avg_exposure": 5.4,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 80.4,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 519.8,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 128.0,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 34.0,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 363.8,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 118.6,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 61.5,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 1178,
+    "services_pct_gdp": 34.7,
+    "estimated_at_risk_workers": 252582,
+    "estimated_gdp_at_risk_usd": 297541104
+  },
+  {
+    "country_name": "Serbia",
+    "iso3": "SRB",
+    "total_employed_thousands": 3167.7,
+    "avg_exposure": 5.2,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 118.6,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 525.5,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 368.0,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 256.5,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 444.2,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 335.5,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 337.9,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 12282,
+    "services_pct_gdp": 57.8,
+    "estimated_at_risk_workers": 576101,
+    "estimated_gdp_at_risk_usd": 7075677178
+  },
+  {
+    "country_name": "Togo",
+    "iso3": "TGO",
+    "total_employed_thousands": 3102.1,
+    "avg_exposure": 4.3,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 16.1,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 121.7,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 43.0,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 40.6,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 1048.5,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 232.7,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 160.8,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 1055,
+    "services_pct_gdp": 48.8,
+    "estimated_at_risk_workers": 97163,
+    "estimated_gdp_at_risk_usd": 102506671
+  },
+  {
+    "country_name": "Nicaragua",
+    "iso3": "NIC",
+    "total_employed_thousands": 3084.2,
+    "avg_exposure": 4.7,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 112.0,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 242.8,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 207.4,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 96.5,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 729.9,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 325.6,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 267.6,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 2609,
+    "services_pct_gdp": 46.5,
+    "estimated_at_risk_workers": 259614,
+    "estimated_gdp_at_risk_usd": 677334036
+  },
+  {
+    "country_name": "Singapore",
+    "iso3": "SGP",
+    "total_employed_thousands": 3060.3,
+    "avg_exposure": 5.9,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 457.9,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 726.9,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 694.8,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 341.9,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 269.0,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 194.0,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 103.5,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 84734,
+    "services_pct_gdp": 70.2,
+    "estimated_at_risk_workers": 860774,
+    "estimated_gdp_at_risk_usd": 72936834034
+  },
+  {
+    "country_name": "El Salvador",
+    "iso3": "SLV",
+    "total_employed_thousands": 3034.5,
+    "avg_exposure": 4.8,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 126.5,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 309.9,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 256.8,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 183.3,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 669.1,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 367.9,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 289.8,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 5651,
+    "services_pct_gdp": 60.7,
+    "estimated_at_risk_workers": 388220,
+    "estimated_gdp_at_risk_usd": 2193832205
+  },
+  {
+    "country_name": "Denmark",
+    "iso3": "DNK",
+    "total_employed_thousands": 3032.4,
+    "avg_exposure": 5.5,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 275.1,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 856.5,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 530.6,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 244.6,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 495.6,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 326.6,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 171.4,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 68044,
+    "services_pct_gdp": 63.9,
+    "estimated_at_risk_workers": 736909,
+    "estimated_gdp_at_risk_usd": 50142266689
+  },
+  {
+    "country_name": "Bulgaria",
+    "iso3": "BGR",
+    "total_employed_thousands": 3027.7,
+    "avg_exposure": 5.2,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 94.9,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 635.1,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 361.8,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 129.9,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 365.4,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 308.9,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 274.8,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 15853,
+    "services_pct_gdp": 62.4,
+    "estimated_at_risk_workers": 481871,
+    "estimated_gdp_at_risk_usd": 7639099402
+  },
+  {
+    "country_name": "Norway",
+    "iso3": "NOR",
+    "total_employed_thousands": 2876.2,
+    "avg_exposure": 5.5,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 255.9,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 876.5,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 555.7,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 184.0,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 465.2,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 279.2,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 137.4,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 87497,
+    "services_pct_gdp": 50.0,
+    "estimated_at_risk_workers": 693059,
+    "estimated_gdp_at_risk_usd": 60640578029
+  },
+  {
+    "country_name": "New Zealand",
+    "iso3": "NZL",
+    "total_employed_thousands": 2795.4,
+    "avg_exposure": 5.5,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 276.7,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 675.7,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 410.7,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 235.7,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 456.4,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 261.3,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 159.9,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 49076,
+    "estimated_at_risk_workers": 620824,
+    "estimated_gdp_at_risk_usd": 30467547015
+  },
+  {
+    "country_name": "Slovakia",
+    "iso3": "SVK",
+    "total_employed_thousands": 2670.8,
+    "avg_exposure": 5.2,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 142.1,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 518.5,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 419.9,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 264.8,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 452.9,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 358.9,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 329.0,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 24615,
+    "services_pct_gdp": 60.0,
+    "estimated_at_risk_workers": 603623,
+    "estimated_gdp_at_risk_usd": 14858179415
+  },
+  {
+    "country_name": "Ireland",
+    "iso3": "IRL",
+    "total_employed_thousands": 2652.5,
+    "avg_exposure": 5.6,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 169.9,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 596.5,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 329.6,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 239.3,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 370.2,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 207.0,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 134.6,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 106819,
+    "services_pct_gdp": 60.3,
+    "estimated_at_risk_workers": 565658,
+    "estimated_gdp_at_risk_usd": 60423061408
+  },
+  {
+    "country_name": "Finland",
+    "iso3": "FIN",
+    "total_employed_thousands": 2629.1,
+    "avg_exposure": 5.3,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 91.4,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 699.2,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 488.2,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 131.0,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 515.6,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 251.6,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 190.3,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 52834,
+    "services_pct_gdp": 63.2,
+    "estimated_at_risk_workers": 555648,
+    "estimated_gdp_at_risk_usd": 29357113086
+  },
+  {
+    "country_name": "Kyrgyzstan",
+    "iso3": "KGZ",
+    "total_employed_thousands": 2618.0,
+    "avg_exposure": 5.3,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 51.9,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 395.1,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 191.1,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 55.0,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 279.9,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 144.1,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 87.1,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 1867,
+    "services_pct_gdp": 50.1,
+    "estimated_at_risk_workers": 259919,
+    "estimated_gdp_at_risk_usd": 485268229
+  },
+  {
+    "country_name": "Sierra Leone",
+    "iso3": "SLE",
+    "total_employed_thousands": 2384.2,
+    "avg_exposure": 4.3,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 9.1,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 86.9,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 37.3,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 11.4,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 552.4,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 146.1,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 74.7,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 464,
+    "services_pct_gdp": 44.0,
+    "estimated_at_risk_workers": 54515,
+    "estimated_gdp_at_risk_usd": 25294968
+  },
+  {
+    "country_name": "Costa Rica",
+    "iso3": "CRI",
+    "total_employed_thousands": 2309.2,
+    "avg_exposure": 5.3,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 128.4,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 375.5,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 302.9,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 219.4,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 463.5,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 230.2,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 166.8,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 16942,
+    "services_pct_gdp": 68.0,
+    "estimated_at_risk_workers": 464284,
+    "estimated_gdp_at_risk_usd": 7865896025
+  },
+  {
+    "country_name": "Libya",
+    "iso3": "LBY",
+    "total_employed_thousands": 2194.0,
+    "avg_exposure": 5.1,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 89.2,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 410.2,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 223.1,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 135.8,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 374.2,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 312.6,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 145.1,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 6027,
+    "services_pct_gdp": 24.0,
+    "estimated_at_risk_workers": 358759,
+    "estimated_gdp_at_risk_usd": 2162237675
+  },
+  {
+    "country_name": "Oman",
+    "iso3": "OMN",
+    "total_employed_thousands": 2147.5,
+    "avg_exposure": 4.7,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 165.8,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 272.3,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 230.3,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 91.0,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 291.4,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 442.8,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 180.1,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 21028,
+    "services_pct_gdp": 45.3,
+    "estimated_at_risk_workers": 272982,
+    "estimated_gdp_at_risk_usd": 5740274758
+  },
+  {
+    "country_name": "Qatar",
+    "iso3": "QAT",
+    "total_employed_thousands": 2115.7,
+    "avg_exposure": 5.1,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 118.9,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 311.0,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 330.1,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 157.7,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 236.4,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 354.6,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 176.0,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 81817,
+    "services_pct_gdp": 44.7,
+    "estimated_at_risk_workers": 393269,
+    "estimated_gdp_at_risk_usd": 32176093212
+  },
+  {
+    "country_name": "Jordan",
+    "iso3": "JOR",
+    "total_employed_thousands": 2056.6,
+    "avg_exposure": 5.3,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 62.1,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 537.0,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 213.1,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 64.3,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 264.3,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 201.8,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 102.8,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 4466,
+    "services_pct_gdp": 60.8,
+    "estimated_at_risk_workers": 323539,
+    "estimated_gdp_at_risk_usd": 1444926993
+  },
+  {
+    "country_name": "Panama",
+    "iso3": "PAN",
+    "total_employed_thousands": 2010.2,
+    "avg_exposure": 5.1,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 95.3,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 277.1,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 246.9,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 122.4,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 380.1,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 201.9,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 137.8,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 18797,
+    "services_pct_gdp": 67.8,
+    "estimated_at_risk_workers": 312774,
+    "estimated_gdp_at_risk_usd": 5879210363
+  },
+  {
+    "country_name": "Central African Republic",
+    "iso3": "CAF",
+    "total_employed_thousands": 1884.9,
+    "avg_exposure": 4.3,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 3.0,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 64.3,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 16.1,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 5.8,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 408.3,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 96.6,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 53.0,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 515,
+    "services_pct_gdp": 37.5,
+    "estimated_at_risk_workers": 32949,
+    "estimated_gdp_at_risk_usd": 16968680
+  },
+  {
+    "country_name": "Uruguay",
+    "iso3": "URY",
+    "total_employed_thousands": 1736.9,
+    "avg_exposure": 5.3,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 71.6,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 272.9,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 282.2,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 148.7,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 381.9,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 161.6,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 118.4,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 22225,
+    "services_pct_gdp": 60.2,
+    "estimated_at_risk_workers": 352326,
+    "estimated_gdp_at_risk_usd": 7830452881
+  },
+  {
+    "country_name": "Republic of Moldova",
+    "iso3": "MDA",
+    "total_employed_thousands": 1731.6,
+    "avg_exposure": 5.0,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 86.5,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 185.9,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 76.8,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 35.7,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 158.2,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 142.4,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 85.7,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 6800,
+    "services_pct_gdp": 61.5,
+    "estimated_at_risk_workers": 126696,
+    "estimated_gdp_at_risk_usd": 861532581
+  },
+  {
+    "country_name": "Eritrea",
+    "iso3": "ERI",
+    "total_employed_thousands": 1611.5,
+    "avg_exposure": 3.7,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 25.0,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 42.3,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 2.4,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 17.5,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 145.0,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 294.8,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 136.0,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 642,
+    "estimated_at_risk_workers": 31974,
+    "estimated_gdp_at_risk_usd": 20527372
+  },
+  {
+    "country_name": "Congo",
+    "iso3": "COG",
+    "total_employed_thousands": 1567.9,
+    "avg_exposure": 4.4,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 31.8,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 67.4,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 44.7,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 35.9,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 351.6,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 143.1,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 73.5,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 2478,
+    "services_pct_gdp": 40.4,
+    "estimated_at_risk_workers": 75859,
+    "estimated_gdp_at_risk_usd": 187977709
+  },
+  {
+    "country_name": "Kuwait",
+    "iso3": "KWT",
+    "total_employed_thousands": 1564.7,
+    "avg_exposure": 5.0,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 75.0,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 300.6,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 239.7,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 78.3,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 258.0,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 246.7,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 134.5,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 34076,
+    "services_pct_gdp": 52.1,
+    "estimated_at_risk_workers": 273188,
+    "estimated_gdp_at_risk_usd": 9309147908
+  },
+  {
+    "country_name": "Croatia",
+    "iso3": "HRV",
+    "total_employed_thousands": 1543.8,
+    "avg_exposure": 5.2,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 76.7,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 301.7,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 165.0,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 115.5,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 229.1,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 178.7,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 121.2,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 22184,
+    "services_pct_gdp": 59.8,
+    "estimated_at_risk_workers": 279861,
+    "estimated_gdp_at_risk_usd": 6208446530
+  },
+  {
+    "country_name": "Lebanon",
+    "iso3": "LBN",
+    "total_employed_thousands": 1483.2,
+    "avg_exposure": 5.2,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 56.3,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 253.1,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 135.8,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 88.4,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 280.1,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 133.5,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 68.2,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 3478,
+    "services_pct_gdp": 42.4,
+    "estimated_at_risk_workers": 225202,
+    "estimated_gdp_at_risk_usd": 783251553
+  },
+  {
+    "country_name": "Liberia",
+    "iso3": "LBR",
+    "total_employed_thousands": 1453.6,
+    "avg_exposure": 4.4,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 9.6,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 49.2,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 12.2,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 11.9,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 405.6,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 68.6,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 38.1,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 799,
+    "services_pct_gdp": 40.5,
+    "estimated_at_risk_workers": 32624,
+    "estimated_gdp_at_risk_usd": 26066652
+  },
+  {
+    "country_name": "Lithuania",
+    "iso3": "LTU",
+    "total_employed_thousands": 1428.2,
+    "avg_exposure": 5.3,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 102.7,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 296.0,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 147.4,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 52.8,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 189.9,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 126.7,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 91.3,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 27786,
+    "services_pct_gdp": 63.1,
+    "estimated_at_risk_workers": 208070,
+    "estimated_gdp_at_risk_usd": 5781428329
+  },
+  {
+    "country_name": "Georgia",
+    "iso3": "GEO",
+    "total_employed_thousands": 1374.2,
+    "avg_exposure": 5.4,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 52.6,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 207.0,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 67.4,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 60.5,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 165.9,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 73.2,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 55.6,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 8284,
+    "services_pct_gdp": 62.1,
+    "estimated_at_risk_workers": 154336,
+    "estimated_gdp_at_risk_usd": 1278516217
+  },
+  {
+    "country_name": "Albania",
+    "iso3": "ALB",
+    "total_employed_thousands": 1327.1,
+    "avg_exposure": 4.7,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 54.1,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 185.2,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 49.9,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 27.0,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 235.9,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 160.7,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 121.3,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 9731,
+    "services_pct_gdp": 47.7,
+    "estimated_at_risk_workers": 106654,
+    "estimated_gdp_at_risk_usd": 1037848612
+  },
+  {
+    "country_name": "Mongolia",
+    "iso3": "MNG",
+    "total_employed_thousands": 1305.0,
+    "avg_exposure": 5.3,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 36.2,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 171.2,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 116.0,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 48.0,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 162.1,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 77.5,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 58.4,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 5584,
+    "services_pct_gdp": 42.5,
+    "estimated_at_risk_workers": 150514,
+    "estimated_gdp_at_risk_usd": 840469491
+  },
+  {
+    "country_name": "Armenia",
+    "iso3": "ARM",
+    "total_employed_thousands": 1260.6,
+    "avg_exposure": 5.1,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 82.4,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 196.6,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 102,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 46.9,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 189.2,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 124.2,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 76.2,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 8159,
+    "services_pct_gdp": 60.3,
+    "estimated_at_risk_workers": 151723,
+    "estimated_gdp_at_risk_usd": 1237905084
+  },
+  {
+    "country_name": "Jamaica",
+    "iso3": "JAM",
+    "total_employed_thousands": 1245.7,
+    "avg_exposure": 5.0,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 52.6,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 177.0,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 111.5,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 72.3,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 281.3,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 133.0,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 116.7,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 7542,
+    "services_pct_gdp": 59.9,
+    "estimated_at_risk_workers": 174802,
+    "estimated_gdp_at_risk_usd": 1318359890
+  },
+  {
+    "country_name": "Occupied Palestinian Territory",
+    "iso3": "PSE",
+    "total_employed_thousands": 1230.5,
+    "avg_exposure": 5.2,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 41.0,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 331.4,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 185.6,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 42.1,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 218.1,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 153.8,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 58.8,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 3455,
+    "services_pct_gdp": 58.5,
+    "estimated_at_risk_workers": 224443,
+    "estimated_gdp_at_risk_usd": 775448905
+  },
+  {
+    "country_name": "Bosnia and Herzegovina",
+    "iso3": "BIH",
+    "total_employed_thousands": 1105.0,
+    "avg_exposure": 5.1,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 42.5,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 212.4,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 107.4,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 62.1,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 169.5,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 145.5,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 107.8,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 8663,
+    "services_pct_gdp": 55.9,
+    "estimated_at_risk_workers": 174191,
+    "estimated_gdp_at_risk_usd": 1509012931
+  },
+  {
+    "country_name": "Mauritania",
+    "iso3": "MRT",
+    "total_employed_thousands": 1056.6,
+    "avg_exposure": 4.1,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 9.7,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 45.5,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 8.5,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 17.1,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 154.0,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 130.5,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 79.5,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 2493,
+    "services_pct_gdp": 52.2,
+    "estimated_at_risk_workers": 35115,
+    "estimated_gdp_at_risk_usd": 87542771
+  },
+  {
+    "country_name": "Slovenia",
+    "iso3": "SVN",
+    "total_employed_thousands": 1008.4,
+    "avg_exposure": 5.3,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 39.8,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 236.1,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 149.1,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 78.5,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 138.0,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 134.6,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 93.4,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 32660,
+    "services_pct_gdp": 57.9,
+    "estimated_at_risk_workers": 215381,
+    "estimated_gdp_at_risk_usd": 7034339843
+  },
+  {
+    "country_name": "Latvia",
+    "iso3": "LVA",
+    "total_employed_thousands": 896.8,
+    "avg_exposure": 5.3,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 93.0,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 196.3,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 115.5,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 48.1,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 132.4,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 99.0,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 74.8,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 22710,
+    "services_pct_gdp": 63.9,
+    "estimated_at_risk_workers": 158407,
+    "estimated_gdp_at_risk_usd": 3597427579
+  },
+  {
+    "country_name": "Bahrain",
+    "iso3": "BHR",
+    "total_employed_thousands": 738.1,
+    "avg_exposure": 4.9,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 86.5,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 108.6,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 85.5,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 52.8,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 92.3,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 171.5,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 71.6,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 29290,
+    "services_pct_gdp": 51.9,
+    "estimated_at_risk_workers": 122755,
+    "estimated_gdp_at_risk_usd": 3595483197
+  },
+  {
+    "country_name": "Lesotho",
+    "iso3": "LSO",
+    "total_employed_thousands": 730.7,
+    "avg_exposure": 4.8,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 3.7,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 29.8,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 3.3,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 9.3,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 52.4,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 20.2,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 24.5,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 916,
+    "services_pct_gdp": 50.6,
+    "estimated_at_risk_workers": 20162,
+    "estimated_gdp_at_risk_usd": 18468436
+  },
+  {
+    "country_name": "North Macedonia",
+    "iso3": "MKD",
+    "total_employed_thousands": 694.5,
+    "avg_exposure": 5.1,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 21.2,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 140.3,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 79.5,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 43.9,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 121.2,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 81,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 95.7,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 8674,
+    "services_pct_gdp": 56.9,
+    "estimated_at_risk_workers": 121478,
+    "estimated_gdp_at_risk_usd": 1053701388
+  },
+  {
+    "country_name": "Estonia",
+    "iso3": "EST",
+    "total_employed_thousands": 694.1,
+    "avg_exposure": 5.3,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 51.1,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 173.6,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 98.8,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 47.4,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 87.8,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 97.3,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 68.5,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 30264,
+    "services_pct_gdp": 65.1,
+    "estimated_at_risk_workers": 143569,
+    "estimated_gdp_at_risk_usd": 4344980214
+  },
+  {
+    "country_name": "Gabon",
+    "iso3": "GAB",
+    "total_employed_thousands": 669.0,
+    "avg_exposure": 4.9,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 40.9,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 54.8,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 37.6,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 37.4,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 86.8,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 83.0,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 41.5,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 10266,
+    "services_pct_gdp": 43.3,
+    "estimated_at_risk_workers": 70408,
+    "estimated_gdp_at_risk_usd": 722807979
+  },
+  {
+    "country_name": "Namibia",
+    "iso3": "NAM",
+    "total_employed_thousands": 622.5,
+    "avg_exposure": 5.1,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 25.2,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 76.7,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 32.0,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 27.6,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 117.4,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 39.6,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 34.9,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 4188,
+    "services_pct_gdp": 53.3,
+    "estimated_at_risk_workers": 65273,
+    "estimated_gdp_at_risk_usd": 273364525
+  },
+  {
+    "country_name": "Trinidad and Tobago",
+    "iso3": "TTO",
+    "total_employed_thousands": 605.1,
+    "avg_exposure": 5.1,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 31.4,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 100.4,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 59.0,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 49.0,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 97.1,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 73.8,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 57.9,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 18308,
+    "services_pct_gdp": 60.3,
+    "estimated_at_risk_workers": 105387,
+    "estimated_gdp_at_risk_usd": 1929432802
+  },
+  {
+    "country_name": "Mauritius",
+    "iso3": "MUS",
+    "total_employed_thousands": 582.0,
+    "avg_exposure": 5.3,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 40.7,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 73.1,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 73.5,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 65.6,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 108.1,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 61.8,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 41.8,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 12186,
+    "services_pct_gdp": 67.1,
+    "estimated_at_risk_workers": 119280,
+    "estimated_gdp_at_risk_usd": 1453542916
+  },
+  {
+    "country_name": "Guinea-Bissau",
+    "iso3": "GNB",
+    "total_employed_thousands": 573.6,
+    "avg_exposure": 4.1,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 5.8,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 15.7,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 3.2,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 6.2,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 140.1,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 58.4,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 26.7,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 988,
+    "services_pct_gdp": 42.1,
+    "estimated_at_risk_workers": 12527,
+    "estimated_gdp_at_risk_usd": 12376371
+  },
+  {
+    "country_name": "Botswana",
+    "iso3": "BWA",
+    "total_employed_thousands": 541.1,
+    "avg_exposure": 5.3,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 22.8,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 80.0,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 57.6,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 37.5,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 100.6,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 32.1,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 32.3,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 7826,
+    "services_pct_gdp": 59.2,
+    "estimated_at_risk_workers": 86807,
+    "estimated_gdp_at_risk_usd": 679349547
+  },
+  {
+    "country_name": "Cyprus",
+    "iso3": "CYP",
+    "total_employed_thousands": 474.1,
+    "avg_exposure": 5.4,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 31.5,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 108.2,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 70.4,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 43.8,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 86.0,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 54.2,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 28.9,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 36624,
+    "services_pct_gdp": 76.2,
+    "estimated_at_risk_workers": 107386,
+    "estimated_gdp_at_risk_usd": 3932890820
+  },
+  {
+    "country_name": "Gambia",
+    "iso3": "GMB",
+    "total_employed_thousands": 470.2,
+    "avg_exposure": 4.7,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 10.6,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 44.6,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 12.2,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 27.6,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 153.2,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 52.4,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 41.0,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 883,
+    "services_pct_gdp": 55.0,
+    "estimated_at_risk_workers": 46858,
+    "estimated_gdp_at_risk_usd": 41375578
+  },
+  {
+    "country_name": "Macao, China",
+    "iso3": "MAC",
+    "total_employed_thousands": 413.8,
+    "avg_exposure": 5.9,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 47.1,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 23.1,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 51.2,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 114.1,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 83.7,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 27.1,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 12.6,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 67216,
+    "services_pct_gdp": 90.9,
+    "estimated_at_risk_workers": 142626,
+    "estimated_gdp_at_risk_usd": 9586740455
+  },
+  {
+    "country_name": "Timor-Leste",
+    "iso3": "TLS",
+    "total_employed_thousands": 386.3,
+    "avg_exposure": 5.1,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 2.5,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 39.7,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 8.8,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 7.0,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 39.2,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 15.5,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 9.4,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 1502,
+    "services_pct_gdp": 61.0,
+    "estimated_at_risk_workers": 23291,
+    "estimated_gdp_at_risk_usd": 34982827
+  },
+  {
+    "country_name": "Fiji",
+    "iso3": "FJI",
+    "total_employed_thousands": 366.7,
+    "avg_exposure": 5.0,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 19.5,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 37.9,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 27.3,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 22.9,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 61.5,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 38.4,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 30.3,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 6688,
+    "services_pct_gdp": 56.2,
+    "estimated_at_risk_workers": 46264,
+    "estimated_gdp_at_risk_usd": 309413821
+  },
+  {
+    "country_name": "Bhutan",
+    "iso3": "BTN",
+    "total_employed_thousands": 334.7,
+    "avg_exposure": 4.9,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 3.8,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 24.7,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 15.6,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 6.8,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 34.7,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 19.0,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 14.6,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 3831,
+    "services_pct_gdp": 52.8,
+    "estimated_at_risk_workers": 21121,
+    "estimated_gdp_at_risk_usd": 80913433
+  },
+  {
+    "country_name": "Luxembourg",
+    "iso3": "LUX",
+    "total_employed_thousands": 306.9,
+    "avg_exposure": 5.7,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 9.9,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 96.3,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 53.8,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 33.9,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 37.9,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 26.5,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 16.6,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 133231,
+    "services_pct_gdp": 81.8,
+    "estimated_at_risk_workers": 86831,
+    "estimated_gdp_at_risk_usd": 11568613334
+  },
+  {
+    "country_name": "Malta",
+    "iso3": "MLT",
+    "total_employed_thousands": 299.9,
+    "avg_exposure": 5.4,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 26.9,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 50.4,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 40.7,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 31.4,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 56.5,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 29.0,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 18.5,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 40906,
+    "services_pct_gdp": 81.7,
+    "estimated_at_risk_workers": 64287,
+    "estimated_gdp_at_risk_usd": 2629721127
+  },
+  {
+    "country_name": "Eswatini",
+    "iso3": "SWZ",
+    "total_employed_thousands": 277.2,
+    "avg_exposure": 4.7,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 11.0,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 31.7,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 14.4,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 9.4,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 70.9,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 29.6,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 29.5,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 3756,
+    "services_pct_gdp": 51.9,
+    "estimated_at_risk_workers": 25456,
+    "estimated_gdp_at_risk_usd": 95611865
+  },
+  {
+    "country_name": "Maldives",
+    "iso3": "MDV",
+    "total_employed_thousands": 256.8,
+    "avg_exposure": 5.5,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 20.6,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 37.2,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 41.1,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 20.4,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 32.0,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 23,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 8.7,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 12588,
+    "services_pct_gdp": 70.8,
+    "estimated_at_risk_workers": 49245,
+    "estimated_gdp_at_risk_usd": 619897282
+  },
+  {
+    "country_name": "Brunei Darussalam",
+    "iso3": "BRN",
+    "total_employed_thousands": 256.0,
+    "avg_exposure": 5.2,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 25.0,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 36.8,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 36.2,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 24.1,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 36.3,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 36.9,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 13.1,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 32891,
+    "services_pct_gdp": 38.8,
+    "estimated_at_risk_workers": 50792,
+    "estimated_gdp_at_risk_usd": 1670606615
+  },
+  {
+    "country_name": "Montenegro",
+    "iso3": "MNE",
+    "total_employed_thousands": 242.2,
+    "avg_exposure": 5.2,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 17.2,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 51.4,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 22.6,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 13.2,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 53.1,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 21.3,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 25.7,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 12260,
+    "services_pct_gdp": 64.0,
+    "estimated_at_risk_workers": 38924,
+    "estimated_gdp_at_risk_usd": 477209338
+  },
+  {
+    "country_name": "Western Sahara",
+    "iso3": "ESH",
+    "total_employed_thousands": 237.5,
+    "avg_exposure": 4.8,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 11.6,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 21.2,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 17.2,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 19.2,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 36.7,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 40.5,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 18.9,
+        "exposure": 4.1
+      }
+    }
+  },
+  {
+    "country_name": "Guyana",
+    "iso3": "GUY",
+    "total_employed_thousands": 234.9,
+    "avg_exposure": 5.1,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 11.2,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 29.8,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 22.3,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 16.1,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 34.1,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 27.3,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 17.7,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 20474,
+    "services_pct_gdp": 18.8,
+    "estimated_at_risk_workers": 34816,
+    "estimated_gdp_at_risk_usd": 712815101
+  },
+  {
+    "country_name": "Suriname",
+    "iso3": "SUR",
+    "total_employed_thousands": 234.6,
+    "avg_exposure": 5.0,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 15.8,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 31.5,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 24.9,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 18.2,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 45.4,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 31.9,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 23.0,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 5522,
+    "services_pct_gdp": 48.8,
+    "estimated_at_risk_workers": 38532,
+    "estimated_gdp_at_risk_usd": 212774572
+  },
+  {
+    "country_name": "Bahamas",
+    "iso3": "BHS",
+    "total_employed_thousands": 211.8,
+    "avg_exposure": 5.1,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 15.6,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 28.0,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 18.4,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 16.7,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 46.2,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 21.9,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 16.7,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 38232,
+    "services_pct_gdp": 78.6,
+    "estimated_at_risk_workers": 33230,
+    "estimated_gdp_at_risk_usd": 1270444383
+  },
+  {
+    "country_name": "Iceland",
+    "iso3": "ISL",
+    "total_employed_thousands": 211.7,
+    "avg_exposure": 5.5,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 10.3,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 61.5,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 40.5,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 14.8,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 31.4,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 25.1,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 10.3,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 82139,
+    "services_pct_gdp": 65.4,
+    "estimated_at_risk_workers": 51142,
+    "estimated_gdp_at_risk_usd": 4200761611
+  },
+  {
+    "country_name": "Cabo Verde",
+    "iso3": "CPV",
+    "total_employed_thousands": 168.7,
+    "avg_exposure": 5.0,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 8.0,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 18.4,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 12.3,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 11.3,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 29.1,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 19.4,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 10.5,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 4795,
+    "services_pct_gdp": 68.9,
+    "estimated_at_risk_workers": 22249,
+    "estimated_gdp_at_risk_usd": 106682507
+  },
+  {
+    "country_name": "Belize",
+    "iso3": "BLZ",
+    "total_employed_thousands": 160.2,
+    "avg_exposure": 5.1,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 11.8,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 21.2,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 15.9,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 11.8,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 30.1,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 17.5,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 13.0,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 7425,
+    "services_pct_gdp": 62.1,
+    "estimated_at_risk_workers": 25129,
+    "estimated_gdp_at_risk_usd": 186584119
+  },
+  {
+    "country_name": "Djibouti",
+    "iso3": "DJI",
+    "total_employed_thousands": 155.8,
+    "avg_exposure": 4.6,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 5.3,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 12.7,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 5.1,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 4.3,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 25.0,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 18.3,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 13.7,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 3381,
+    "services_pct_gdp": 77.1,
+    "estimated_at_risk_workers": 10456,
+    "estimated_gdp_at_risk_usd": 35351308
+  },
+  {
+    "country_name": "Barbados",
+    "iso3": "BRB",
+    "total_employed_thousands": 137.4,
+    "avg_exposure": 5.3,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 8.1,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 23.2,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 20.1,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 12.0,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 30.1,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 12.9,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 10.6,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 25584,
+    "services_pct_gdp": 75.5,
+    "estimated_at_risk_workers": 27703,
+    "estimated_gdp_at_risk_usd": 708745314
+  },
+  {
+    "country_name": "Comoros",
+    "iso3": "COM",
+    "total_employed_thousands": 127.0,
+    "avg_exposure": 4.8,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 3.4,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 17.3,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 3.8,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 2.3,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 30.6,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 11.3,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 9.5,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 1560,
+    "services_pct_gdp": 50.6,
+    "estimated_at_risk_workers": 9385,
+    "estimated_gdp_at_risk_usd": 14640067
+  },
+  {
+    "country_name": "Equatorial Guinea",
+    "iso3": "GNQ",
+    "total_employed_thousands": 125.1,
+    "avg_exposure": 4.8,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 5.0,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 24.9,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 6.8,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 5.3,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 37.5,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 17.6,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 15.2,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 6678,
+    "services_pct_gdp": 50.4,
+    "estimated_at_risk_workers": 16047,
+    "estimated_gdp_at_risk_usd": 107161914
+  },
+  {
+    "country_name": "Vanuatu",
+    "iso3": "VUT",
+    "total_employed_thousands": 88.7,
+    "avg_exposure": 4.6,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 1.2,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 5.0,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 2.3,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 2.5,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 9.9,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 7.7,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 6.8,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 3483,
+    "estimated_at_risk_workers": 5044,
+    "estimated_gdp_at_risk_usd": 17569371
+  },
+  {
+    "country_name": "Samoa",
+    "iso3": "WSM",
+    "total_employed_thousands": 52.4,
+    "avg_exposure": 5.0,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 2.4,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 7.9,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 4.9,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 3.3,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 9.7,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 7.1,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 4.9,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 4823,
+    "services_pct_gdp": 70.7,
+    "estimated_at_risk_workers": 7843,
+    "estimated_gdp_at_risk_usd": 37828351
+  },
+  {
+    "country_name": "Sao Tome and Principe",
+    "iso3": "STP",
+    "total_employed_thousands": 31.1,
+    "avg_exposure": 4.5,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 0.3,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 3,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 2.0,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 0.8,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 10.9,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 4.7,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 2.3,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 2991,
+    "services_pct_gdp": 77.6,
+    "estimated_at_risk_workers": 2583,
+    "estimated_gdp_at_risk_usd": 7725356
+  },
+  {
+    "country_name": "Palau",
+    "iso3": "PLW",
+    "total_employed_thousands": 10.5,
+    "avg_exposure": 5.4,
+    "has_dedicated_dataset": false,
+    "isco_breakdown": {
+      "1": {
+        "employment_thousands": 0.3,
+        "exposure": 6.1
+      },
+      "2": {
+        "employment_thousands": 2.2,
+        "exposure": 6.6
+      },
+      "3": {
+        "employment_thousands": 1.8,
+        "exposure": 5.8
+      },
+      "4": {
+        "employment_thousands": 1.2,
+        "exposure": 8.0
+      },
+      "5": {
+        "employment_thousands": 1.9,
+        "exposure": 4.3
+      },
+      "7": {
+        "employment_thousands": 1.2,
+        "exposure": 2.3
+      },
+      "8": {
+        "employment_thousands": 0.8,
+        "exposure": 4.1
+      }
+    },
+    "gdp_per_capita_usd": 15611,
+    "services_pct_gdp": 74.8,
+    "estimated_at_risk_workers": 2645,
+    "estimated_gdp_at_risk_usd": 41294500
+  }
+]

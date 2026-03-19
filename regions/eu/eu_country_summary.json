@@ -1,0 +1,176 @@
+{
+  "AT": {
+    "name": "Austria",
+    "total_employed_thousands": 4467,
+    "avg_exposure": 5.0,
+    "is_eu27": true
+  },
+  "BE": {
+    "name": "Belgium",
+    "total_employed_thousands": 5021,
+    "avg_exposure": 5.3,
+    "is_eu27": true
+  },
+  "BG": {
+    "name": "Bulgaria",
+    "total_employed_thousands": 2773,
+    "avg_exposure": 4.6,
+    "is_eu27": true
+  },
+  "CY": {
+    "name": "Cyprus",
+    "total_employed_thousands": 456,
+    "avg_exposure": 4.9,
+    "is_eu27": true
+  },
+  "CZ": {
+    "name": "Czechia",
+    "total_employed_thousands": 4995,
+    "avg_exposure": 4.7,
+    "is_eu27": true
+  },
+  "DE": {
+    "name": "Germany",
+    "total_employed_thousands": 43167,
+    "avg_exposure": 5.2,
+    "is_eu27": true
+  },
+  "DK": {
+    "name": "Denmark",
+    "total_employed_thousands": 3197,
+    "avg_exposure": 5.1,
+    "is_eu27": true
+  },
+  "EE": {
+    "name": "Estonia",
+    "total_employed_thousands": 618,
+    "avg_exposure": 4.9,
+    "is_eu27": true
+  },
+  "EL": {
+    "name": "Greece",
+    "total_employed_thousands": 3660,
+    "avg_exposure": 4.4,
+    "is_eu27": true
+  },
+  "ES": {
+    "name": "Spain",
+    "total_employed_thousands": 21163,
+    "avg_exposure": 4.7,
+    "is_eu27": true
+  },
+  "FI": {
+    "name": "Finland",
+    "total_employed_thousands": 2377,
+    "avg_exposure": 5.1,
+    "is_eu27": true
+  },
+  "FR": {
+    "name": "France",
+    "total_employed_thousands": 25902,
+    "avg_exposure": 5.1,
+    "is_eu27": true
+  },
+  "HR": {
+    "name": "Croatia",
+    "total_employed_thousands": 1476,
+    "avg_exposure": 4.5,
+    "is_eu27": true
+  },
+  "HU": {
+    "name": "Hungary",
+    "total_employed_thousands": 4255,
+    "avg_exposure": 4.7,
+    "is_eu27": true
+  },
+  "IE": {
+    "name": "Ireland",
+    "total_employed_thousands": 2483,
+    "avg_exposure": 5.2,
+    "is_eu27": true
+  },
+  "IT": {
+    "name": "Italy",
+    "total_employed_thousands": 21270,
+    "avg_exposure": 4.8,
+    "is_eu27": true
+  },
+  "LT": {
+    "name": "Lithuania",
+    "total_employed_thousands": 1083,
+    "avg_exposure": 4.6,
+    "is_eu27": true
+  },
+  "LU": {
+    "name": "Luxembourg",
+    "total_employed_thousands": 304,
+    "avg_exposure": 5.2,
+    "is_eu27": true
+  },
+  "LV": {
+    "name": "Latvia",
+    "total_employed_thousands": 881,
+    "avg_exposure": 4.8,
+    "is_eu27": true
+  },
+  "MT": {
+    "name": "Malta",
+    "total_employed_thousands": 302,
+    "avg_exposure": 5.1,
+    "is_eu27": true
+  },
+  "NL": {
+    "name": "Netherlands",
+    "total_employed_thousands": 9365,
+    "avg_exposure": 5.4,
+    "is_eu27": true
+  },
+  "PL": {
+    "name": "Poland",
+    "total_employed_thousands": 13745,
+    "avg_exposure": 4.7,
+    "is_eu27": true
+  },
+  "PT": {
+    "name": "Portugal",
+    "total_employed_thousands": 4353,
+    "avg_exposure": 4.5,
+    "is_eu27": true
+  },
+  "RO": {
+    "name": "Romania",
+    "total_employed_thousands": 6560,
+    "avg_exposure": 4.0,
+    "is_eu27": true
+  },
+  "SE": {
+    "name": "Sweden",
+    "total_employed_thousands": 4418,
+    "avg_exposure": 5.2,
+    "is_eu27": true
+  },
+  "SI": {
+    "name": "Slovenia",
+    "total_employed_thousands": 906,
+    "avg_exposure": 4.7,
+    "is_eu27": true
+  },
+  "SK": {
+    "name": "Slovakia",
+    "total_employed_thousands": 2297,
+    "avg_exposure": 4.7,
+    "is_eu27": true
+  },
+  "NO": {
+    "name": "Norway",
+    "total_employed_thousands": 2632,
+    "avg_exposure": 5.0,
+    "is_eu27": false
+  },
+  "CH": {
+    "name": "Switzerland",
+    "total_employed_thousands": 4778,
+    "avg_exposure": 5.4,
+    "is_eu27": false
+  }
+}

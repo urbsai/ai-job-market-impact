@@ -1,0 +1,2396 @@
+[
+  {
+    "slug": "accountants-and-auditors",
+    "title": "Accountants and auditors",
+    "exposure": 8,
+    "complementarity": 6,
+    "complementarity_rationale": "AI automates routine bookkeeping and compliance checks, but complex advisory work, forensic auditing, and client relationship management benefit from AI-augmented analysis."
+  },
+  {
+    "slug": "actors",
+    "title": "Actors",
+    "exposure": 7,
+    "complementarity": 8,
+    "complementarity_rationale": "Performance is fundamentally human \u2014 physicality, emotion, presence. AI aids scriptwriting and production but cannot replace the actor's craft. Voice/likeness risks exist but core demand remains human."
+  },
+  {
+    "slug": "actuaries",
+    "title": "Actuaries",
+    "exposure": 8,
+    "complementarity": 7,
+    "complementarity_rationale": "AI accelerates modeling and data processing, but actuaries' value lies in interpreting uncertainty, designing novel risk frameworks, and advising on strategic decisions \u2014 tasks AI amplifies rather than replaces."
+  },
+  {
+    "slug": "administrative-services-managers",
+    "title": "Administrative services and facilities managers",
+    "exposure": 5,
+    "complementarity": 6,
+    "complementarity_rationale": "AI automates scheduling and facility logistics but strategic space planning, vendor negotiation, and crisis management require human judgment. Moderate augmentation."
+  },
+  {
+    "slug": "adult-literacy-and-ged-teachers",
+    "title": "Adult basic and secondary education and ESL teachers",
+    "exposure": 7,
+    "complementarity": 7,
+    "complementarity_rationale": "AI provides personalized learning tools and content generation, but the mentor-student relationship, motivation, and adaptive teaching to struggling learners remains deeply human."
+  },
+  {
+    "slug": "advertising-sales-agents",
+    "title": "Advertising sales agents",
+    "exposure": 7,
+    "complementarity": 5,
+    "complementarity_rationale": "AI handles lead scoring and campaign analytics, but relationship-based selling persists. However, programmatic ad buying reduces the need for human intermediaries in many segments."
+  },
+  {
+    "slug": "advertising-promotions-and-marketing-managers",
+    "title": "Advertising, promotions, and marketing managers",
+    "exposure": 8,
+    "complementarity": 8,
+    "complementarity_rationale": "AI supercharges campaign creation, A/B testing, and analytics. Strategic brand positioning, creative direction, and stakeholder management become more impactful with AI tools."
+  },
+  {
+    "slug": "aerospace-engineering-and-operations-technicians",
+    "title": "Aerospace engineering and operations technologists and technicians",
+    "exposure": 5,
+    "complementarity": 5,
+    "complementarity_rationale": "AI aids diagnostics and simulation but hands-on testing and equipment calibration remain manual. Mixed displacement of analytical tasks with augmentation of troubleshooting."
+  },
+  {
+    "slug": "aerospace-engineers",
+    "title": "Aerospace engineers",
+    "exposure": 7,
+    "complementarity": 8,
+    "complementarity_rationale": "AI dramatically accelerates design iteration, simulation, and optimization. Engineers who leverage AI tools can explore vastly more design space, making them more valuable, not less."
+  },
+  {
+    "slug": "agricultural-and-food-science-technicians",
+    "title": "Agricultural and food science technicians",
+    "exposure": 4,
+    "complementarity": 5,
+    "complementarity_rationale": "AI improves lab analysis and data collection but physical sample handling and fieldwork remain manual. Moderate augmentation of analytical tasks."
+  },
+  {
+    "slug": "agricultural-and-food-scientists",
+    "title": "Agricultural and food scientists",
+    "exposure": 6,
+    "complementarity": 7,
+    "complementarity_rationale": "AI accelerates genomic analysis, crop modeling, and literature review. Scientists who use AI tools can pursue more hypotheses faster. Core research design remains human-driven."
+  },
+  {
+    "slug": "agricultural-engineers",
+    "title": "Agricultural engineers",
+    "exposure": 6,
+    "complementarity": 7,
+    "complementarity_rationale": "AI enhances precision agriculture design, sensor data analysis, and system optimization. Engineers become more effective with AI-powered modeling tools."
+  },
+  {
+    "slug": "agricultural-workers",
+    "title": "Agricultural workers",
+    "exposure": 3,
+    "complementarity": 3,
+    "complementarity_rationale": "Physical outdoor work with limited AI augmentation currently. Robotics is advancing but most tasks remain manual and low-skill with limited productivity multiplier from AI."
+  },
+  {
+    "slug": "air-traffic-controllers",
+    "title": "Air traffic controllers",
+    "exposure": 7,
+    "complementarity": 4,
+    "complementarity_rationale": "AI can optimize routing and flag conflicts, but regulatory and safety culture means human oversight persists. Limited augmentation \u2014 the job is already highly systematized."
+  },
+  {
+    "slug": "aircraft-and-avionics-equipment-mechanics-and-technicians",
+    "title": "Aircraft and avionics equipment mechanics and technicians",
+    "exposure": 3,
+    "complementarity": 4,
+    "complementarity_rationale": "AI aids diagnostics via sensor data, but hands-on repair in complex physical environments is irreplaceable. Modest augmentation of fault-finding, not core work."
+  },
+  {
+    "slug": "airline-and-commercial-pilots",
+    "title": "Airline and commercial pilots",
+    "exposure": 5,
+    "complementarity": 4,
+    "complementarity_rationale": "Autopilot handles routine flight but takeoff, landing, and emergency decision-making require human judgment. AI augments monitoring but regulatory frameworks keep humans in the loop."
+  },
+  {
+    "slug": "animal-care-and-service-workers",
+    "title": "Animal care and service workers",
+    "exposure": 2,
+    "complementarity": 2,
+    "complementarity_rationale": "Physical caregiving work with minimal AI applicability. Animals require hands-on handling, feeding, and emotional attunement that AI cannot provide."
+  },
+  {
+    "slug": "announcers",
+    "title": "Announcers and DJs",
+    "exposure": 7,
+    "complementarity": 4,
+    "complementarity_rationale": "AI can generate scripts and even synthetic voices, partially displacing routine announcing. Live event hosting and personality-driven content retain human value but the field narrows."
+  },
+  {
+    "slug": "anthropologists-and-archeologists",
+    "title": "Anthropologists and archeologists",
+    "exposure": 5,
+    "complementarity": 6,
+    "complementarity_rationale": "AI aids pattern recognition in artifacts, text analysis, and site mapping. But fieldwork, cultural interpretation, and theory development remain deeply human. Moderate augmentation."
+  },
+  {
+    "slug": "arbitrators-mediators-and-conciliators",
+    "title": "Arbitrators, mediators, and conciliators",
+    "exposure": 7,
+    "complementarity": 7,
+    "complementarity_rationale": "AI can research precedents and draft agreements, but mediation depends on reading people, building trust, and navigating emotion \u2014 quintessentially human skills that AI tools support."
+  },
+  {
+    "slug": "architects",
+    "title": "Architects",
+    "exposure": 7,
+    "complementarity": 9,
+    "complementarity_rationale": "AI dramatically accelerates design generation, code compliance checking, and visualization. Architects who master AI tools can produce more creative, better-optimized designs faster."
+  },
+  {
+    "slug": "architectural-and-engineering-managers",
+    "title": "Architectural and engineering managers",
+    "exposure": 7,
+    "complementarity": 8,
+    "complementarity_rationale": "AI augments project analysis, resource optimization, and risk assessment. Strategic leadership, client management, and team coordination become higher-leverage with AI support."
+  },
+  {
+    "slug": "curators-museum-technicians-and-conservators",
+    "title": "Archivists, curators, and museum workers",
+    "exposure": 6,
+    "complementarity": 6,
+    "complementarity_rationale": "AI aids cataloging, provenance research, and digital preservation. But curatorial judgment, exhibition narrative, and conservation decisions require human expertise and aesthetic sense."
+  },
+  {
+    "slug": "art-directors",
+    "title": "Art directors",
+    "exposure": 8,
+    "complementarity": 9,
+    "complementarity_rationale": "AI tools for image generation, layout, and iteration are transformative. Art directors who harness AI can explore vastly more creative directions, making their editorial judgment more valuable."
+  },
+  {
+    "slug": "assemblers-and-fabricators",
+    "title": "Assemblers and fabricators",
+    "exposure": 3,
+    "complementarity": 2,
+    "complementarity_rationale": "Routine manual assembly is a prime target for robotic automation. AI offers minimal augmentation \u2014 the tasks are physical and repetitive with limited cognitive complexity."
+  },
+  {
+    "slug": "athletes-and-sports-competitors",
+    "title": "Athletes and sports competitors",
+    "exposure": 1,
+    "complementarity": 1,
+    "complementarity_rationale": "Athletic performance is entirely physical and human. AI aids training analysis but cannot perform the sport. The lowest complementarity \u2014 there is no AI-augmented athlete."
+  },
+  {
+    "slug": "athletic-trainers",
+    "title": "Athletic trainers",
+    "exposure": 3,
+    "complementarity": 4,
+    "complementarity_rationale": "AI aids injury risk modeling and recovery tracking, but hands-on treatment, rehabilitation exercises, and athlete relationships are physical and interpersonal."
+  },
+  {
+    "slug": "atmospheric-scientists-including-meteorologists",
+    "title": "Atmospheric scientists, including meteorologists",
+    "exposure": 8,
+    "complementarity": 8,
+    "complementarity_rationale": "AI revolutionizes weather modeling and climate analysis. Scientists who leverage AI can process vastly more data and produce better forecasts. Core interpretation and communication remain human."
+  },
+  {
+    "slug": "audiologists",
+    "title": "Audiologists",
+    "exposure": 4,
+    "complementarity": 5,
+    "complementarity_rationale": "AI improves hearing device calibration and diagnostic screening, but patient interaction, fitting, and counseling remain hands-on. Moderate augmentation of technical tasks."
+  },
+  {
+    "slug": "automotive-body-and-glass-repairers",
+    "title": "Automotive body and glass repairers",
+    "exposure": 2,
+    "complementarity": 2,
+    "complementarity_rationale": "Physical repair work in unpredictable conditions. AI offers minimal productivity gains \u2014 each job is unique and requires manual skill."
+  },
+  {
+    "slug": "automotive-service-technicians-and-mechanics",
+    "title": "Automotive service technicians and mechanics",
+    "exposure": 3,
+    "complementarity": 4,
+    "complementarity_rationale": "AI-powered diagnostics help identify issues faster, but the physical repair work remains manual. Augmentation of the diagnostic phase, not the core labor."
+  },
+  {
+    "slug": "bakers",
+    "title": "Bakers",
+    "exposure": 2,
+    "complementarity": 2,
+    "complementarity_rationale": "Physical craft with limited AI applicability. Recipe optimization and inventory management get minor AI help, but baking is hands-on sensory work."
+  },
+  {
+    "slug": "barbers-hairstylists-and-cosmetologists",
+    "title": "Barbers, hairstylists, and cosmetologists",
+    "exposure": 2,
+    "complementarity": 2,
+    "complementarity_rationale": "Intimate physical service with strong personal relationship component. AI cannot cut hair or style \u2014 zero substitution, minimal augmentation."
+  },
+  {
+    "slug": "bartenders",
+    "title": "Bartenders",
+    "exposure": 2,
+    "complementarity": 2,
+    "complementarity_rationale": "Physical service role with social interaction. AI cannot mix drinks or create atmosphere. Minimal augmentation beyond inventory management."
+  },
+  {
+    "slug": "bill-and-account-collectors",
+    "title": "Bill and account collectors",
+    "exposure": 9,
+    "complementarity": 2,
+    "complementarity_rationale": "Routine contact work following scripts and rules. AI chatbots and automated systems directly substitute most collection interactions. Low augmentation value."
+  },
+  {
+    "slug": "biochemists-and-biophysicists",
+    "title": "Biochemists and biophysicists",
+    "exposure": 7,
+    "complementarity": 8,
+    "complementarity_rationale": "AI transforms protein structure prediction, drug discovery, and literature synthesis. Scientists who use AI tools can explore more hypotheses and analyze more data. Human creativity in experimental design persists."
+  },
+  {
+    "slug": "biomedical-engineers",
+    "title": "Bioengineers and biomedical engineers",
+    "exposure": 7,
+    "complementarity": 8,
+    "complementarity_rationale": "AI accelerates device simulation, data analysis, and design iteration. Engineers become more productive with AI-assisted modeling. Regulatory navigation and clinical collaboration remain human."
+  },
+  {
+    "slug": "biological-technicians",
+    "title": "Biological technicians",
+    "exposure": 5,
+    "complementarity": 5,
+    "complementarity_rationale": "AI aids data analysis and experimental monitoring, but lab work \u2014 pipetting, sample prep, equipment operation \u2014 remains manual. Mixed augmentation."
+  },
+  {
+    "slug": "boilermakers",
+    "title": "Boilermakers",
+    "exposure": 2,
+    "complementarity": 2,
+    "complementarity_rationale": "Heavy physical trade work in industrial settings. AI offers negligible productivity gains for welding, assembly, and installation in the field."
+  },
+  {
+    "slug": "bookkeeping-accounting-and-auditing-clerks",
+    "title": "Bookkeeping, accounting, and auditing clerks",
+    "exposure": 9,
+    "complementarity": 2,
+    "complementarity_rationale": "Routine data entry and transaction recording are precisely what AI automates. Very low augmentation \u2014 the tasks are rule-based and repetitive."
+  },
+  {
+    "slug": "broadcast-and-sound-engineering-technicians",
+    "title": "Broadcast, sound, and video technicians",
+    "exposure": 6,
+    "complementarity": 6,
+    "complementarity_rationale": "AI automates some mixing and editing tasks, but live production, equipment troubleshooting, and creative sound design benefit from AI tools while retaining human expertise."
+  },
+  {
+    "slug": "budget-analysts",
+    "title": "Budget analysts",
+    "exposure": 8,
+    "complementarity": 6,
+    "complementarity_rationale": "AI automates data gathering and variance analysis, but strategic budget recommendations, stakeholder communication, and organizational politics require human judgment."
+  },
+  {
+    "slug": "bus-drivers",
+    "title": "Bus drivers",
+    "exposure": 4,
+    "complementarity": 3,
+    "complementarity_rationale": "Autonomous vehicle technology is advancing but regulatory and safety barriers persist. Limited AI augmentation of the core driving task. Route optimization is modest."
+  },
+  {
+    "slug": "butchers-and-meat-cutters",
+    "title": "Butchers",
+    "exposure": 2,
+    "complementarity": 2,
+    "complementarity_rationale": "Physical cutting and processing with sensory judgment. Automation is advancing in industrial settings but retail/custom butchery remains manual."
+  },
+  {
+    "slug": "calibration-technologists-and-technicians",
+    "title": "Calibration technologists and technicians",
+    "exposure": 4,
+    "complementarity": 4,
+    "complementarity_rationale": "AI aids measurement analysis and documentation, but hands-on calibration of physical instruments requires precision manual work."
+  },
+  {
+    "slug": "cardiovascular-technologists-and-technicians",
+    "title": "Cardiovascular technologists and technicians",
+    "exposure": 4,
+    "complementarity": 5,
+    "complementarity_rationale": "AI improves image analysis and anomaly detection in cardiac diagnostics, but patient interaction, equipment operation, and clinical judgment remain human."
+  },
+  {
+    "slug": "career-and-technical-education-teachers",
+    "title": "Career and technical education teachers",
+    "exposure": 4,
+    "complementarity": 6,
+    "complementarity_rationale": "AI provides curriculum tools and personalized learning, but hands-on vocational training \u2014 demonstrating trades, supervising practice \u2014 is inherently physical and relational."
+  },
+  {
+    "slug": "carpenters",
+    "title": "Carpenters",
+    "exposure": 2,
+    "complementarity": 2,
+    "complementarity_rationale": "Physical construction work in variable environments. Each job is unique. AI offers minimal productivity gains for cutting, joining, and installing."
+  },
+  {
+    "slug": "cartographers-and-photogrammetrists",
+    "title": "Cartographers and photogrammetrists",
+    "exposure": 8,
+    "complementarity": 7,
+    "complementarity_rationale": "AI dramatically accelerates map generation, satellite image processing, and terrain analysis. Cartographers who use AI tools produce better maps faster. Creative and editorial judgment persists."
+  },
+  {
+    "slug": "cashiers",
+    "title": "Cashiers",
+    "exposure": 7,
+    "complementarity": 1,
+    "complementarity_rationale": "Self-checkout and automated payment systems directly replace the cashier function. Minimal augmentation \u2014 the role is transactional with no creative or relational component that AI enhances."
+  },
+  {
+    "slug": "chefs-and-head-cooks",
+    "title": "Chefs and head cooks",
+    "exposure": 3,
+    "complementarity": 4,
+    "complementarity_rationale": "AI aids menu optimization, inventory management, and recipe development. But cooking is physical, sensory, and creative. Modest augmentation of the planning layer."
+  },
+  {
+    "slug": "chemical-engineers",
+    "title": "Chemical engineers",
+    "exposure": 6,
+    "complementarity": 8,
+    "complementarity_rationale": "AI accelerates process simulation, molecular modeling, and optimization. Engineers become dramatically more productive with AI tools. Core design creativity and safety judgment remain human."
+  },
+  {
+    "slug": "chemical-technicians",
+    "title": "Chemical technicians",
+    "exposure": 5,
+    "complementarity": 5,
+    "complementarity_rationale": "AI aids data analysis and quality monitoring, but lab procedures and equipment operation remain manual. Mixed augmentation."
+  },
+  {
+    "slug": "chemists-and-materials-scientists",
+    "title": "Chemists and materials scientists",
+    "exposure": 7,
+    "complementarity": 8,
+    "complementarity_rationale": "AI transforms materials discovery, molecular simulation, and literature synthesis. Scientists who leverage AI explore vastly more chemical space. Experimental creativity remains human."
+  },
+  {
+    "slug": "childcare-workers",
+    "title": "Childcare workers",
+    "exposure": 2,
+    "complementarity": 2,
+    "complementarity_rationale": "Physical caregiving of children requires presence, patience, and emotional attunement. AI cannot substitute for human care. Minimal augmentation."
+  },
+  {
+    "slug": "chiropractors",
+    "title": "Chiropractors",
+    "exposure": 3,
+    "complementarity": 4,
+    "complementarity_rationale": "AI aids diagnostic imaging analysis, but treatment is entirely hands-on physical manipulation. Limited augmentation of the clinical decision layer."
+  },
+  {
+    "slug": "civil-engineering-technicians",
+    "title": "Civil engineering technologists and technicians",
+    "exposure": 6,
+    "complementarity": 5,
+    "complementarity_rationale": "AI aids calculation and drafting, but fieldwork, inspection, and site assessment remain physical. Moderate augmentation of desk-based tasks."
+  },
+  {
+    "slug": "civil-engineers",
+    "title": "Civil engineers",
+    "exposure": 6,
+    "complementarity": 8,
+    "complementarity_rationale": "AI transforms structural analysis, site modeling, and design optimization. Engineers who use AI tools deliver better designs faster. Judgment on safety, aesthetics, and community impact remains human."
+  },
+  {
+    "slug": "claims-adjusters-appraisers-examiners-and-investigators",
+    "title": "Claims adjusters, appraisers, examiners, and investigators",
+    "exposure": 7,
+    "complementarity": 4,
+    "complementarity_rationale": "AI automates initial claims triage and fraud detection, but complex claims requiring investigation, negotiation, and judgment retain human value. The routine end faces displacement."
+  },
+  {
+    "slug": "clinical-laboratory-technologists-and-technicians",
+    "title": "Clinical laboratory technologists and technicians",
+    "exposure": 5,
+    "complementarity": 5,
+    "complementarity_rationale": "AI improves diagnostic accuracy and anomaly flagging, but sample processing and equipment operation remain manual. Mixed augmentation of analytical vs physical tasks."
+  },
+  {
+    "slug": "coaches-and-scouts",
+    "title": "Coaches and scouts",
+    "exposure": 4,
+    "complementarity": 6,
+    "complementarity_rationale": "AI analytics transform game strategy and talent evaluation. Coaches who use AI gain competitive advantage. But motivation, team dynamics, and in-game decisions remain human."
+  },
+  {
+    "slug": "community-health-workers",
+    "title": "Community health workers",
+    "exposure": 3,
+    "complementarity": 5,
+    "complementarity_rationale": "AI personalizes health information and outreach. But community trust, cultural sensitivity, and face-to-face engagement are fundamentally human."
+  },
+  {
+    "slug": "compensation-and-benefits-managers",
+    "title": "Compensation and benefits managers",
+    "exposure": 7,
+    "complementarity": 6,
+    "complementarity_rationale": "AI automates benefits comparison and compliance checking, but strategic compensation design, employee negotiations, and organizational equity decisions require human judgment."
+  },
+  {
+    "slug": "compensation-benefits-and-job-analysis-specialists",
+    "title": "Compensation, benefits, and job analysis specialists",
+    "exposure": 8,
+    "complementarity": 6,
+    "complementarity_rationale": "AI automates survey analysis and job evaluation frameworks, but designing compensation strategies and navigating employee relations require human expertise."
+  },
+  {
+    "slug": "compliance-officers",
+    "title": "Compliance officers",
+    "exposure": 8,
+    "complementarity": 5,
+    "complementarity_rationale": "AI monitors regulatory changes and automates compliance reporting, but policy interpretation, organizational risk assessment, and stakeholder communication require human judgment."
+  },
+  {
+    "slug": "computer-and-information-research-scientists",
+    "title": "Computer and information research scientists",
+    "exposure": 9,
+    "complementarity": 9,
+    "complementarity_rationale": "AI is both the subject and the tool. Researchers who master AI methods can explore more hypotheses, run more experiments, and publish more insights. The field rewards AI fluency enormously."
+  },
+  {
+    "slug": "computer-and-information-systems-managers",
+    "title": "Computer and information systems managers",
+    "exposure": 7,
+    "complementarity": 8,
+    "complementarity_rationale": "AI augments system monitoring, capacity planning, and security analysis. Strategic IT leadership, vendor management, and organizational alignment become higher-leverage with AI tools."
+  },
+  {
+    "slug": "computer-hardware-engineers",
+    "title": "Computer hardware engineers",
+    "exposure": 8,
+    "complementarity": 7,
+    "complementarity_rationale": "AI aids chip design, simulation, and testing. But hardware engineering involves physical prototyping, manufacturing constraints, and integration challenges that require human expertise."
+  },
+  {
+    "slug": "computer-network-architects",
+    "title": "Computer network architects",
+    "exposure": 8,
+    "complementarity": 7,
+    "complementarity_rationale": "AI optimizes network design and identifies vulnerabilities, but architectural decisions about scalability, security trade-offs, and business requirements need human strategic thinking."
+  },
+  {
+    "slug": "computer-programmers",
+    "title": "Computer programmers",
+    "exposure": 9,
+    "complementarity": 5,
+    "complementarity_rationale": "AI code generation directly substitutes much routine programming. Senior programmers are augmented; junior roles face displacement. Net complementarity is mixed and declining."
+  },
+  {
+    "slug": "computer-support-specialists",
+    "title": "Computer support specialists",
+    "exposure": 8,
+    "complementarity": 4,
+    "complementarity_rationale": "AI chatbots handle tier-1 support effectively. Complex troubleshooting and user relationships retain human value, but the volume of human-needed support shrinks."
+  },
+  {
+    "slug": "computer-systems-analysts",
+    "title": "Computer systems analysts",
+    "exposure": 8,
+    "complementarity": 7,
+    "complementarity_rationale": "AI aids requirements analysis and system evaluation, but understanding organizational needs, facilitating stakeholder alignment, and designing solutions require human judgment. AI amplifies analytical capacity."
+  },
+  {
+    "slug": "concierges",
+    "title": "Concierges",
+    "exposure": 5,
+    "complementarity": 2,
+    "complementarity_rationale": "Personal service role requiring human relationship-building and local knowledge. AI cannot replicate the human judgment in problem-solving and personalized recommendations."
+  },
+  {
+    "slug": "conservation-scientists",
+    "title": "Conservation scientists and foresters",
+    "exposure": 4,
+    "complementarity": 6,
+    "complementarity_rationale": "AI aids satellite monitoring, species identification, and resource modeling. Fieldwork, stakeholder engagement, and policy judgment remain human. Moderate augmentation."
+  },
+  {
+    "slug": "construction-and-building-inspectors",
+    "title": "Construction and building inspectors",
+    "exposure": 5,
+    "complementarity": 5,
+    "complementarity_rationale": "AI aids code compliance checking and image analysis of structures, but on-site inspection, judgment about safety, and regulatory interaction remain human. Mixed."
+  },
+  {
+    "slug": "construction-equipment-operators",
+    "title": "Construction equipment operators",
+    "exposure": 3,
+    "complementarity": 3,
+    "complementarity_rationale": "Autonomous equipment is developing but most operation remains manual in unpredictable terrain. Limited AI augmentation of the core operating task."
+  },
+  {
+    "slug": "construction-laborers-and-helpers",
+    "title": "Construction laborers and helpers",
+    "exposure": 1,
+    "complementarity": 2,
+    "complementarity_rationale": "Physical labor on construction sites. Highly variable environments resist automation. Minimal AI augmentation."
+  },
+  {
+    "slug": "construction-managers",
+    "title": "Construction managers",
+    "exposure": 5,
+    "complementarity": 7,
+    "complementarity_rationale": "AI aids scheduling optimization, cost estimation, and risk analysis. Managers who use AI tools coordinate more effectively. On-site leadership and stakeholder management remain human."
+  },
+  {
+    "slug": "cooks",
+    "title": "Cooks",
+    "exposure": 3,
+    "complementarity": 2,
+    "complementarity_rationale": "Physical food preparation with sensory judgment. AI offers minimal augmentation of the actual cooking process."
+  },
+  {
+    "slug": "correctional-officers",
+    "title": "Correctional officers and bailiffs",
+    "exposure": 3,
+    "complementarity": 3,
+    "complementarity_rationale": "Physical security role requiring human presence and judgment in unpredictable situations. AI aids monitoring but cannot substitute for human authority and de-escalation."
+  },
+  {
+    "slug": "cost-estimators",
+    "title": "Cost estimators",
+    "exposure": 8,
+    "complementarity": 5,
+    "complementarity_rationale": "AI automates data-driven estimation from historical projects, partially displacing routine estimating. Complex custom projects still need human judgment. Mixed."
+  },
+  {
+    "slug": "court-reporters",
+    "title": "Court reporters and simultaneous captioners",
+    "exposure": 9,
+    "complementarity": 3,
+    "complementarity_rationale": "AI speech-to-text directly displaces much of this role. Real-time accuracy in complex legal proceedings retains some human value, but the trend is strongly toward displacement."
+  },
+  {
+    "slug": "craft-and-fine-artists",
+    "title": "Craft and fine artists",
+    "exposure": 6,
+    "complementarity": 8,
+    "complementarity_rationale": "AI aids inspiration and technical execution, but artistic vision, originality, and the emotional resonance of human-created work are irreplaceable."
+  },
+  {
+    "slug": "credit-counselors",
+    "title": "Credit counselors",
+    "exposure": 7,
+    "complementarity": 6,
+    "complementarity_rationale": "AI provides screening tools and therapeutic exercises, but the therapeutic relationship \u2014 empathy, trust, nuanced understanding \u2014 is fundamentally human. AI augments intake and monitoring."
+  },
+  {
+    "slug": "customer-service-representatives",
+    "title": "Customer service representatives",
+    "exposure": 9,
+    "complementarity": 2,
+    "complementarity_rationale": "AI chatbots handle the majority of routine inquiries. Complex escalations retain human value, but the volume of human-needed interactions shrinks dramatically."
+  },
+  {
+    "slug": "dancers-and-choreographers",
+    "title": "Dancers and choreographers",
+    "exposure": 2,
+    "complementarity": 8,
+    "complementarity_rationale": "Performance and creative choreography are fundamentally human. AI aids training analysis and movement visualization but cannot replace the dancer's craft and audience connection."
+  },
+  {
+    "slug": "data-scientists",
+    "title": "Data scientists",
+    "exposure": 9,
+    "complementarity": 8,
+    "complementarity_rationale": "AI automates data processing and model training, but problem formulation, interpretation, and strategic recommendation require human insight and domain expertise."
+  },
+  {
+    "slug": "database-administrators",
+    "title": "Database administrators and architects",
+    "exposure": 9,
+    "complementarity": 5,
+    "complementarity_rationale": "AI automates routine maintenance, tuning, and monitoring. Strategic database architecture and complex migration planning retain human value, but routine DBA work is displaced."
+  },
+  {
+    "slug": "delivery-truck-drivers-and-driver-sales-workers",
+    "title": "Delivery truck drivers and driver/sales workers",
+    "exposure": 3,
+    "complementarity": 3,
+    "complementarity_rationale": "Autonomous vehicle technology is advancing but regulatory barriers persist. Limited AI augmentation of the core driving task. Relationship sales are the only human-retaining component."
+  },
+  {
+    "slug": "dental-and-ophthalmic-laboratory-technicians-and-medical-appliance-technicians",
+    "title": "Dental and ophthalmic laboratory technicians and medical appliance technicians",
+    "exposure": 5,
+    "complementarity": 4,
+    "complementarity_rationale": "AI aids design and quality checking, but precision fabrication and assembly of medical devices remains hands-on manual work."
+  },
+  {
+    "slug": "dental-assistants",
+    "title": "Dental assistants",
+    "exposure": 3,
+    "complementarity": 3,
+    "complementarity_rationale": "Physical chairside work assisting dentists. AI aids scheduling and X-ray analysis but cannot hand instruments or comfort patients."
+  },
+  {
+    "slug": "dental-hygienists",
+    "title": "Dental hygienists",
+    "exposure": 2,
+    "complementarity": 3,
+    "complementarity_rationale": "Hands-on cleaning and patient education. AI aids diagnostic screening but the core work is physical and interpersonal."
+  },
+  {
+    "slug": "dentists",
+    "title": "Dentists",
+    "exposure": 3,
+    "complementarity": 6,
+    "complementarity_rationale": "AI aids prosthetic design and digital modeling. But surgical procedures, patient management, and aesthetic judgment require human expertise."
+  },
+  {
+    "slug": "desktop-publishers",
+    "title": "Desktop publishers",
+    "exposure": 9,
+    "complementarity": 2,
+    "complementarity_rationale": "Physical operation of printing equipment. Automation continues but press operation, setup, and quality control remain manual."
+  },
+  {
+    "slug": "diagnostic-medical-sonographers",
+    "title": "Diagnostic medical sonographers",
+    "exposure": 5,
+    "complementarity": 5,
+    "complementarity_rationale": "AI aids image interpretation and anomaly detection, but patient positioning, probe operation, and clinical judgment during the scan remain human."
+  },
+  {
+    "slug": "diesel-service-technicians-and-mechanics",
+    "title": "Diesel service technicians and mechanics",
+    "exposure": 3,
+    "complementarity": 3,
+    "complementarity_rationale": "AI aids engine diagnostics via sensor data, but hands-on repair of diesel engines in varied settings is manual and skill-based."
+  },
+  {
+    "slug": "dietitians-and-nutritionists",
+    "title": "Dietitians and nutritionists",
+    "exposure": 6,
+    "complementarity": 6,
+    "complementarity_rationale": "AI personalizes dietary recommendations and tracks nutritional data. But behavior change counseling and clinical judgment in complex cases remain human."
+  },
+  {
+    "slug": "drafters",
+    "title": "Drafters",
+    "exposure": 9,
+    "complementarity": 4,
+    "complementarity_rationale": "AI-powered CAD tools automate much routine drafting. Complex custom drafting retains human value, but the productivity gain means fewer drafters are needed."
+  },
+  {
+    "slug": "drywall-and-ceiling-tile-installers-and-tapers",
+    "title": "Drywall installers, ceiling tile installers, and tapers",
+    "exposure": 1,
+    "complementarity": 2,
+    "complementarity_rationale": "Physical construction finishing work. Each installation is unique to the space. Minimal AI augmentation."
+  },
+  {
+    "slug": "economists",
+    "title": "Economists",
+    "exposure": 9,
+    "complementarity": 8,
+    "complementarity_rationale": "AI accelerates data analysis, model building, and literature review. Economists who use AI tools produce more and better research. Theoretical creativity and policy judgment remain human."
+  },
+  {
+    "slug": "editors",
+    "title": "Editors",
+    "exposure": 9,
+    "complementarity": 7,
+    "complementarity_rationale": "AI handles grammar and style checking, but substantive editing \u2014 narrative structure, voice, audience judgment \u2014 requires human editorial skill. AI makes good editors better."
+  },
+  {
+    "slug": "electrical-and-electronics-engineering-technicians",
+    "title": "Electrical and electronic engineering technologists and technicians",
+    "exposure": 5,
+    "complementarity": 5,
+    "complementarity_rationale": "AI aids circuit analysis and simulations, but hands-on testing and field troubleshooting remain physical tasks."
+  },
+  {
+    "slug": "electrical-and-electronics-engineers",
+    "title": "Electrical and electronics engineers",
+    "exposure": 7,
+    "complementarity": 8,
+    "complementarity_rationale": "AI transforms circuit design, simulation, and testing. Engineers who use AI tools iterate faster and optimize better. Physical prototyping and system integration judgment remain human."
+  },
+  {
+    "slug": "electrical-and-electronics-installers-and-repairers",
+    "title": "Electrical and electronics installers and repairers",
+    "exposure": 3,
+    "complementarity": 3,
+    "complementarity_rationale": "Hands-on installation and repair in variable environments. AI aids diagnostics but cannot perform physical work."
+  },
+  {
+    "slug": "line-installers-and-repairers",
+    "title": "Electrical power-line installers and repairers",
+    "exposure": 2,
+    "complementarity": 2,
+    "complementarity_rationale": "Physical work on utility infrastructure. Climbing poles and splicing cable cannot be automated. Negligible AI augmentation."
+  },
+  {
+    "slug": "electricians",
+    "title": "Electricians",
+    "exposure": 2,
+    "complementarity": 3,
+    "complementarity_rationale": "Physical wiring and installation in unique building environments. AI aids code lookup and load calculation but cannot pull wire or terminate connections."
+  },
+  {
+    "slug": "electro-mechanical-technicians",
+    "title": "Electro-mechanical and mechatronics technologists and technicians",
+    "exposure": 4,
+    "complementarity": 4,
+    "complementarity_rationale": "AI aids diagnostics and testing, but hands-on assembly and repair of electromechanical systems remain manual. Modest augmentation."
+  },
+  {
+    "slug": "elementary-middle-and-high-school-principals",
+    "title": "Elementary, middle, and high school principals",
+    "exposure": 6,
+    "complementarity": 7,
+    "complementarity_rationale": "AI aids scheduling, data analysis, and accountability reporting. But instructional leadership, school culture, and teacher development are fundamentally human."
+  },
+  {
+    "slug": "elevator-installers-and-repairers",
+    "title": "Elevator and escalator installers and repairers",
+    "exposure": 3,
+    "complementarity": 3,
+    "complementarity_rationale": "Specialized physical trade in confined spaces. AI aids diagnostics via sensor data but installation and repair are manual."
+  },
+  {
+    "slug": "emergency-management-directors",
+    "title": "Emergency management directors",
+    "exposure": 6,
+    "complementarity": 7,
+    "complementarity_rationale": "AI aids disaster modeling, resource optimization, and communication. Directors who use AI respond more effectively. But crisis leadership, interagency coordination, and public communication remain human."
+  },
+  {
+    "slug": "emts-and-paramedics",
+    "title": "EMTs and paramedics",
+    "exposure": 3,
+    "complementarity": 4,
+    "complementarity_rationale": "AI aids triage protocols and diagnostic decision support. But patient stabilization, extraction, and transport are physical and time-critical. Limited augmentation."
+  },
+  {
+    "slug": "entertainment-and-recreation-managers",
+    "title": "Entertainment and recreation managers",
+    "exposure": 5,
+    "complementarity": 7,
+    "complementarity_rationale": "AI optimizes operations and marketing analytics. But creative programming, audience engagement, and crisis management in live events remain human."
+  },
+  {
+    "slug": "environmental-engineering-technicians",
+    "title": "Environmental engineering technologists and technicians",
+    "exposure": 5,
+    "complementarity": 5,
+    "complementarity_rationale": "AI aids environmental modeling and data analysis, but fieldwork and equipment operation remain manual."
+  },
+  {
+    "slug": "environmental-engineers",
+    "title": "Environmental engineers",
+    "exposure": 6,
+    "complementarity": 8,
+    "complementarity_rationale": "AI accelerates contamination modeling, compliance analysis, and remediation design. Engineers who use AI tools deliver better solutions faster."
+  },
+  {
+    "slug": "environmental-science-and-protection-technicians",
+    "title": "Environmental science and protection technicians",
+    "exposure": 4,
+    "complementarity": 5,
+    "complementarity_rationale": "AI aids sample analysis and monitoring data interpretation, but fieldwork and sample collection remain physical. Mixed augmentation."
+  },
+  {
+    "slug": "environmental-scientists-and-specialists",
+    "title": "Environmental scientists and specialists",
+    "exposure": 6,
+    "complementarity": 7,
+    "complementarity_rationale": "AI transforms data analysis, satellite monitoring, and impact modeling. Scientists who use AI tools produce more comprehensive assessments. Field judgment and policy communication remain human."
+  },
+  {
+    "slug": "epidemiologists",
+    "title": "Epidemiologists",
+    "exposure": 7,
+    "complementarity": 8,
+    "complementarity_rationale": "AI revolutionizes disease surveillance, outbreak modeling, and genomic analysis. Epidemiologists who use AI track and respond to health threats far more effectively."
+  },
+  {
+    "slug": "exercise-physiologists",
+    "title": "Exercise physiologists",
+    "exposure": 4,
+    "complementarity": 4,
+    "complementarity_rationale": "AI aids fitness programming and health monitoring, but hands-on assessment, rehabilitation guidance, and patient motivation are physical and interpersonal."
+  },
+  {
+    "slug": "farmers-ranchers-and-other-agricultural-managers",
+    "title": "Farmers, ranchers, and other agricultural managers",
+    "exposure": 4,
+    "complementarity": 4,
+    "complementarity_rationale": "AI aids crop/livestock monitoring, weather analysis, and financial management. But field judgment, equipment operation, and market decisions require human expertise."
+  },
+  {
+    "slug": "fashion-designers",
+    "title": "Fashion designers",
+    "exposure": 7,
+    "complementarity": 8,
+    "complementarity_rationale": "AI accelerates trend analysis, pattern generation, and fabric simulation. Designers who use AI explore more creative options faster. Aesthetic vision and brand storytelling remain human."
+  },
+  {
+    "slug": "film-and-video-editors-and-camera-operators",
+    "title": "Film and video editors and camera operators",
+    "exposure": 7,
+    "complementarity": 7,
+    "complementarity_rationale": "AI automates rough cuts, color grading, and rotoscoping. Editors who use AI tools work faster on creative decisions. Narrative judgment and artistic vision persist."
+  },
+  {
+    "slug": "financial-analysts",
+    "title": "Financial analysts",
+    "exposure": 9,
+    "complementarity": 7,
+    "complementarity_rationale": "AI processes more data faster and automates routine valuation models. Analysts who use AI produce deeper insights. But client advisory, market intuition, and strategic recommendations remain human."
+  },
+  {
+    "slug": "financial-clerks",
+    "title": "Financial clerks",
+    "exposure": 9,
+    "complementarity": 2,
+    "complementarity_rationale": "Routine data entry, invoice processing, and record-keeping are core AI automation targets. Very low augmentation potential."
+  },
+  {
+    "slug": "financial-examiners",
+    "title": "Financial examiners",
+    "exposure": 8,
+    "complementarity": 6,
+    "complementarity_rationale": "AI automates compliance screening and pattern detection, but complex investigations, judgment calls, and regulatory interaction retain human value."
+  },
+  {
+    "slug": "financial-managers",
+    "title": "Financial managers",
+    "exposure": 7,
+    "complementarity": 8,
+    "complementarity_rationale": "AI augments forecasting, risk modeling, and reporting. Financial leaders who use AI make better-informed strategic decisions. Stakeholder management and organizational strategy remain human."
+  },
+  {
+    "slug": "fire-inspectors-and-investigators",
+    "title": "Fire inspectors",
+    "exposure": 4,
+    "complementarity": 5,
+    "complementarity_rationale": "AI aids evidence analysis and pattern recognition, but on-site investigation and code enforcement require physical presence and judgment."
+  },
+  {
+    "slug": "firefighters",
+    "title": "Firefighters",
+    "exposure": 3,
+    "complementarity": 3,
+    "complementarity_rationale": "Physical emergency response in dangerous, unpredictable environments. AI aids dispatch and building analysis but cannot fight fires. Human courage and teamwork are irreplaceable."
+  },
+  {
+    "slug": "fishers-and-related-fishing-workers",
+    "title": "Fishing and hunting workers",
+    "exposure": 2,
+    "complementarity": 2,
+    "complementarity_rationale": "Physical outdoor work with unpredictable environments and manual skill. AI offers minimal augmentation for catching and processing fish."
+  },
+  {
+    "slug": "fitness-trainers-and-instructors",
+    "title": "Fitness trainers and instructors",
+    "exposure": 3,
+    "complementarity": 3,
+    "complementarity_rationale": "Physical demonstration, hands-on correction, and personal motivation are core to the role. AI fitness apps compete at the low end but personal training is relational."
+  },
+  {
+    "slug": "flight-attendants",
+    "title": "Flight attendants",
+    "exposure": 3,
+    "complementarity": 2,
+    "complementarity_rationale": "In-person safety and service role on aircraft. AI cannot serve passengers or manage emergencies in a cabin. Minimal augmentation."
+  },
+  {
+    "slug": "tile-and-marble-setters",
+    "title": "Flooring installers and tile and stone setters",
+    "exposure": 1,
+    "complementarity": 2,
+    "complementarity_rationale": "Physical installation requiring manual skill and artistic judgment. Each job is unique. Negligible AI augmentation."
+  },
+  {
+    "slug": "floral-designers",
+    "title": "Floral designers",
+    "exposure": 3,
+    "complementarity": 3,
+    "complementarity_rationale": "Physical creative craft. AI aids design inspiration but cannot arrange flowers. Limited augmentation."
+  },
+  {
+    "slug": "food-and-beverage-serving-and-related-workers",
+    "title": "Food and beverage serving and related workers",
+    "exposure": 3,
+    "complementarity": 2,
+    "complementarity_rationale": "Physical service work. Automation exists (ordering kiosks) but serving, clearing, and hospitality remain human."
+  },
+  {
+    "slug": "food-preparation-workers",
+    "title": "Food preparation workers",
+    "exposure": 2,
+    "complementarity": 2,
+    "complementarity_rationale": "Physical food prep requires hand skills and sensory judgment. AI offers minimal augmentation of the actual preparation work."
+  },
+  {
+    "slug": "food-and-tobacco-processing-workers",
+    "title": "Food processing equipment workers",
+    "exposure": 3,
+    "complementarity": 3,
+    "complementarity_rationale": "Physical operation of food processing equipment. Automation advances but human monitoring and adjustment persist. Low augmentation."
+  },
+  {
+    "slug": "food-service-managers",
+    "title": "Food service managers",
+    "exposure": 4,
+    "complementarity": 5,
+    "complementarity_rationale": "AI aids inventory, scheduling, and demand forecasting. But staff management, customer experience, and crisis handling remain human. Moderate augmentation."
+  },
+  {
+    "slug": "forensic-science-technicians",
+    "title": "Forensic science technicians",
+    "exposure": 5,
+    "complementarity": 6,
+    "complementarity_rationale": "AI aids pattern analysis and evidence classification, but evidence collection, expert testimony, and investigative judgment require human expertise."
+  },
+  {
+    "slug": "forest-and-conservation-workers",
+    "title": "Forest and conservation workers",
+    "exposure": 2,
+    "complementarity": 3,
+    "complementarity_rationale": "Physical outdoor forestry work. Chainsaws, brushing, and environmental judgment remain manual. Low AI augmentation."
+  },
+  {
+    "slug": "fundraisers",
+    "title": "Fundraisers",
+    "exposure": 7,
+    "complementarity": 6,
+    "complementarity_rationale": "AI aids donor research, communication personalization, and analytics. But relationship-building, storytelling, and event management retain strong human value."
+  },
+  {
+    "slug": "funeral-service-occupations",
+    "title": "Funeral service workers",
+    "exposure": 3,
+    "complementarity": 3,
+    "complementarity_rationale": "Interpersonal grief counseling, logistical coordination, and physical preparation. AI aids scheduling but core work is human and ceremonial."
+  },
+  {
+    "slug": "gaming-services-occupations",
+    "title": "Gambling services workers",
+    "exposure": 4,
+    "complementarity": 3,
+    "complementarity_rationale": "Physical casino and gaming floor work. AI aids surveillance but dealing, hosting, and customer interaction remain human."
+  },
+  {
+    "slug": "general-maintenance-and-repair-workers",
+    "title": "General maintenance and repair workers",
+    "exposure": 2,
+    "complementarity": 3,
+    "complementarity_rationale": "Diverse physical repair tasks across building systems. AI aids troubleshooting but hands-on work in unpredictable settings resists automation."
+  },
+  {
+    "slug": "general-office-clerks",
+    "title": "General office clerks",
+    "exposure": 9,
+    "complementarity": 3,
+    "complementarity_rationale": "AI automates routine data entry and scheduling, but complex document management and customer support require human judgment. Moderate displacement."
+  },
+  {
+    "slug": "genetic-counselors",
+    "title": "Genetic counselors",
+    "exposure": 6,
+    "complementarity": 7,
+    "complementarity_rationale": "AI improves genomic interpretation and risk modeling, but communicating results, guiding reproductive decisions, and providing emotional support require deep human empathy."
+  },
+  {
+    "slug": "geographers",
+    "title": "Geographers",
+    "exposure": 8,
+    "complementarity": 7,
+    "complementarity_rationale": "AI transforms spatial analysis, satellite data processing, and mapping. Geographers who use AI tools produce richer analyses. Theoretical interpretation remains human."
+  },
+  {
+    "slug": "geological-and-petroleum-technicians",
+    "title": "Geological and hydrologic technicians",
+    "exposure": 5,
+    "complementarity": 5,
+    "complementarity_rationale": "AI aids sample analysis and data processing, but fieldwork and equipment operation remain physical."
+  },
+  {
+    "slug": "geoscientists",
+    "title": "Geoscientists",
+    "exposure": 5,
+    "complementarity": 7,
+    "complementarity_rationale": "AI accelerates subsurface modeling, seismic analysis, and resource estimation. Scientists who use AI make better predictions. Field judgment and interpretation persist."
+  },
+  {
+    "slug": "glaziers",
+    "title": "Glaziers",
+    "exposure": 2,
+    "complementarity": 2,
+    "complementarity_rationale": "Physical installation of glass in buildings. Each job is unique. AI offers negligible augmentation."
+  },
+  {
+    "slug": "graphic-designers",
+    "title": "Graphic designers",
+    "exposure": 9,
+    "complementarity": 6,
+    "complementarity_rationale": "AI generates imagery and layouts, partially displacing routine design work. But brand strategy, client communication, and creative direction retain human value. Mixed \u2014 junior roles face displacement."
+  },
+  {
+    "slug": "grounds-maintenance-workers",
+    "title": "Grounds maintenance workers",
+    "exposure": 1,
+    "complementarity": 2,
+    "complementarity_rationale": "Physical outdoor work. Robotic mowers exist but most landscaping requires human judgment and manual labor."
+  },
+  {
+    "slug": "hand-laborers-and-material-movers",
+    "title": "Hand laborers and material movers",
+    "exposure": 2,
+    "complementarity": 2,
+    "complementarity_rationale": "Physical material handling. Automation advances in warehouses but general labor remains manual. Minimal augmentation."
+  },
+  {
+    "slug": "hazardous-materials-removal-workers",
+    "title": "Hazardous materials removal workers",
+    "exposure": 2,
+    "complementarity": 3,
+    "complementarity_rationale": "Dangerous physical work in contaminated environments. AI aids detection but cannot perform removal. Human risk-taking is irreplaceable."
+  },
+  {
+    "slug": "health-and-safety-engineers",
+    "title": "Health and safety engineers",
+    "exposure": 5,
+    "complementarity": 7,
+    "complementarity_rationale": "AI aids risk modeling, incident analysis, and compliance monitoring. Engineers who use AI identify hazards more comprehensively. Judgment about acceptable risk and organizational change remains human."
+  },
+  {
+    "slug": "health-educators",
+    "title": "Health education specialists",
+    "exposure": 6,
+    "complementarity": 6,
+    "complementarity_rationale": "AI personalizes health education content and tracks engagement, but motivational counseling, behavior change support, and community relationships require human expertise."
+  },
+  {
+    "slug": "health-information-technologists-and-medical-registrars",
+    "title": "Health information technologists and medical registrars",
+    "exposure": 8,
+    "complementarity": 4,
+    "complementarity_rationale": "AI automates coding, record management, and data quality checks. Core tasks are rule-based and digital \u2014 limited augmentation, more displacement."
+  },
+  {
+    "slug": "heating-air-conditioning-and-refrigeration-mechanics-and-installers",
+    "title": "Heating, air conditioning, and refrigeration mechanics and installers",
+    "exposure": 2,
+    "complementarity": 3,
+    "complementarity_rationale": "Physical installation and repair of HVAC systems. AI aids diagnostics but cannot perform manual work in variable environments."
+  },
+  {
+    "slug": "heavy-and-tractor-trailer-truck-drivers",
+    "title": "Heavy and tractor-trailer truck drivers",
+    "exposure": 5,
+    "complementarity": 3,
+    "complementarity_rationale": "Autonomous vehicle technology is advancing but full deployment is years away. Limited AI augmentation of the core driving task. Highest displacement risk in transportation."
+  },
+  {
+    "slug": "heavy-vehicle-and-mobile-equipment-service-technicians",
+    "title": "Heavy vehicle and mobile equipment service technicians",
+    "exposure": 3,
+    "complementarity": 3,
+    "complementarity_rationale": "Physical repair of large equipment. AI aids diagnostics but hands-on work in the field is irreplaceable."
+  },
+  {
+    "slug": "high-school-teachers",
+    "title": "High school teachers",
+    "exposure": 7,
+    "complementarity": 7,
+    "complementarity_rationale": "AI provides personalized learning, grading assistance, and content creation. Teachers who use AI differentiate instruction better. Mentorship, classroom management, and adolescent support remain human."
+  },
+  {
+    "slug": "historians",
+    "title": "Historians",
+    "exposure": 7,
+    "complementarity": 7,
+    "complementarity_rationale": "AI accelerates archival research, text analysis, and source discovery. Historians who use AI cover more ground. Interpretive narrative, argument construction, and contextual judgment remain human."
+  },
+  {
+    "slug": "home-health-aides-and-personal-care-aides",
+    "title": "Home health and personal care aides",
+    "exposure": 2,
+    "complementarity": 2,
+    "complementarity_rationale": "Physical caregiving \u2014 bathing, dressing, feeding, companionship. AI cannot substitute for human touch and presence in home care."
+  },
+  {
+    "slug": "human-resources-managers",
+    "title": "Human resources managers",
+    "exposure": 7,
+    "complementarity": 7,
+    "complementarity_rationale": "AI augments recruiting, analytics, and compliance. HR leaders who use AI make more data-driven decisions. But organizational development, employee relations, and culture-shaping remain deeply human."
+  },
+  {
+    "slug": "human-resources-specialists",
+    "title": "Human resources specialists",
+    "exposure": 7,
+    "complementarity": 5,
+    "complementarity_rationale": "AI automates screening, scheduling, and routine inquiries. Complex employee relations and strategic HR retain human value, but transactional HR work faces displacement."
+  },
+  {
+    "slug": "hydrologists",
+    "title": "Hydrologists",
+    "exposure": 6,
+    "complementarity": 7,
+    "complementarity_rationale": "AI transforms watershed modeling and climate impact analysis. Hydrologists who use AI make better predictions. But fieldwork, policy advising, and environmental interpretation remain human."
+  },
+  {
+    "slug": "industrial-designers",
+    "title": "Industrial designers",
+    "exposure": 8,
+    "complementarity": 8,
+    "complementarity_rationale": "AI accelerates 3D modeling, material simulation, and user research analysis. Designers who use AI tools iterate faster and explore more possibilities. Aesthetic judgment and user empathy persist."
+  },
+  {
+    "slug": "industrial-engineering-technicians",
+    "title": "Industrial engineering technologists and technicians",
+    "exposure": 6,
+    "complementarity": 5,
+    "complementarity_rationale": "AI aids simulations and efficiency analysis, but hands-on line supervision and equipment testing remain manual."
+  },
+  {
+    "slug": "industrial-engineers",
+    "title": "Industrial engineers",
+    "exposure": 7,
+    "complementarity": 8,
+    "complementarity_rationale": "AI transforms process optimization, simulation, and quality control. Engineers who use AI deliver better efficiency gains. System thinking and organizational change management remain human."
+  },
+  {
+    "slug": "industrial-machinery-mechanics-and-maintenance-workers-and-millwrights",
+    "title": "Industrial machinery mechanics, machinery maintenance workers, and millwrights",
+    "exposure": 3,
+    "complementarity": 3,
+    "complementarity_rationale": "Physical installation and repair of industrial machinery. Skilled trade requiring hands-on work in factories. Limited AI augmentation."
+  },
+  {
+    "slug": "industrial-production-managers",
+    "title": "Industrial production managers",
+    "exposure": 6,
+    "complementarity": 7,
+    "complementarity_rationale": "AI augments data analysis, operational monitoring, and decision support. Managers who use AI optimize better. But leadership, culture-building, and crisis management remain human."
+  },
+  {
+    "slug": "information-clerks",
+    "title": "Information clerks",
+    "exposure": 7,
+    "complementarity": 2,
+    "complementarity_rationale": "AI chatbots and automated systems directly substitute routine reception. Human receptionists persist for premium environments but the role contracts."
+  },
+  {
+    "slug": "information-security-analysts",
+    "title": "Information security analysts",
+    "exposure": 8,
+    "complementarity": 8,
+    "complementarity_rationale": "AI is essential for threat detection and response at scale. Security analysts who master AI tools defend more effectively. But adversarial thinking, incident response strategy, and organizational risk assessment remain human."
+  },
+  {
+    "slug": "instructional-coordinators",
+    "title": "Instructional coordinators",
+    "exposure": 7,
+    "complementarity": 7,
+    "complementarity_rationale": "AI aids curriculum analysis, assessment design, and teacher effectiveness tracking. Coordinators who use AI develop better programs. Educational philosophy and teacher coaching remain human."
+  },
+  {
+    "slug": "insulation-workers",
+    "title": "Insulation workers",
+    "exposure": 2,
+    "complementarity": 2,
+    "complementarity_rationale": "Physical installation of insulation materials. Manual work in construction environments. Negligible AI augmentation."
+  },
+  {
+    "slug": "insurance-sales-agents",
+    "title": "Insurance sales agents",
+    "exposure": 7,
+    "complementarity": 5,
+    "complementarity_rationale": "AI automates quoting, comparison, and basic sales. Complex commercial policies and relationship-based advisory retain human value. Mixed \u2014 commodity insurance shifts to AI."
+  },
+  {
+    "slug": "insurance-underwriters",
+    "title": "Insurance underwriters",
+    "exposure": 9,
+    "complementarity": 4,
+    "complementarity_rationale": "AI automates risk scoring and pricing for standard policies. Complex or novel risks retain human judgment, but the volume of human-needed underwriting shrinks."
+  },
+  {
+    "slug": "interior-designers",
+    "title": "Interior designers",
+    "exposure": 7,
+    "complementarity": 8,
+    "complementarity_rationale": "AI generates design concepts, 3D visualizations, and material palettes. Designers who use AI present more options faster. Client relationship, spatial judgment, and aesthetic vision persist."
+  },
+  {
+    "slug": "interpreters-and-translators",
+    "title": "Interpreters and translators",
+    "exposure": 9,
+    "complementarity": 4,
+    "complementarity_rationale": "AI translation is increasingly capable for standard content, displacing routine translation. Literary, legal, and simultaneous interpretation retain human value, but the field contracts."
+  },
+  {
+    "slug": "structural-iron-and-steel-workers",
+    "title": "Ironworkers",
+    "exposure": 1,
+    "complementarity": 2,
+    "complementarity_rationale": "Physical construction work at height with heavy materials. Extremely manual and environmentally variable. Negligible AI augmentation."
+  },
+  {
+    "slug": "janitors-and-building-cleaners",
+    "title": "Janitors and building cleaners",
+    "exposure": 1,
+    "complementarity": 2,
+    "complementarity_rationale": "Physical cleaning work. Robotic vacuums exist but most janitorial work requires human adaptability in varied environments."
+  },
+  {
+    "slug": "jewelers-and-precious-stone-and-metal-workers",
+    "title": "Jewelers and precious stone and metal workers",
+    "exposure": 4,
+    "complementarity": 3,
+    "complementarity_rationale": "Fine manual craft. AI aids design but fabrication requires human dexterity and artistic judgment. Limited augmentation."
+  },
+  {
+    "slug": "judges-and-hearing-officers",
+    "title": "Judges and hearing officers",
+    "exposure": 7,
+    "complementarity": 6,
+    "complementarity_rationale": "AI aids legal research and case analysis. But judicial reasoning, courtroom management, and the authority of human judgment in justice are irreplaceable. AI augments preparation."
+  },
+  {
+    "slug": "kindergarten-and-elementary-school-teachers",
+    "title": "Kindergarten and elementary school teachers",
+    "exposure": 6,
+    "complementarity": 7,
+    "complementarity_rationale": "AI provides adaptive learning tools and administrative relief. Teachers who use AI personalize better. But nurturing young children's social-emotional development is irreplaceably human."
+  },
+  {
+    "slug": "labor-relations-specialists",
+    "title": "Labor relations specialists",
+    "exposure": 7,
+    "complementarity": 6,
+    "complementarity_rationale": "AI aids grievance data analysis and compliance tracking. But negotiation, conflict resolution, and stakeholder relationships remain human-centered."
+  },
+  {
+    "slug": "landscape-architects",
+    "title": "Landscape architects",
+    "exposure": 7,
+    "complementarity": 8,
+    "complementarity_rationale": "AI transforms site analysis, design generation, and environmental modeling. Architects who use AI explore more design options. Community engagement and aesthetic vision remain human."
+  },
+  {
+    "slug": "lawyers",
+    "title": "Lawyers",
+    "exposure": 8,
+    "complementarity": 8,
+    "complementarity_rationale": "AI dramatically accelerates legal research, document review, and contract analysis. Lawyers who use AI are far more productive. Courtroom advocacy, negotiation, and strategic counsel remain human."
+  },
+  {
+    "slug": "librarians",
+    "title": "Librarians and library media specialists",
+    "exposure": 7,
+    "complementarity": 6,
+    "complementarity_rationale": "AI aids cataloging, search, and recommendation. But community programming, information literacy instruction, and research consultation retain human value."
+  },
+  {
+    "slug": "library-technicians-and-assistants",
+    "title": "Library technicians and assistants",
+    "exposure": 7,
+    "complementarity": 4,
+    "complementarity_rationale": "AI aids cataloging and patron systems, but shelving, patron interaction, and collection curation remain hands-on."
+  },
+  {
+    "slug": "licensed-practical-and-licensed-vocational-nurses",
+    "title": "Licensed practical and licensed vocational nurses",
+    "exposure": 4,
+    "complementarity": 4,
+    "complementarity_rationale": "AI aids medication management and patient monitoring, but bedside care \u2014 wound dressing, vital signs, patient comfort \u2014 is physical and interpersonal."
+  },
+  {
+    "slug": "loan-officers",
+    "title": "Loan officers",
+    "exposure": 8,
+    "complementarity": 4,
+    "complementarity_rationale": "AI automates credit scoring and routine approval decisions. Complex commercial lending and relationship banking retain human value, but standard consumer lending shifts to AI."
+  },
+  {
+    "slug": "lodging-managers",
+    "title": "Lodging managers",
+    "exposure": 5,
+    "complementarity": 6,
+    "complementarity_rationale": "AI optimizes occupancy, pricing, and guest communication. But staff management, customer service recovery, and property-specific decisions require human judgment."
+  },
+  {
+    "slug": "logging-workers",
+    "title": "Logging workers",
+    "exposure": 2,
+    "complementarity": 2,
+    "complementarity_rationale": "Physical forestry work with heavy equipment. Dangerous and environmentally variable. Minimal AI augmentation."
+  },
+  {
+    "slug": "logisticians",
+    "title": "Logisticians",
+    "exposure": 7,
+    "complementarity": 6,
+    "complementarity_rationale": "AI optimizes supply chains, routing, and inventory. But crisis logistics, supplier relationships, and strategic sourcing decisions retain human value. Significant augmentation of analytical work."
+  },
+  {
+    "slug": "machinists-and-tool-and-die-makers",
+    "title": "Machinists and tool and die makers",
+    "exposure": 4,
+    "complementarity": 4,
+    "complementarity_rationale": "AI/CNC aids precision manufacturing, but custom tool design and hand finishing require expertise. Transition toward programming rather than manual crafting."
+  },
+  {
+    "slug": "management-analysts",
+    "title": "Management analysts",
+    "exposure": 7,
+    "complementarity": 7,
+    "complementarity_rationale": "AI accelerates data analysis, benchmarking, and report generation. Consultants who use AI deliver richer insights faster. Client relationships, organizational change, and strategic judgment remain human."
+  },
+  {
+    "slug": "manicurists-and-pedicurists",
+    "title": "Manicurists and pedicurists",
+    "exposure": 2,
+    "complementarity": 1,
+    "complementarity_rationale": "Intimate physical grooming service. AI offers zero substitution or meaningful augmentation. The work is entirely manual and interpersonal."
+  },
+  {
+    "slug": "marine-engineers-and-naval-architects",
+    "title": "Marine engineers and naval architects",
+    "exposure": 7,
+    "complementarity": 8,
+    "complementarity_rationale": "AI accelerates hull design, hydrodynamic simulation, and systems optimization. Engineers who use AI tools produce better designs faster."
+  },
+  {
+    "slug": "market-research-analysts",
+    "title": "Market research analysts",
+    "exposure": 9,
+    "complementarity": 7,
+    "complementarity_rationale": "AI transforms survey analysis, trend detection, and competitive intelligence. Analysts who use AI produce deeper insights faster. Strategic interpretation and creative strategy remain human."
+  },
+  {
+    "slug": "marriage-and-family-therapists",
+    "title": "Marriage and family therapists",
+    "exposure": 5,
+    "complementarity": 6,
+    "complementarity_rationale": "AI aids assessment tools and treatment tracking, but therapeutic alliance, emotional attunement, and navigating family dynamics are fundamentally human."
+  },
+  {
+    "slug": "brickmasons-blockmasons-and-stonemasons",
+    "title": "Masonry workers",
+    "exposure": 2,
+    "complementarity": 2,
+    "complementarity_rationale": "Physical finishing work requiring manual skill and environmental judgment. AI offers negligible augmentation."
+  },
+  {
+    "slug": "massage-therapists",
+    "title": "Massage therapists",
+    "exposure": 2,
+    "complementarity": 1,
+    "complementarity_rationale": "Entirely hands-on physical therapy. AI cannot massage. The work is physical touch and human presence. Zero augmentation."
+  },
+  {
+    "slug": "material-moving-machine-operators",
+    "title": "Material moving machine operators",
+    "exposure": 4,
+    "complementarity": 3,
+    "complementarity_rationale": "Physical equipment operation. Automation advances in warehouses but general operation in variable environments persists. Low augmentation."
+  },
+  {
+    "slug": "material-recording-clerks",
+    "title": "Material recording clerks",
+    "exposure": 7,
+    "complementarity": 2,
+    "complementarity_rationale": "AI automates inventory tracking and records management, but complex inventory and material flow require human oversight. High displacement risk."
+  },
+  {
+    "slug": "materials-engineers",
+    "title": "Materials engineers",
+    "exposure": 7,
+    "complementarity": 8,
+    "complementarity_rationale": "AI transforms materials discovery, property prediction, and failure analysis. Engineers who use AI explore more material candidates faster."
+  },
+  {
+    "slug": "mathematicians-and-statisticians",
+    "title": "Mathematicians and statisticians",
+    "exposure": 9,
+    "complementarity": 8,
+    "complementarity_rationale": "AI accelerates computation, simulation, and pattern discovery. Mathematicians who use AI prove more theorems and solve more problems. Abstract reasoning and creativity remain human."
+  },
+  {
+    "slug": "mechanical-engineering-technicians",
+    "title": "Mechanical engineering technologists and technicians",
+    "exposure": 5,
+    "complementarity": 5,
+    "complementarity_rationale": "AI aids calculations and simulations, but prototype building, testing, and equipment maintenance remain physical. Mixed augmentation."
+  },
+  {
+    "slug": "mechanical-engineers",
+    "title": "Mechanical engineers",
+    "exposure": 7,
+    "complementarity": 8,
+    "complementarity_rationale": "AI dramatically accelerates CAD, simulation, and optimization. Engineers who use AI iterate designs faster and find better solutions. Physical prototyping judgment and system integration remain human."
+  },
+  {
+    "slug": "medical-and-health-services-managers",
+    "title": "Medical and health services managers",
+    "exposure": 6,
+    "complementarity": 7,
+    "complementarity_rationale": "AI augments financial analysis and operational metrics. But strategic healthcare decisions, staff management, and patient advocacy require human judgment."
+  },
+  {
+    "slug": "medical-assistants",
+    "title": "Medical assistants",
+    "exposure": 4,
+    "complementarity": 3,
+    "complementarity_rationale": "Physical clinical support \u2014 taking vitals, preparing patients, assisting procedures. AI aids scheduling and records but the core work is hands-on."
+  },
+  {
+    "slug": "medical-dosimetrists",
+    "title": "Medical dosimetrists",
+    "exposure": 8,
+    "complementarity": 5,
+    "complementarity_rationale": "AI aids dose calculation and treatment planning, but complex patient cases and clinical judgment require human expertise."
+  },
+  {
+    "slug": "medical-equipment-repairers",
+    "title": "Medical equipment repairers",
+    "exposure": 3,
+    "complementarity": 4,
+    "complementarity_rationale": "Hands-on repair of specialized equipment. AI aids diagnostics but physical repair requires human dexterity."
+  },
+  {
+    "slug": "medical-records-and-health-information-technicians",
+    "title": "Medical records specialists",
+    "exposure": 9,
+    "complementarity": 3,
+    "complementarity_rationale": "Routine data entry and coding are prime AI automation targets. Complex cases retain some human judgment, but the field contracts."
+  },
+  {
+    "slug": "medical-scientists",
+    "title": "Medical scientists",
+    "exposure": 7,
+    "complementarity": 8,
+    "complementarity_rationale": "AI transforms drug discovery, genomic analysis, and clinical trial design. Scientists who use AI accelerate research timelines dramatically. Experimental creativity and clinical judgment persist."
+  },
+  {
+    "slug": "medical-transcriptionists",
+    "title": "Medical transcriptionists",
+    "exposure": 10,
+    "complementarity": 1,
+    "complementarity_rationale": "AI speech-to-text directly replaces transcription. This is among the most displaced occupations. Zero meaningful augmentation."
+  },
+  {
+    "slug": "meeting-convention-and-event-planners",
+    "title": "Meeting, convention, and event planners",
+    "exposure": 6,
+    "complementarity": 5,
+    "complementarity_rationale": "AI aids venue research, logistics optimization, and communication. But client relationships, creative theming, and on-site crisis management remain human. Mixed."
+  },
+  {
+    "slug": "metal-and-plastic-machine-workers",
+    "title": "Metal and plastic machine workers",
+    "exposure": 4,
+    "complementarity": 3,
+    "complementarity_rationale": "Physical operation of manufacturing equipment. CNC automation continues but setup, monitoring, and quality judgment remain partially human."
+  },
+  {
+    "slug": "microbiologists",
+    "title": "Microbiologists",
+    "exposure": 6,
+    "complementarity": 8,
+    "complementarity_rationale": "AI accelerates genomic sequencing analysis, pathogen identification, and literature synthesis. Microbiologists who use AI make discoveries faster."
+  },
+  {
+    "slug": "middle-school-teachers",
+    "title": "Middle school teachers",
+    "exposure": 6,
+    "complementarity": 7,
+    "complementarity_rationale": "AI provides differentiated learning tools and grading automation. Teachers who use AI engage students better. Adolescent mentorship and classroom dynamics remain human."
+  },
+  {
+    "slug": "military-careers",
+    "title": "Military careers",
+    "exposure": 4,
+    "complementarity": 5,
+    "complementarity_rationale": "AI augments surveillance, logistics, and analysis. But combat leadership, morale, and human judgment in life-and-death situations are irreplaceable. Mixed by specialty."
+  },
+  {
+    "slug": "mining-and-geological-engineers",
+    "title": "Mining and geological engineers",
+    "exposure": 6,
+    "complementarity": 7,
+    "complementarity_rationale": "AI accelerates resource modeling, mine planning, and safety analysis. Engineers who use AI optimize extraction. Fieldwork and safety judgment remain human."
+  },
+  {
+    "slug": "models",
+    "title": "Models",
+    "exposure": 8,
+    "complementarity": 2,
+    "complementarity_rationale": "Physical appearance and presence for visual media. AI-generated models are emerging but human authenticity, agency, and brand partnerships persist. Mixed displacement threat."
+  },
+  {
+    "slug": "music-directors-and-composers",
+    "title": "Music directors and composers",
+    "exposure": 7,
+    "complementarity": 8,
+    "complementarity_rationale": "AI aids music generation and arrangement, but artistic vision, performance direction, and the human emotional expression are irreplaceable."
+  },
+  {
+    "slug": "musicians-and-singers",
+    "title": "Musicians and singers",
+    "exposure": 4,
+    "complementarity": 8,
+    "complementarity_rationale": "Live performance is fundamentally human. AI aids composition and production but cannot replace the musician's craft and audience connection."
+  },
+  {
+    "slug": "natural-sciences-managers",
+    "title": "Natural sciences managers",
+    "exposure": 7,
+    "complementarity": 8,
+    "complementarity_rationale": "AI augments research oversight and data analysis. Leaders who use AI make better research decisions. But research strategy, team mentorship, and funding navigation remain human."
+  },
+  {
+    "slug": "network-and-computer-systems-administrators",
+    "title": "Network and computer systems administrators",
+    "exposure": 8,
+    "complementarity": 5,
+    "complementarity_rationale": "AI automates monitoring, patching, and routine configuration. Complex architecture decisions and incident response retain human value, but routine admin work shrinks."
+  },
+  {
+    "slug": "reporters-correspondents-and-broadcast-news-analysts",
+    "title": "News analysts, reporters, and journalists",
+    "exposure": 7,
+    "complementarity": 7,
+    "complementarity_rationale": "AI accelerates research and drafting. Journalists who use AI cover more ground. But source development, investigative persistence, and narrative craft remain human."
+  },
+  {
+    "slug": "nuclear-engineers",
+    "title": "Nuclear engineers",
+    "exposure": 7,
+    "complementarity": 7,
+    "complementarity_rationale": "AI aids reactor simulation, safety analysis, and maintenance optimization. But nuclear safety demands human oversight, and regulatory complexity requires human judgment."
+  },
+  {
+    "slug": "nuclear-medicine-technologists",
+    "title": "Nuclear medicine technologists",
+    "exposure": 4,
+    "complementarity": 5,
+    "complementarity_rationale": "AI aids image analysis and data interpretation, but patient preparation, scanner operation, and clinical protocols remain human-operated."
+  },
+  {
+    "slug": "nuclear-technicians",
+    "title": "Nuclear technicians",
+    "exposure": 5,
+    "complementarity": 4,
+    "complementarity_rationale": "AI aids monitoring and data analysis, but hands-on operation and maintenance in nuclear facilities require human precision and safety judgment."
+  },
+  {
+    "slug": "nurse-anesthetists-nurse-midwives-and-nurse-practitioners",
+    "title": "Nurse anesthetists, nurse midwives, and nurse practitioners",
+    "exposure": 5,
+    "complementarity": 6,
+    "complementarity_rationale": "AI augments diagnostic accuracy and treatment planning. But patient relationships, physical exams, and clinical decision-making in complex cases remain human."
+  },
+  {
+    "slug": "nursing-assistants",
+    "title": "Nursing assistants and orderlies",
+    "exposure": 2,
+    "complementarity": 2,
+    "complementarity_rationale": "Physical patient care \u2014 bathing, feeding, mobility assistance. AI cannot substitute for hands-on caregiving and human comfort."
+  },
+  {
+    "slug": "occupational-health-and-safety-specialists-and-technicians",
+    "title": "Occupational health and safety specialists and technicians",
+    "exposure": 5,
+    "complementarity": 6,
+    "complementarity_rationale": "AI aids hazard identification and compliance monitoring. But workplace inspections, training delivery, and organizational safety culture are human-driven."
+  },
+  {
+    "slug": "occupational-therapists",
+    "title": "Occupational therapists",
+    "exposure": 3,
+    "complementarity": 5,
+    "complementarity_rationale": "AI aids assessment tools and treatment planning, but hands-on therapy, adaptive equipment fitting, and patient motivation are physical and interpersonal."
+  },
+  {
+    "slug": "occupational-therapy-assistants-and-aides",
+    "title": "Occupational therapy assistants and aides",
+    "exposure": 3,
+    "complementarity": 3,
+    "complementarity_rationale": "Hands-on patient support during therapy sessions. AI aids tracking but physical assistance and encouragement are human."
+  },
+  {
+    "slug": "oil-and-gas-workers",
+    "title": "Oil and gas workers",
+    "exposure": 3,
+    "complementarity": 3,
+    "complementarity_rationale": "Physical work in challenging environments extracting/refining oil. AI aids equipment monitoring but field work is manual and hazardous."
+  },
+  {
+    "slug": "operations-research-analysts",
+    "title": "Operations research analysts",
+    "exposure": 9,
+    "complementarity": 8,
+    "complementarity_rationale": "AI transforms optimization, simulation, and predictive modeling. Analysts who master AI tools solve more complex problems faster. Problem formulation and stakeholder communication remain human."
+  },
+  {
+    "slug": "opticians-dispensing",
+    "title": "Opticians",
+    "exposure": 4,
+    "complementarity": 4,
+    "complementarity_rationale": "AI aids lens selection and fitting calculations, but face-to-face customer service and physical frame adjustment remain manual."
+  },
+  {
+    "slug": "optometrists",
+    "title": "Optometrists",
+    "exposure": 4,
+    "complementarity": 5,
+    "complementarity_rationale": "AI improves diagnostic screening and image analysis, but the eye exam, prescription, and patient counseling remain human-delivered."
+  },
+  {
+    "slug": "orthotists-and-prosthetists",
+    "title": "Orthotists and prosthetists",
+    "exposure": 4,
+    "complementarity": 5,
+    "complementarity_rationale": "AI aids device design and simulation, but fitting, adjustment, and patient interaction require physical presence and expertise."
+  },
+  {
+    "slug": "painters-construction-and-maintenance",
+    "title": "Painters, construction and maintenance",
+    "exposure": 1,
+    "complementarity": 2,
+    "complementarity_rationale": "Physical application of paint in variable environments. AI offers negligible augmentation for this manual craft."
+  },
+  {
+    "slug": "painting-and-coating-workers",
+    "title": "Painting and coating workers",
+    "exposure": 3,
+    "complementarity": 2,
+    "complementarity_rationale": "Physical application of paint in variable environments. AI offers negligible augmentation for this manual craft."
+  },
+  {
+    "slug": "paralegals-and-legal-assistants",
+    "title": "Paralegals and legal assistants",
+    "exposure": 9,
+    "complementarity": 5,
+    "complementarity_rationale": "AI automates document review, legal research, and citation checking. But complex case organization, client interaction, and attorney support retain human value. Mixed \u2014 routine tasks shift to AI."
+  },
+  {
+    "slug": "personal-financial-advisors",
+    "title": "Personal financial advisors",
+    "exposure": 7,
+    "complementarity": 7,
+    "complementarity_rationale": "AI automates portfolio analysis and rebalancing. But life planning, behavioral coaching, and trust-based client relationships are deeply human. Advisors who use AI serve clients better."
+  },
+  {
+    "slug": "pest-control-workers",
+    "title": "Pest control workers",
+    "exposure": 2,
+    "complementarity": 3,
+    "complementarity_rationale": "Physical inspection and treatment of properties. AI aids identification but application and prevention are hands-on."
+  },
+  {
+    "slug": "petroleum-engineers",
+    "title": "Petroleum engineers",
+    "exposure": 6,
+    "complementarity": 8,
+    "complementarity_rationale": "AI accelerates reservoir modeling and production optimization. Engineers who use AI design better wells. But field judgment and regulatory navigation remain human."
+  },
+  {
+    "slug": "pharmacists",
+    "title": "Pharmacists",
+    "exposure": 5,
+    "complementarity": 5,
+    "complementarity_rationale": "AI automates drug interaction checking and routine dispensing. Clinical pharmacists who counsel patients and manage complex regimens retain value, but routine pharmacy work contracts."
+  },
+  {
+    "slug": "pharmacy-technicians",
+    "title": "Pharmacy technicians",
+    "exposure": 4,
+    "complementarity": 3,
+    "complementarity_rationale": "AI and robotics automate counting, labeling, and dispensing. Human pharmacy technicians remain for complex situations, but the role contracts."
+  },
+  {
+    "slug": "phlebotomists",
+    "title": "Phlebotomists",
+    "exposure": 2,
+    "complementarity": 3,
+    "complementarity_rationale": "Physical blood-draw work requiring precise hand skills. AI aids training but the actual venipuncture is manual."
+  },
+  {
+    "slug": "photographers",
+    "title": "Photographers",
+    "exposure": 7,
+    "complementarity": 5,
+    "complementarity_rationale": "AI generates images and enhances photos, partially displacing commercial photography. But event photography, portraiture, and artistic vision retain human value. Mixed."
+  },
+  {
+    "slug": "physical-therapist-assistants-and-aides",
+    "title": "Physical therapist assistants and aides",
+    "exposure": 3,
+    "complementarity": 3,
+    "complementarity_rationale": "Hands-on patient support during rehabilitation. AI aids exercise planning but physical assistance and motivation are human."
+  },
+  {
+    "slug": "physical-therapists",
+    "title": "Physical therapists",
+    "exposure": 3,
+    "complementarity": 5,
+    "complementarity_rationale": "AI aids diagnosis and treatment planning, but hands-on therapy \u2014 manual techniques, exercise supervision, patient motivation \u2014 is physical and interpersonal."
+  },
+  {
+    "slug": "physician-assistants",
+    "title": "Physician assistants",
+    "exposure": 5,
+    "complementarity": 6,
+    "complementarity_rationale": "AI augments diagnostic accuracy and treatment protocols. But patient exams, procedures, and care relationships require human clinical skills."
+  },
+  {
+    "slug": "physicians-and-surgeons",
+    "title": "Physicians and surgeons",
+    "exposure": 5,
+    "complementarity": 7,
+    "complementarity_rationale": "AI aids diagnostic assessment and medication management algorithms. But the therapeutic relationship, complex diagnostic reasoning, and crisis intervention are deeply human."
+  },
+  {
+    "slug": "physicists-and-astronomers",
+    "title": "Physicists and astronomers",
+    "exposure": 7,
+    "complementarity": 8,
+    "complementarity_rationale": "AI accelerates data analysis, simulation, and pattern discovery. Scientists who use AI explore more hypotheses. Theoretical creativity and experimental design remain human."
+  },
+  {
+    "slug": "plumbers-pipefitters-and-steamfitters",
+    "title": "Plumbers, pipefitters, and steamfitters",
+    "exposure": 2,
+    "complementarity": 2,
+    "complementarity_rationale": "Physical trade work in variable building environments. AI aids code lookup but cannot perform plumbing. Negligible augmentation."
+  },
+  {
+    "slug": "podiatrists",
+    "title": "Podiatrists",
+    "exposure": 4,
+    "complementarity": 5,
+    "complementarity_rationale": "AI aids diagnostic imaging and treatment planning, but foot examination and procedures are hands-on clinical work."
+  },
+  {
+    "slug": "police-and-detectives",
+    "title": "Police and detectives",
+    "exposure": 4,
+    "complementarity": 6,
+    "complementarity_rationale": "AI aids surveillance, data analysis, and predictive policing. But community engagement, de-escalation, and investigative judgment are fundamentally human."
+  },
+  {
+    "slug": "political-scientists",
+    "title": "Political scientists",
+    "exposure": 8,
+    "complementarity": 7,
+    "complementarity_rationale": "AI accelerates data analysis, polling interpretation, and policy modeling. Political scientists who use AI produce richer analyses. Theoretical interpretation and institutional knowledge remain human."
+  },
+  {
+    "slug": "postal-service-workers",
+    "title": "Postal service workers",
+    "exposure": 3,
+    "complementarity": 2,
+    "complementarity_rationale": "Physical mail sorting and delivery. Automation advances in sorting but last-mile delivery remains human. Low augmentation."
+  },
+  {
+    "slug": "postsecondary-education-administrators",
+    "title": "Postsecondary education administrators",
+    "exposure": 7,
+    "complementarity": 7,
+    "complementarity_rationale": "AI aids enrollment prediction, resource allocation, and assessment analysis. Strategic educational leadership, community relations, and policy decisions remain human."
+  },
+  {
+    "slug": "postsecondary-teachers",
+    "title": "Postsecondary teachers",
+    "exposure": 7,
+    "complementarity": 7,
+    "complementarity_rationale": "Same as postsecondary teachers \u2014 AI augments research and teaching while human mentorship and intellectual leadership persist."
+  },
+  {
+    "slug": "power-plant-operators-distributors-and-dispatchers",
+    "title": "Power plant operators, distributors, and dispatchers",
+    "exposure": 6,
+    "complementarity": 4,
+    "complementarity_rationale": "AI optimizes grid management and predictive maintenance. But plant operation requires human oversight, especially during emergencies. Modest augmentation."
+  },
+  {
+    "slug": "preschool-and-childcare-center-directors",
+    "title": "Preschool and childcare center directors",
+    "exposure": 5,
+    "complementarity": 6,
+    "complementarity_rationale": "AI aids scheduling, staff management, and compliance tracking. But educational philosophy, parent relationships, and child development decisions require human expertise."
+  },
+  {
+    "slug": "preschool-teachers",
+    "title": "Preschool teachers",
+    "exposure": 3,
+    "complementarity": 6,
+    "complementarity_rationale": "AI aids learning activities and parent communication. But nurturing very young children, managing behavior, and creating safe environments are entirely human."
+  },
+  {
+    "slug": "private-detectives-and-investigators",
+    "title": "Private detectives and investigators",
+    "exposure": 6,
+    "complementarity": 7,
+    "complementarity_rationale": "AI transforms evidence analysis, pattern recognition, and surveillance. Investigators who use AI tools solve cases faster. Interview skills, intuition, and legal judgment remain human."
+  },
+  {
+    "slug": "probation-officers-and-correctional-treatment-specialists",
+    "title": "Probation officers and correctional treatment specialists",
+    "exposure": 6,
+    "complementarity": 5,
+    "complementarity_rationale": "AI aids risk assessment and case management tracking. But offender relationships, counseling, and community supervision require human judgment and authority."
+  },
+  {
+    "slug": "producers-and-directors",
+    "title": "Producers and directors",
+    "exposure": 7,
+    "complementarity": 8,
+    "complementarity_rationale": "AI aids scriptwriting, editing, and pre-visualization. Directors who use AI iterate creative visions faster. But storytelling, actor direction, and creative leadership remain human."
+  },
+  {
+    "slug": "project-management-specialists",
+    "title": "Project management specialists",
+    "exposure": 7,
+    "complementarity": 7,
+    "complementarity_rationale": "AI aids scheduling, resource allocation, and risk tracking. Specialists who use AI manage larger/more complex projects. But stakeholder management and change leadership remain human."
+  },
+  {
+    "slug": "appraisers-and-assessors-of-real-estate",
+    "title": "Property appraisers and assessors",
+    "exposure": 7,
+    "complementarity": 4,
+    "complementarity_rationale": "AI automates comparable analysis and valuation models. Complex commercial appraisals and physical inspections retain human judgment, but standard residential appraisal faces displacement."
+  },
+  {
+    "slug": "property-real-estate-and-community-association-managers",
+    "title": "Property, real estate, and community association managers",
+    "exposure": 6,
+    "complementarity": 5,
+    "complementarity_rationale": "AI aids financial management, maintenance scheduling, and tenant communication. But conflict resolution, owner relationships, and property-specific judgment remain human."
+  },
+  {
+    "slug": "psychiatric-technicians-and-aides",
+    "title": "Psychiatric technicians and aides",
+    "exposure": 3,
+    "complementarity": 3,
+    "complementarity_rationale": "Physical patient care in psychiatric settings. AI aids monitoring but de-escalation, safety, and therapeutic interaction require human presence."
+  },
+  {
+    "slug": "psychologists",
+    "title": "Psychologists",
+    "exposure": 6,
+    "complementarity": 7,
+    "complementarity_rationale": "AI aids assessment, literature review, and treatment tracking. Psychologists who use AI develop better interventions. But therapy, evaluation, and human understanding remain human."
+  },
+  {
+    "slug": "public-relations-managers",
+    "title": "Public relations and fundraising managers",
+    "exposure": 7,
+    "complementarity": 8,
+    "complementarity_rationale": "AI augments media monitoring, content creation, and audience analysis. PR leaders who use AI manage reputation more effectively. Strategic counsel and crisis management remain human."
+  },
+  {
+    "slug": "public-relations-specialists",
+    "title": "Public relations specialists",
+    "exposure": 8,
+    "complementarity": 6,
+    "complementarity_rationale": "AI generates press materials and monitors media. But media relationships, event management, and strategic messaging retain human value. Junior PR tasks face displacement."
+  },
+  {
+    "slug": "police-fire-and-ambulance-dispatchers",
+    "title": "Public safety telecommunicators",
+    "exposure": 7,
+    "complementarity": 4,
+    "complementarity_rationale": "AI aids call routing and resource optimization, but crisis judgment, public communication, and complex situation management require human discretion."
+  },
+  {
+    "slug": "purchasing-managers-buyers-and-purchasing-agents",
+    "title": "Purchasing managers, buyers, and purchasing agents",
+    "exposure": 7,
+    "complementarity": 5,
+    "complementarity_rationale": "AI automates price comparison, contract analysis, and supplier evaluation. But supplier relationships, negotiation, and strategic sourcing decisions remain human."
+  },
+  {
+    "slug": "quality-control-inspectors",
+    "title": "Quality control inspectors",
+    "exposure": 5,
+    "complementarity": 3,
+    "complementarity_rationale": "AI vision systems increasingly automate inspection. Human inspectors persist for complex or novel products, but the role contracts."
+  },
+  {
+    "slug": "radiation-therapists",
+    "title": "Radiation therapists",
+    "exposure": 4,
+    "complementarity": 5,
+    "complementarity_rationale": "AI aids treatment planning and dose calculation. But patient positioning, machine operation, and patient support remain human."
+  },
+  {
+    "slug": "radiologic-technologists",
+    "title": "Radiologic and MRI technologists",
+    "exposure": 4,
+    "complementarity": 5,
+    "complementarity_rationale": "AI aids image analysis and anomaly detection. But patient positioning, scan execution, and clinical protocols remain human-operated."
+  },
+  {
+    "slug": "railroad-occupations",
+    "title": "Railroad workers",
+    "exposure": 4,
+    "complementarity": 2,
+    "complementarity_rationale": "Physical rail operations and maintenance. Automation advances in some areas but track work, coupling, and emergency response remain manual."
+  },
+  {
+    "slug": "real-estate-brokers-and-sales-agents",
+    "title": "Real estate brokers and sales agents",
+    "exposure": 6,
+    "complementarity": 5,
+    "complementarity_rationale": "AI automates property matching, market analysis, and virtual tours. But the high-stakes negotiation, trust relationship, and local expertise retain human value in premium segments."
+  },
+  {
+    "slug": "receptionists",
+    "title": "Receptionists",
+    "exposure": 7,
+    "complementarity": 2,
+    "complementarity_rationale": "AI chatbots and automated systems directly substitute routine reception. Human receptionists persist for premium environments but the role contracts sharply."
+  },
+  {
+    "slug": "recreation-workers",
+    "title": "Recreation workers",
+    "exposure": 3,
+    "complementarity": 3,
+    "complementarity_rationale": "Physical activity facilitation and group leadership. AI aids program planning but leading activities and engaging participants is human."
+  },
+  {
+    "slug": "recreational-therapists",
+    "title": "Recreational therapists",
+    "exposure": 3,
+    "complementarity": 4,
+    "complementarity_rationale": "AI aids treatment planning, but conducting therapeutic activities with patients requires physical presence, creativity, and interpersonal skills."
+  },
+  {
+    "slug": "registered-nurses",
+    "title": "Registered nurses",
+    "exposure": 4,
+    "complementarity": 5,
+    "complementarity_rationale": "AI aids monitoring, medication management, and charting. But bedside care, patient advocacy, and clinical judgment in acute situations are irreplaceably human."
+  },
+  {
+    "slug": "rehabilitation-counselors",
+    "title": "Rehabilitation counselors",
+    "exposure": 5,
+    "complementarity": 5,
+    "complementarity_rationale": "AI aids assessment and resource matching. But motivational counseling, disability navigation, and advocacy require human empathy and judgment."
+  },
+  {
+    "slug": "respiratory-therapists",
+    "title": "Respiratory therapists",
+    "exposure": 4,
+    "complementarity": 4,
+    "complementarity_rationale": "AI aids ventilator management and diagnostic analysis. But patient assessment, airway management, and emergency response are hands-on clinical skills."
+  },
+  {
+    "slug": "retail-sales-workers",
+    "title": "Retail sales workers",
+    "exposure": 4,
+    "complementarity": 3,
+    "complementarity_rationale": "AI kiosks and online shopping reduce the need for floor staff. Complex or high-value sales retain human value, but routine retail faces displacement."
+  },
+  {
+    "slug": "roofers",
+    "title": "Roofers",
+    "exposure": 1,
+    "complementarity": 2,
+    "complementarity_rationale": "Physical work at height in weather conditions. Each roof is unique. AI offers negligible augmentation."
+  },
+  {
+    "slug": "sales-engineers",
+    "title": "Sales engineers",
+    "exposure": 7,
+    "complementarity": 8,
+    "complementarity_rationale": "AI aids technical analysis, demo creation, and proposal writing. Sales engineers who use AI deliver more compelling solutions faster. But client relationships and technical consulting remain human."
+  },
+  {
+    "slug": "sales-managers",
+    "title": "Sales managers",
+    "exposure": 7,
+    "complementarity": 7,
+    "complementarity_rationale": "AI augments pipeline analytics, forecasting, and coaching insights. Managers who use AI optimize team performance. Strategic leadership and talent development remain human."
+  },
+  {
+    "slug": "school-and-career-counselors",
+    "title": "School and career counselors and advisors",
+    "exposure": 6,
+    "complementarity": 6,
+    "complementarity_rationale": "AI aids career assessment and college matching. But the counseling relationship, emotional support, and navigating complex student situations remain human."
+  },
+  {
+    "slug": "secretaries-and-administrative-assistants",
+    "title": "Secretaries and administrative assistants",
+    "exposure": 8,
+    "complementarity": 4,
+    "complementarity_rationale": "AI automates scheduling, email management, and documentation. But complex coordination, client relationships, and executive support require human judgment. Mixed impact."
+  },
+  {
+    "slug": "securities-commodities-and-financial-services-sales-agents",
+    "title": "Securities, commodities, and financial services sales agents",
+    "exposure": 8,
+    "complementarity": 5,
+    "complementarity_rationale": "AI automates client profiling and product matching. But complex product advice, relationship trust, and high-value account management retain human value. Mixed."
+  },
+  {
+    "slug": "security-guards",
+    "title": "Security guards and gambling surveillance officers",
+    "exposure": 5,
+    "complementarity": 3,
+    "complementarity_rationale": "Physical presence and situational awareness. AI aids surveillance monitoring but human guards are needed for intervention and deterrence."
+  },
+  {
+    "slug": "semiconductor-processing-technicians",
+    "title": "Semiconductor processing technicians",
+    "exposure": 4,
+    "complementarity": 3,
+    "complementarity_rationale": "Physical operation of semiconductor fab equipment. Extremely controlled environment but still requires human monitoring and adjustment."
+  },
+  {
+    "slug": "set-and-exhibit-designers",
+    "title": "Set and exhibit designers",
+    "exposure": 7,
+    "complementarity": 7,
+    "complementarity_rationale": "AI aids visualization and 3D rendering. Designers who use AI iterate faster. But creative vision, space planning, and aesthetic judgment remain human."
+  },
+  {
+    "slug": "sheet-metal-workers",
+    "title": "Sheet metal workers",
+    "exposure": 3,
+    "complementarity": 2,
+    "complementarity_rationale": "Physical fabrication and installation. Each job requires manual measurement, cutting, and fitting. Negligible AI augmentation."
+  },
+  {
+    "slug": "skincare-specialists",
+    "title": "Skincare specialists",
+    "exposure": 3,
+    "complementarity": 2,
+    "complementarity_rationale": "Hands-on facial treatments and skin analysis. AI aids product recommendation but application is physical and personal."
+  },
+  {
+    "slug": "small-engine-mechanics",
+    "title": "Small engine mechanics",
+    "exposure": 2,
+    "complementarity": 3,
+    "complementarity_rationale": "Physical diagnosis and repair of small engines. AI aids diagnostics but hands-on work is manual."
+  },
+  {
+    "slug": "social-and-community-service-managers",
+    "title": "Social and community service managers",
+    "exposure": 6,
+    "complementarity": 6,
+    "complementarity_rationale": "AI aids program evaluation and resource allocation. But community engagement, advocacy, and organizational leadership are human-driven."
+  },
+  {
+    "slug": "social-and-human-service-assistants",
+    "title": "Social and human service assistants",
+    "exposure": 5,
+    "complementarity": 5,
+    "complementarity_rationale": "AI aids case management systems and resource matching. But direct client support, crisis intervention, and advocacy require human empathy and judgment."
+  },
+  {
+    "slug": "social-workers",
+    "title": "Social workers",
+    "exposure": 4,
+    "complementarity": 5,
+    "complementarity_rationale": "AI aids case management tracking and risk assessment. But client relationships, crisis intervention, and advocacy are fundamentally human and empathic."
+  },
+  {
+    "slug": "sociologists",
+    "title": "Sociologists",
+    "exposure": 7,
+    "complementarity": 7,
+    "complementarity_rationale": "AI accelerates survey analysis, text mining, and pattern discovery. Sociologists who use AI produce richer research. Theoretical interpretation and qualitative judgment remain human."
+  },
+  {
+    "slug": "software-developers",
+    "title": "Software developers, quality assurance analysts, and testers",
+    "exposure": 9,
+    "complementarity": 9,
+    "complementarity_rationale": "AI coding assistants dramatically multiply developer productivity \u2014 more code, fewer bugs, faster iteration. Developers who master AI tools are vastly more valuable. Architecture, design, and problem formulation remain human."
+  },
+  {
+    "slug": "solar-photovoltaic-installers",
+    "title": "Solar photovoltaic installers",
+    "exposure": 2,
+    "complementarity": 2,
+    "complementarity_rationale": "Physical rooftop installation work. AI aids system design but panel mounting and wiring are manual."
+  },
+  {
+    "slug": "special-education-teachers",
+    "title": "Special education teachers",
+    "exposure": 5,
+    "complementarity": 7,
+    "complementarity_rationale": "AI provides assistive technology and individualized learning tools. Teachers who use AI differentiate instruction for diverse needs. But emotional support, IEP management, and adaptive teaching are deeply human."
+  },
+  {
+    "slug": "multimedia-artists-and-animators",
+    "title": "Special effects artists and animators",
+    "exposure": 9,
+    "complementarity": 7,
+    "complementarity_rationale": "AI generates assets, automates in-betweens, and accelerates rendering. Artists who use AI produce more creative work faster. Artistic vision and narrative storytelling persist."
+  },
+  {
+    "slug": "speech-language-pathologists",
+    "title": "Speech-language pathologists",
+    "exposure": 5,
+    "complementarity": 5,
+    "complementarity_rationale": "AI aids diagnostic screening and therapy exercises. But treatment delivery, patient rapport, and adapting techniques to individual needs are human."
+  },
+  {
+    "slug": "stationary-engineers-and-boiler-operators",
+    "title": "Stationary engineers and boiler operators",
+    "exposure": 3,
+    "complementarity": 3,
+    "complementarity_rationale": "Physical operation and monitoring of building systems. AI aids predictive maintenance but hands-on operation persists."
+  },
+  {
+    "slug": "substance-abuse-behavioral-disorder-and-mental-health-counselors",
+    "title": "Substance abuse, behavioral disorder, and mental health counselors",
+    "exposure": 5,
+    "complementarity": 6,
+    "complementarity_rationale": "AI aids screening and treatment tracking. But the recovery relationship, group facilitation, and crisis support are irreplaceably human."
+  },
+  {
+    "slug": "surgical-technologists",
+    "title": "Surgical assistants and technologists",
+    "exposure": 3,
+    "complementarity": 3,
+    "complementarity_rationale": "Physical operating room support \u2014 instrument handling, sterile field management. AI cannot assist surgery hands-on."
+  },
+  {
+    "slug": "survey-researchers",
+    "title": "Survey researchers",
+    "exposure": 9,
+    "complementarity": 6,
+    "complementarity_rationale": "AI automates survey design, distribution, and basic analysis. But research methodology, question design, and insight interpretation retain human value."
+  },
+  {
+    "slug": "surveying-and-mapping-technicians",
+    "title": "Surveying and mapping technicians",
+    "exposure": 5,
+    "complementarity": 5,
+    "complementarity_rationale": "AI and drone technology aid data collection and mapping, but fieldwork and technical analysis require human expertise."
+  },
+  {
+    "slug": "surveyors",
+    "title": "Surveyors",
+    "exposure": 5,
+    "complementarity": 5,
+    "complementarity_rationale": "AI and drone technology transform data collection and mapping. But fieldwork, boundary judgment, and legal survey certification remain human."
+  },
+  {
+    "slug": "tax-examiners-and-collectors-and-revenue-agents",
+    "title": "Tax examiners and collectors, and revenue agents",
+    "exposure": 8,
+    "complementarity": 3,
+    "complementarity_rationale": "AI tax software directly displaces routine preparation. Complex situations retain human value, but most individual returns are automated. Low augmentation."
+  },
+  {
+    "slug": "taxi-drivers-and-chauffeurs",
+    "title": "Taxi drivers, shuttle drivers, and chauffeurs",
+    "exposure": 5,
+    "complementarity": 3,
+    "complementarity_rationale": "Autonomous driving technology is advancing but full displacement is years away. Limited AI augmentation of the core driving task."
+  },
+  {
+    "slug": "teacher-assistants",
+    "title": "Teacher assistants",
+    "exposure": 4,
+    "complementarity": 4,
+    "complementarity_rationale": "AI aids grading and tutoring. But classroom support, student engagement, and working with struggling learners retain human value. Mixed."
+  },
+  {
+    "slug": "technical-writers",
+    "title": "Technical writers",
+    "exposure": 9,
+    "complementarity": 5,
+    "complementarity_rationale": "AI generates documentation drafts and automates formatting. But complex technical communication, user research, and information architecture retain human judgment. Mixed \u2014 routine docs face displacement."
+  },
+  {
+    "slug": "telecommunications-equipment-installers-and-repairers-except-line-installers",
+    "title": "Telecommunications technicians",
+    "exposure": 3,
+    "complementarity": 3,
+    "complementarity_rationale": "Physical installation and repair of communications equipment. AI aids network diagnostics but hands-on work persists."
+  },
+  {
+    "slug": "tellers",
+    "title": "Tellers",
+    "exposure": 7,
+    "complementarity": 2,
+    "complementarity_rationale": "ATMs and digital banking directly displace routine transactions. Branch tellers persist for complex interactions but the role contracts sharply."
+  },
+  {
+    "slug": "top-executives",
+    "title": "Top executives",
+    "exposure": 6,
+    "complementarity": 8,
+    "complementarity_rationale": "AI augments strategic analysis, market intelligence, and operational monitoring. Executives who use AI make better-informed decisions faster. But leadership, vision, and organizational inspiration are human."
+  },
+  {
+    "slug": "tour-and-travel-guides",
+    "title": "Tour and travel guides",
+    "exposure": 4,
+    "complementarity": 3,
+    "complementarity_rationale": "AI provides information and route planning. But in-person storytelling, group management, and cultural interpretation retain human charm."
+  },
+  {
+    "slug": "training-and-development-managers",
+    "title": "Training and development managers",
+    "exposure": 7,
+    "complementarity": 7,
+    "complementarity_rationale": "AI aids needs assessment, content creation, and learning analytics. Leaders who use AI build more effective programs. Strategic talent development and facilitation remain human."
+  },
+  {
+    "slug": "training-and-development-specialists",
+    "title": "Training and development specialists",
+    "exposure": 7,
+    "complementarity": 6,
+    "complementarity_rationale": "AI generates training content and automates assessments. But live facilitation, coaching, and organizational culture work retain human value."
+  },
+  {
+    "slug": "transportation-storage-and-distribution-managers",
+    "title": "Transportation, storage, and distribution managers",
+    "exposure": 6,
+    "complementarity": 7,
+    "complementarity_rationale": "AI optimizes logistics, routing, and warehouse operations. Managers who use AI improve efficiency. But supplier relationships, crisis management, and strategic decisions remain human."
+  },
+  {
+    "slug": "travel-agents",
+    "title": "Travel agents",
+    "exposure": 9,
+    "complementarity": 5,
+    "complementarity_rationale": "AI provides booking options and itinerary suggestions, but complex travel planning, luxury experiences, and crisis support retain human value for high-value clients."
+  },
+  {
+    "slug": "tutors",
+    "title": "Tutors",
+    "exposure": 7,
+    "complementarity": 6,
+    "complementarity_rationale": "AI provides personalized learning content and practice, but teaching relationships, motivation, and adaptive instruction require human judgment."
+  },
+  {
+    "slug": "umpires-referees-and-other-sports-officials",
+    "title": "Umpires, referees, and other sports officials",
+    "exposure": 5,
+    "complementarity": 3,
+    "complementarity_rationale": "AI aids replay review and tracking. But real-time officiating, game management, and handling player/coach interactions remain human."
+  },
+  {
+    "slug": "urban-and-regional-planners",
+    "title": "Urban and regional planners",
+    "exposure": 7,
+    "complementarity": 8,
+    "complementarity_rationale": "AI transforms demographic analysis, traffic modeling, and zoning optimization. Planners who use AI develop better proposals. Community engagement and political navigation remain human."
+  },
+  {
+    "slug": "veterinarians",
+    "title": "Veterinarians",
+    "exposure": 4,
+    "complementarity": 6,
+    "complementarity_rationale": "AI aids diagnostic imaging and treatment protocols. But animal examination, surgery, and owner communication are hands-on and interpersonal."
+  },
+  {
+    "slug": "veterinary-assistants-and-laboratory-animal-caretakers",
+    "title": "Veterinary assistants and laboratory animal caretakers",
+    "exposure": 2,
+    "complementarity": 3,
+    "complementarity_rationale": "Animal handling and lab work. AI aids record-keeping but hands-on animal care is physical and manual."
+  },
+  {
+    "slug": "veterinary-technologists-and-technicians",
+    "title": "Veterinary technologists and technicians",
+    "exposure": 4,
+    "complementarity": 4,
+    "complementarity_rationale": "AI aids lab analysis and monitoring. But animal handling, assisting procedures, and patient care are physical."
+  },
+  {
+    "slug": "waiters-and-waitresses",
+    "title": "Waiters and waitresses",
+    "exposure": 3,
+    "complementarity": 2,
+    "complementarity_rationale": "In-person food service. Ordering technology reduces some demand, but serving, hospitality, and table management remain human."
+  },
+  {
+    "slug": "water-and-wastewater-treatment-plant-and-system-operators",
+    "title": "Water and wastewater treatment plant and system operators",
+    "exposure": 5,
+    "complementarity": 4,
+    "complementarity_rationale": "AI aids process monitoring and optimization. But hands-on equipment operation and emergency response in critical infrastructure require human judgment."
+  },
+  {
+    "slug": "water-transportation-occupations",
+    "title": "Water transportation workers",
+    "exposure": 3,
+    "complementarity": 3,
+    "complementarity_rationale": "Physical operation of vessels in unpredictable maritime environments. AI aids navigation and monitoring but seamanship requires human judgment."
+  },
+  {
+    "slug": "web-developers",
+    "title": "Web developers and digital designers",
+    "exposure": 9,
+    "complementarity": 7,
+    "complementarity_rationale": "AI generates code and designs, dramatically boosting productivity. Developers who use AI build faster. But user experience judgment, client interpretation, and creative design persist."
+  },
+  {
+    "slug": "welders-cutters-solderers-and-brazers",
+    "title": "Welders, cutters, solderers, and brazers",
+    "exposure": 2,
+    "complementarity": 2,
+    "complementarity_rationale": "Physical joining of metals in variable conditions. Robotic welding exists in manufacturing but field welding resists automation."
+  },
+  {
+    "slug": "wholesale-and-manufacturing-sales-representatives",
+    "title": "Wholesale and manufacturing sales representatives",
+    "exposure": 7,
+    "complementarity": 5,
+    "complementarity_rationale": "AI automates lead scoring, pricing, and routine orders. Complex B2B relationships and consultative selling retain human value, but transactional sales faces displacement."
+  },
+  {
+    "slug": "wind-turbine-technicians",
+    "title": "Wind turbine technicians",
+    "exposure": 2,
+    "complementarity": 3,
+    "complementarity_rationale": "Physical maintenance at height in remote locations. AI aids predictive maintenance scheduling but hands-on repair is manual."
+  },
+  {
+    "slug": "woodworkers",
+    "title": "Woodworkers",
+    "exposure": 3,
+    "complementarity": 3,
+    "complementarity_rationale": "Physical craft with manual tools. CNC aids production but custom and finish work remain human."
+  },
+  {
+    "slug": "writers-and-authors",
+    "title": "Writers and authors",
+    "exposure": 9,
+    "complementarity": 7,
+    "complementarity_rationale": "AI generates drafts and expands ideas, but distinctive voice, lived experience, and creative vision are human. Writers who use AI produce more and explore ideas faster."
+  },
+  {
+    "slug": "zoologists-and-wildlife-biologists",
+    "title": "Zoologists and wildlife biologists",
+    "exposure": 5,
+    "complementarity": 7,
+    "complementarity_rationale": "AI transforms species tracking, image classification, and habitat modeling. Scientists who use AI monitor ecosystems more effectively. Fieldwork and ecological interpretation remain human."
+  }
+]

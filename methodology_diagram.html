@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Jobs Exposure — Methodology</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background: #0a0a0f;
+    color: #e0e0e8;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 24px;
+  }
+  .diagram {
+    width: 100%;
+    max-width: 1100px;
+  }
+  svg {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+  /* Tooltip */
+  .tt { display: none; }
+</style>
+</head>
+<body>
+<div class="diagram">
+<svg viewBox="0 0 1100 420" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Arrowhead -->
+    <marker id="arrow" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6" fill="#5a5a70"/>
+    </marker>
+    <marker id="arrow-accent" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6" fill="#6e8efb"/>
+    </marker>
+    <!-- Glow filter -->
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <linearGradient id="grad-source" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6e8efb" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#6e8efb" stop-opacity="0.05"/>
+    </linearGradient>
+    <linearGradient id="grad-cross" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0.05"/>
+    </linearGradient>
+    <linearGradient id="grad-data" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0.05"/>
+    </linearGradient>
+    <linearGradient id="grad-enrich" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#fbbf24" stop-opacity="0.05"/>
+    </linearGradient>
+    <linearGradient id="grad-output" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f472b6" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#f472b6" stop-opacity="0.05"/>
+    </linearGradient>
+  </defs>
+
+  <!-- ======================== COLUMN 1: SCORING ======================== -->
+  <!-- Exposure box -->
+  <rect x="16" y="100" width="170" height="100" rx="10" fill="url(#grad-source)" stroke="#6e8efb" stroke-width="1.5"/>
+  <text x="101" y="130" text-anchor="middle" fill="#6e8efb" font-size="11" font-weight="700" letter-spacing="0.5">AI EXPOSURE SCORE</text>
+  <text x="101" y="150" text-anchor="middle" fill="#b0b0c0" font-size="10">Karpathy's task-level</text>
+  <text x="101" y="165" text-anchor="middle" fill="#b0b0c0" font-size="10">analysis · 0–10 scale</text>
+  <text x="101" y="186" text-anchor="middle" fill="#8898d0" font-size="10" font-weight="600">342 US BLS occupations</text>
+
+  <!-- Complementarity box -->
+  <rect x="16" y="224" width="170" height="90" rx="10" fill="url(#grad-source)" stroke="#6e8efb" stroke-width="1.5"/>
+  <text x="101" y="252" text-anchor="middle" fill="#6e8efb" font-size="11" font-weight="700" letter-spacing="0.5">COMPLEMENTARITY</text>
+  <text x="101" y="272" text-anchor="middle" fill="#b0b0c0" font-size="10">Replace vs. augment</text>
+  <text x="101" y="287" text-anchor="middle" fill="#b0b0c0" font-size="10">1–10 scale · same 342 roles</text>
+  <text x="101" y="305" text-anchor="middle" fill="#8898d0" font-size="10" font-weight="600">2×2 quadrant framework</text>
+
+  <!-- Label -->
+  <text x="101" y="80" text-anchor="middle" fill="#6e8efb" font-size="10" font-weight="600" letter-spacing="1" opacity="0.7">SCORING</text>
+
+  <!-- ======================== COLUMN 2: CROSSWALK ======================== -->
+  <rect x="236" y="100" width="175" height="214" rx="10" fill="url(#grad-cross)" stroke="#a78bfa" stroke-width="1.5"/>
+  <text x="323" y="130" text-anchor="middle" fill="#a78bfa" font-size="11" font-weight="700" letter-spacing="0.5">CROSSWALK ENGINE</text>
+  <text x="323" y="152" text-anchor="middle" fill="#b0b0c0" font-size="10">Maps US SOC codes to</text>
+  <text x="323" y="167" text-anchor="middle" fill="#b0b0c0" font-size="10">international classifications</text>
+
+  <!-- Mapping lines -->
+  <text x="255" y="196" fill="#c4b5fd" font-size="10">SOC 2018</text>
+  <text x="327" y="196" fill="#9ca3b4" font-size="10">→</text>
+  <text x="343" y="196" fill="#b0b0c0" font-size="10">UK SOC 2020</text>
+  <text x="255" y="216" fill="#c4b5fd" font-size="10">SOC 2018</text>
+  <text x="327" y="216" fill="#9ca3b4" font-size="10">→</text>
+  <text x="343" y="216" fill="#b0b0c0" font-size="10">NOC 2021</text>
+  <text x="255" y="236" fill="#c4b5fd" font-size="10">SOC 2018</text>
+  <text x="327" y="236" fill="#9ca3b4" font-size="10">→</text>
+  <text x="343" y="236" fill="#b0b0c0" font-size="10">ANZSCO</text>
+  <text x="255" y="256" fill="#c4b5fd" font-size="10">SOC 2018</text>
+  <text x="327" y="256" fill="#9ca3b4" font-size="10">→</text>
+  <text x="343" y="256" fill="#b0b0c0" font-size="10">ISCO-08 (2-dig)</text>
+  <text x="255" y="276" fill="#c4b5fd" font-size="10">SOC 2018</text>
+  <text x="327" y="276" fill="#9ca3b4" font-size="10">→</text>
+  <text x="343" y="276" fill="#b0b0c0" font-size="10">ISCO-08 (1-dig)</text>
+
+  <text x="323" y="304" text-anchor="middle" fill="#a78bfa" font-size="9.5" font-weight="500" opacity="0.7">Employment-weighted averages</text>
+
+  <text x="323" y="80" text-anchor="middle" fill="#a78bfa" font-size="10" font-weight="600" letter-spacing="1" opacity="0.7">MAPPING</text>
+
+  <!-- ======================== COLUMN 3: DATASETS ======================== -->
+  <rect x="461" y="56" width="195" height="302" rx="10" fill="url(#grad-data)" stroke="#34d399" stroke-width="1.5"/>
+  <text x="558" y="82" text-anchor="middle" fill="#34d399" font-size="11" font-weight="700" letter-spacing="0.5">COUNTRY DATASETS</text>
+
+  <!-- Dataset rows -->
+  <!-- US -->
+  <rect x="475" y="96" width="167" height="30" rx="6" fill="rgba(52,211,153,0.08)" stroke="#34d399" stroke-width="0.7"/>
+  <text x="487" y="116" fill="#fff" font-size="11">🇺🇸</text>
+  <text x="506" y="115" fill="#e0e0e8" font-size="10" font-weight="600">United States</text>
+  <text x="627" y="115" text-anchor="end" fill="#6ee7b7" font-size="9.5">342 occ · BLS</text>
+
+  <!-- UK -->
+  <rect x="475" y="132" width="167" height="30" rx="6" fill="rgba(52,211,153,0.08)" stroke="#34d399" stroke-width="0.7"/>
+  <text x="487" y="152" fill="#fff" font-size="11">🇬🇧</text>
+  <text x="506" y="151" fill="#e0e0e8" font-size="10" font-weight="600">United Kingdom</text>
+  <text x="627" y="151" text-anchor="end" fill="#6ee7b7" font-size="9.5">400 occ · ONS</text>
+
+  <!-- CA -->
+  <rect x="475" y="168" width="167" height="30" rx="6" fill="rgba(52,211,153,0.08)" stroke="#34d399" stroke-width="0.7"/>
+  <text x="487" y="188" fill="#fff" font-size="11">🇨🇦</text>
+  <text x="506" y="187" fill="#e0e0e8" font-size="10" font-weight="600">Canada</text>
+  <text x="627" y="187" text-anchor="end" fill="#6ee7b7" font-size="9.5">510 occ · Census</text>
+
+  <!-- AU -->
+  <rect x="475" y="204" width="167" height="30" rx="6" fill="rgba(52,211,153,0.08)" stroke="#34d399" stroke-width="0.7"/>
+  <text x="487" y="224" fill="#fff" font-size="11">🇦🇺</text>
+  <text x="506" y="223" fill="#e0e0e8" font-size="10" font-weight="600">Australia</text>
+  <text x="627" y="223" text-anchor="end" fill="#6ee7b7" font-size="9.5">352 occ · JSA</text>
+
+  <!-- EU -->
+  <rect x="475" y="244" width="167" height="30" rx="6" fill="rgba(52,211,153,0.06)" stroke="#34d399" stroke-width="0.5" stroke-dasharray="4,3"/>
+  <text x="487" y="264" fill="#fff" font-size="11">🇪🇺</text>
+  <text x="506" y="263" fill="#c0c0d0" font-size="10" font-weight="600">European Union</text>
+  <text x="627" y="263" text-anchor="end" fill="#6ee7b7" font-size="9.5" opacity="0.7">43 grp · Eurostat</text>
+
+  <!-- Global -->
+  <rect x="475" y="280" width="167" height="30" rx="6" fill="rgba(52,211,153,0.04)" stroke="#34d399" stroke-width="0.5" stroke-dasharray="4,3"/>
+  <text x="487" y="300" fill="#fff" font-size="11">🌍</text>
+  <text x="506" y="299" fill="#c0c0d0" font-size="10" font-weight="600">Global (176 countries)</text>
+  <text x="627" y="299" text-anchor="end" fill="#6ee7b7" font-size="9.5" opacity="0.7">10 grp · ILOSTAT</text>
+
+  <!-- Granularity label -->
+  <text x="558" y="330" text-anchor="middle" fill="#34d399" font-size="9" opacity="0.6">▲ fine-grained</text>
+  <text x="558" y="345" text-anchor="middle" fill="#34d399" font-size="9" opacity="0.6">▼ broad groups</text>
+
+  <text x="558" y="42" text-anchor="middle" fill="#34d399" font-size="10" font-weight="600" letter-spacing="1" opacity="0.7">DATASETS</text>
+
+  <!-- ======================== COLUMN 4: ENRICHMENT ======================== -->
+  <rect x="706" y="120" width="160" height="174" rx="10" fill="url(#grad-enrich)" stroke="#fbbf24" stroke-width="1.5"/>
+  <text x="786" y="148" text-anchor="middle" fill="#fbbf24" font-size="11" font-weight="700" letter-spacing="0.5">ENRICHMENT</text>
+
+  <text x="786" y="175" text-anchor="middle" fill="#b0b0c0" font-size="10">World Bank indicators</text>
+
+  <rect x="720" y="190" width="132" height="24" rx="5" fill="rgba(251,191,36,0.08)" stroke="#fbbf24" stroke-width="0.5"/>
+  <text x="786" y="207" text-anchor="middle" fill="#fde68a" font-size="9.5">GDP per capita (USD)</text>
+
+  <rect x="720" y="220" width="132" height="24" rx="5" fill="rgba(251,191,36,0.08)" stroke="#fbbf24" stroke-width="0.5"/>
+  <text x="786" y="237" text-anchor="middle" fill="#fde68a" font-size="9.5">Services % of GDP</text>
+
+  <text x="786" y="268" text-anchor="middle" fill="#b0b0c0" font-size="10">Derived metrics</text>
+  <text x="786" y="284" text-anchor="middle" fill="#d4a853" font-size="9.5">GDP-at-risk · Correlations</text>
+
+  <text x="786" y="100" text-anchor="middle" fill="#fbbf24" font-size="10" font-weight="600" letter-spacing="1" opacity="0.7">ECONOMICS</text>
+
+  <!-- ======================== COLUMN 5: OUTPUT ======================== -->
+  <rect x="916" y="130" width="168" height="154" rx="10" fill="url(#grad-output)" stroke="#f472b6" stroke-width="1.5"/>
+  <text x="1000" y="158" text-anchor="middle" fill="#f472b6" font-size="11" font-weight="700" letter-spacing="0.5">DASHBOARD</text>
+
+  <text x="1000" y="184" text-anchor="middle" fill="#e0e0e8" font-size="12" font-weight="700">176 countries</text>
+  <text x="1000" y="202" text-anchor="middle" fill="#b0b0c0" font-size="10">3.5 billion workers</text>
+
+  <line x1="940" y1="215" x2="1060" y2="215" stroke="#f472b6" stroke-width="0.5" opacity="0.3"/>
+
+  <text x="1000" y="234" text-anchor="middle" fill="#f9a8d4" font-size="9.5">Exposure × Complementarity</text>
+  <text x="1000" y="252" text-anchor="middle" fill="#f9a8d4" font-size="9.5">Rankings · Scatterplot</text>
+  <text x="1000" y="270" text-anchor="middle" fill="#f9a8d4" font-size="9.5">At-stake analysis · GDP</text>
+
+  <text x="1000" y="110" text-anchor="middle" fill="#f472b6" font-size="10" font-weight="600" letter-spacing="1" opacity="0.7">OUTPUT</text>
+
+  <!-- ======================== ARROWS ======================== -->
+  <!-- Scoring → Crosswalk -->
+  <line x1="186" y1="150" x2="230" y2="165" stroke="#5a5a70" stroke-width="1.2" marker-end="url(#arrow)"/>
+  <line x1="186" y1="269" x2="230" y2="240" stroke="#5a5a70" stroke-width="1.2" marker-end="url(#arrow)"/>
+
+  <!-- Crosswalk → Datasets -->
+  <line x1="411" y1="207" x2="455" y2="207" stroke="#5a5a70" stroke-width="1.2" marker-end="url(#arrow)"/>
+
+  <!-- Datasets → Enrichment -->
+  <line x1="656" y1="207" x2="700" y2="207" stroke="#5a5a70" stroke-width="1.2" marker-end="url(#arrow)"/>
+
+  <!-- Enrichment → Output -->
+  <line x1="866" y1="207" x2="910" y2="207" stroke="#5a5a70" stroke-width="1.2" marker-end="url(#arrow)"/>
+
+  <!-- ======================== BOTTOM: LEGEND ======================== -->
+  <rect x="16" y="378" width="1068" height="34" rx="8" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.06)" stroke-width="0.5"/>
+
+  <circle cx="36" cy="395" r="5" fill="#6e8efb" opacity="0.4"/>
+  <text x="48" y="399" fill="#8898d0" font-size="9">Karpathy (2024)</text>
+
+  <circle cx="166" cy="395" r="5" fill="#a78bfa" opacity="0.4"/>
+  <text x="178" y="399" fill="#b0a0e0" font-size="9">SOC–ISCO/NOC crosswalks</text>
+
+  <circle cx="346" cy="395" r="5" fill="#34d399" opacity="0.4"/>
+  <text x="358" y="399" fill="#6ee7b7" font-size="9">BLS · ONS · StatsCan · JSA · Eurostat · ILO</text>
+
+  <circle cx="618" cy="395" r="5" fill="#fbbf24" opacity="0.4"/>
+  <text x="630" y="399" fill="#d4a853" font-size="9">World Bank 2023</text>
+
+  <rect x="736" y="389" width="30" height="12" rx="3" fill="none" stroke="#34d399" stroke-width="0.7"/>
+  <text x="774" y="399" fill="#6ee7b7" font-size="9">= dedicated dataset</text>
+
+  <rect x="886" y="389" width="30" height="12" rx="3" fill="none" stroke="#34d399" stroke-width="0.5" stroke-dasharray="4,3"/>
+  <text x="924" y="399" fill="#6ee7b7" font-size="9" opacity="0.7">= estimated from broader groups</text>
+
+</svg>
+</div>
+</body>
+</html>

@@ -1,0 +1,2710 @@
+{
+  "headline": {
+    "at_risk_workers_global": 413389433,
+    "at_risk_pct_global": 18.1,
+    "at_risk_pct_fine_grained": 35.4,
+    "countries_covered": 176,
+    "total_workers_billions": 3.5,
+    "global_avg_exposure": 4.7,
+    "dedicated_datasets": 5,
+    "occupations_scored": 342,
+    "supercharged_workers_us": 17270700,
+    "at_risk_displacement_us": 15908200,
+    "supercharged_occupations": 69,
+    "at_risk_displacement_occupations": 16,
+    "avg_complementarity": 4.9
+  },
+  "summary_text": "This analysis measures how exposed the world's jobs are to AI, and crucially, whether that exposure means displacement or augmentation.\n\nBuilding on Andrej Karpathy's scoring of 342 US occupations, the research covers 176 countries and over 3.5 billion workers. An estimated 413 million workers worldwide hold jobs with high AI exposure (score 7+).\n\nBut exposure alone doesn't determine impact. A second dimension, AI complementarity, reveals that among the most exposed US workers, 17.3 million are in roles where AI amplifies their productivity (software developers, lawyers, financial managers), while 15.9 million are in roles where AI directly substitutes for their core tasks (cashiers, data entry clerks, customer service representatives).",
+  "key_insight": "The headline finding is not just how many jobs are exposed to AI, but what that exposure means. Of the 49 million US workers in highly exposed occupations, roughly equal numbers fall on opposite sides of a critical divide: 17.3 million are 'AI-supercharged,' their work becoming dramatically more productive with AI (think software developers, architects, management consultants), while 15.9 million are genuinely 'at-risk' of displacement (cashiers, bookkeeping clerks, telemarketers).\n\nThe global picture makes this even starker. The 18% high-exposure estimate almost certainly understates reality: in countries with fine-grained data, the true share is 34-41%, suggesting the real number may be closer to 800 million.\n\nThe economic stakes are enormous: roughly $10 trillion in GDP sits in high-exposure occupations, concentrated in the world's wealthiest economies. The core tension is that the most economically valuable work is the most exposed, but much of it stands to be amplified rather than eliminated.",
+  "dedicated_comparison": [
+    {
+      "id": "us",
+      "label": "United States",
+      "flag": "🇺🇸",
+      "occupations": 342,
+      "total_workers": 143066500,
+      "avg_exposure": 4.9,
+      "median_pay": 65380,
+      "currency": "USD",
+      "classification": "SOC 2018",
+      "source": "BLS OOH / OEWS"
+    },
+    {
+      "id": "uk",
+      "label": "United Kingdom",
+      "flag": "🇬🇧",
+      "occupations": 400,
+      "total_workers": 23123000,
+      "avg_exposure": 5.4,
+      "median_pay": 32116,
+      "currency": "GBP",
+      "classification": "SOC 2020",
+      "source": "ONS ASHE 2024"
+    },
+    {
+      "id": "ca",
+      "label": "Canada",
+      "flag": "🇨🇦",
+      "occupations": 510,
+      "total_workers": 9379415,
+      "avg_exposure": 5.4,
+      "median_pay": 62800,
+      "currency": "CAD",
+      "classification": "NOC 2021",
+      "source": "Census 2021"
+    },
+    {
+      "id": "au",
+      "label": "Australia",
+      "flag": "🇦🇺",
+      "occupations": 352,
+      "total_workers": 14093000,
+      "avg_exposure": 5.0,
+      "median_pay": 95888,
+      "currency": "AUD",
+      "classification": "ANZSCO 4-digit",
+      "source": "JSA Nov 2025"
+    },
+    {
+      "id": "eu",
+      "label": "European Union",
+      "flag": "🇪🇺",
+      "occupations": 43,
+      "total_workers": 203303300,
+      "avg_exposure": 5.0,
+      "median_pay": null,
+      "currency": null,
+      "classification": "ISCO-08 2-digit",
+      "source": "Eurostat LFS 2023"
+    }
+  ],
+  "scatterplot": [
+    {
+      "iso3": "CHN",
+      "name": "China",
+      "population": 738287400.0,
+      "avg_exposure": 4.6,
+      "has_dedicated": false,
+      "gdp_per_capita": 12541,
+      "services_pct_gdp": 54.6
+    },
+    {
+      "iso3": "IND",
+      "name": "India",
+      "population": 583107000.0,
+      "avg_exposure": 4.2,
+      "has_dedicated": false,
+      "gdp_per_capita": 2530,
+      "services_pct_gdp": 49.5
+    },
+    {
+      "iso3": "USA",
+      "name": "United States of America",
+      "population": 169754800.0,
+      "avg_exposure": 4.9,
+      "has_dedicated": true,
+      "avg_exposure_ilostat": 5.7,
+      "gdp_per_capita": 82035,
+      "services_pct_gdp": 77.6
+    },
+    {
+      "iso3": "IDN",
+      "name": "Indonesia",
+      "population": 140099600.0,
+      "avg_exposure": 4.6,
+      "has_dedicated": false,
+      "gdp_per_capita": 4876,
+      "services_pct_gdp": 42.9
+    },
+    {
+      "iso3": "NGA",
+      "name": "Nigeria",
+      "population": 110260700.0,
+      "avg_exposure": 4.6,
+      "has_dedicated": false,
+      "gdp_per_capita": 2139,
+      "services_pct_gdp": 51.7
+    },
+    {
+      "iso3": "BRA",
+      "name": "Brazil",
+      "population": 100766800.0,
+      "avg_exposure": 5.2,
+      "has_dedicated": false,
+      "gdp_per_capita": 10378,
+      "services_pct_gdp": 59.2
+    },
+    {
+      "iso3": "PAK",
+      "name": "Pakistan",
+      "population": 79125200.0,
+      "avg_exposure": 4.3,
+      "has_dedicated": false,
+      "gdp_per_capita": 1360,
+      "services_pct_gdp": 51.0
+    },
+    {
+      "iso3": "RUS",
+      "name": "Russian Federation",
+      "population": 72223000.0,
+      "avg_exposure": 5.3,
+      "has_dedicated": false,
+      "gdp_per_capita": 14159,
+      "services_pct_gdp": 56.7
+    },
+    {
+      "iso3": "BGD",
+      "name": "Bangladesh",
+      "population": 71245100.0,
+      "avg_exposure": 4.2,
+      "has_dedicated": false,
+      "gdp_per_capita": 2551,
+      "services_pct_gdp": 51.1
+    },
+    {
+      "iso3": "JPN",
+      "name": "Japan",
+      "population": 68133700.0,
+      "avg_exposure": 5.5,
+      "has_dedicated": false,
+      "gdp_per_capita": 33836,
+      "services_pct_gdp": 69.8
+    },
+    {
+      "iso3": "MEX",
+      "name": "Mexico",
+      "population": 59257400.0,
+      "avg_exposure": 4.8,
+      "has_dedicated": false,
+      "gdp_per_capita": 13861,
+      "services_pct_gdp": 57.6
+    },
+    {
+      "iso3": "VNM",
+      "name": "Viet Nam",
+      "population": 55671100.0,
+      "avg_exposure": 4.7,
+      "has_dedicated": false,
+      "gdp_per_capita": 4323,
+      "services_pct_gdp": 42.3
+    },
+    {
+      "iso3": "ETH",
+      "name": "Ethiopia",
+      "population": 53249900.0,
+      "avg_exposure": 4.6,
+      "has_dedicated": false,
+      "gdp_per_capita": 1056,
+      "services_pct_gdp": 37.0
+    },
+    {
+      "iso3": "PHL",
+      "name": "Philippines",
+      "population": 50283700.0,
+      "avg_exposure": 4.8,
+      "has_dedicated": false,
+      "gdp_per_capita": 3804,
+      "services_pct_gdp": 62.4
+    },
+    {
+      "iso3": "DEU",
+      "name": "Germany",
+      "population": 42844500.0,
+      "avg_exposure": 5.2,
+      "has_dedicated": false,
+      "avg_exposure_ilostat": 5.5,
+      "has_eu_data": true,
+      "gdp_per_capita": 54777,
+      "services_pct_gdp": 63.6
+    },
+    {
+      "iso3": "THA",
+      "name": "Thailand",
+      "population": 40521900.0,
+      "avg_exposure": 4.8,
+      "has_dedicated": false,
+      "gdp_per_capita": 7195,
+      "services_pct_gdp": 58.5
+    },
+    {
+      "iso3": "COD",
+      "name": "Congo, Democratic Republic of the",
+      "population": 35870600.0,
+      "avg_exposure": 4.4,
+      "has_dedicated": false,
+      "gdp_per_capita": 660,
+      "services_pct_gdp": 45.9
+    },
+    {
+      "iso3": "GBR",
+      "name": "United Kingdom",
+      "population": 33823300.0,
+      "avg_exposure": 5.4,
+      "has_dedicated": true,
+      "avg_exposure_ilostat": 5.6,
+      "gdp_per_capita": 48866,
+      "services_pct_gdp": 72.9
+    },
+    {
+      "iso3": "TUR",
+      "name": "Türkiye",
+      "population": 33707400.0,
+      "avg_exposure": 5.0,
+      "has_dedicated": false,
+      "gdp_per_capita": 13375,
+      "services_pct_gdp": 54.4
+    },
+    {
+      "iso3": "EGY",
+      "name": "Egypt",
+      "population": 33152100.0,
+      "avg_exposure": 5.1,
+      "has_dedicated": false,
+      "gdp_per_capita": 3457,
+      "services_pct_gdp": 51.6
+    },
+    {
+      "iso3": "TZA",
+      "name": "Tanzania, United Republic of",
+      "population": 31929800.0,
+      "avg_exposure": 4.3,
+      "has_dedicated": false,
+      "gdp_per_capita": 1224,
+      "services_pct_gdp": 28.7
+    },
+    {
+      "iso3": "FRA",
+      "name": "France",
+      "population": 29420700.0,
+      "avg_exposure": 5.1,
+      "has_dedicated": false,
+      "avg_exposure_ilostat": 5.5,
+      "has_eu_data": true,
+      "gdp_per_capita": 44408,
+      "services_pct_gdp": 70.6
+    },
+    {
+      "iso3": "KOR",
+      "name": "Republic of Korea",
+      "population": 28756800.0,
+      "avg_exposure": 5.5,
+      "has_dedicated": false,
+      "gdp_per_capita": 32422,
+      "services_pct_gdp": 57.7
+    },
+    {
+      "iso3": "IRN",
+      "name": "Iran (Islamic Republic of)",
+      "population": 27018100.0,
+      "avg_exposure": 4.9,
+      "has_dedicated": false,
+      "gdp_per_capita": 5049,
+      "services_pct_gdp": 47.6
+    },
+    {
+      "iso3": "COL",
+      "name": "Colombia",
+      "population": 24030900.0,
+      "avg_exposure": 5.2,
+      "has_dedicated": false,
+      "gdp_per_capita": 7001,
+      "services_pct_gdp": 56.7
+    },
+    {
+      "iso3": "ITA",
+      "name": "Italy",
+      "population": 23550000.0,
+      "avg_exposure": 4.8,
+      "has_dedicated": false,
+      "avg_exposure_ilostat": 5.3,
+      "has_eu_data": true,
+      "gdp_per_capita": 39277,
+      "services_pct_gdp": 64.3
+    },
+    {
+      "iso3": "KEN",
+      "name": "Kenya",
+      "population": 23140800.0,
+      "avg_exposure": 4.6,
+      "has_dedicated": false,
+      "gdp_per_capita": 2142,
+      "services_pct_gdp": 55.1
+    },
+    {
+      "iso3": "MMR",
+      "name": "Myanmar",
+      "population": 22067300.0,
+      "avg_exposure": 4.3,
+      "has_dedicated": false,
+      "gdp_per_capita": 1233,
+      "services_pct_gdp": 39.7
+    },
+    {
+      "iso3": "UGA",
+      "name": "Uganda",
+      "population": 21625100.0,
+      "avg_exposure": 4.2,
+      "has_dedicated": false,
+      "gdp_per_capita": 1002,
+      "services_pct_gdp": 42.5
+    },
+    {
+      "iso3": "ESP",
+      "name": "Spain",
+      "population": 21381000.0,
+      "avg_exposure": 4.7,
+      "has_dedicated": false,
+      "avg_exposure_ilostat": 5.3,
+      "has_eu_data": true,
+      "gdp_per_capita": 33493,
+      "services_pct_gdp": 68.7
+    },
+    {
+      "iso3": "CAN",
+      "name": "Canada",
+      "population": 20816400.0,
+      "avg_exposure": 5.4,
+      "has_dedicated": true,
+      "avg_exposure_ilostat": 5.5,
+      "gdp_per_capita": 53247,
+      "services_pct_gdp": 64.7
+    },
+    {
+      "iso3": "ARG",
+      "name": "Argentina",
+      "population": 20577000.0,
+      "avg_exposure": 5.1,
+      "has_dedicated": false,
+      "gdp_per_capita": 14262,
+      "services_pct_gdp": 53.2
+    },
+    {
+      "iso3": "PER",
+      "name": "Peru",
+      "population": 17653200.0,
+      "avg_exposure": 4.9,
+      "has_dedicated": false,
+      "gdp_per_capita": 7888,
+      "services_pct_gdp": 51.2
+    },
+    {
+      "iso3": "POL",
+      "name": "Poland",
+      "population": 17352700.0,
+      "avg_exposure": 4.7,
+      "has_dedicated": false,
+      "avg_exposure_ilostat": 5.4,
+      "has_eu_data": true,
+      "gdp_per_capita": 22145,
+      "services_pct_gdp": 58.2
+    },
+    {
+      "iso3": "ZAF",
+      "name": "South Africa",
+      "population": 16967000.0,
+      "avg_exposure": 5.3,
+      "has_dedicated": false,
+      "gdp_per_capita": 6034,
+      "services_pct_gdp": 62.7
+    },
+    {
+      "iso3": "MYS",
+      "name": "Malaysia",
+      "population": 16707700.0,
+      "avg_exposure": 5.4,
+      "has_dedicated": false,
+      "gdp_per_capita": 12570,
+      "services_pct_gdp": 53.2
+    },
+    {
+      "iso3": "NPL",
+      "name": "Nepal",
+      "population": 16166600.0,
+      "avg_exposure": 4.5,
+      "has_dedicated": false,
+      "gdp_per_capita": 1382,
+      "services_pct_gdp": 55.4
+    },
+    {
+      "iso3": "MDG",
+      "name": "Madagascar",
+      "population": 16089800.0,
+      "avg_exposure": 4.0,
+      "has_dedicated": false,
+      "gdp_per_capita": 509,
+      "services_pct_gdp": 48.5
+    },
+    {
+      "iso3": "SAU",
+      "name": "Saudi Arabia",
+      "population": 15022900.0,
+      "avg_exposure": 5.0,
+      "has_dedicated": false,
+      "gdp_per_capita": 36157,
+      "services_pct_gdp": 44.8
+    },
+    {
+      "iso3": "UKR",
+      "name": "Ukraine",
+      "population": 14810300.0,
+      "avg_exposure": 5.3,
+      "has_dedicated": false,
+      "gdp_per_capita": 5131,
+      "services_pct_gdp": 45.1
+    },
+    {
+      "iso3": "UZB",
+      "name": "Uzbekistan",
+      "population": 14081900.0,
+      "avg_exposure": 5.1,
+      "has_dedicated": false,
+      "gdp_per_capita": 2595,
+      "services_pct_gdp": 39.5
+    },
+    {
+      "iso3": "AUS",
+      "name": "Australia",
+      "population": 14065700.0,
+      "avg_exposure": 5.0,
+      "has_dedicated": true,
+      "avg_exposure_ilostat": 5.5,
+      "gdp_per_capita": 65058,
+      "services_pct_gdp": 63.6
+    },
+    {
+      "iso3": "AGO",
+      "name": "Angola",
+      "population": 13573900.0,
+      "avg_exposure": 4.5,
+      "has_dedicated": false,
+      "gdp_per_capita": 2916,
+      "services_pct_gdp": 41.8
+    },
+    {
+      "iso3": "MOZ",
+      "name": "Mozambique",
+      "population": 12890100.0,
+      "avg_exposure": 4.3,
+      "has_dedicated": false,
+      "gdp_per_capita": 579,
+      "services_pct_gdp": 39.1
+    },
+    {
+      "iso3": "DZA",
+      "name": "Algeria",
+      "population": 12346000.0,
+      "avg_exposure": 4.9,
+      "has_dedicated": false,
+      "gdp_per_capita": 5370,
+      "services_pct_gdp": 45.5
+    },
+    {
+      "iso3": "TWN",
+      "name": "Taiwan, China",
+      "population": 11693800.0,
+      "avg_exposure": 5.5,
+      "has_dedicated": false,
+      "gdp_per_capita": 32756,
+      "services_pct_gdp": 62.0
+    },
+    {
+      "iso3": "MAR",
+      "name": "Morocco",
+      "population": 11359500.0,
+      "avg_exposure": 4.1,
+      "has_dedicated": false,
+      "gdp_per_capita": 3814,
+      "services_pct_gdp": 53.7
+    },
+    {
+      "iso3": "VEN",
+      "name": "Venezuela (Bolivarian Republic of)",
+      "population": 10766200.0,
+      "avg_exposure": 5.0,
+      "has_dedicated": false,
+      "gdp_per_capita": 3659
+    },
+    {
+      "iso3": "IRQ",
+      "name": "Iraq",
+      "population": 10530800.0,
+      "avg_exposure": 4.9,
+      "has_dedicated": false,
+      "gdp_per_capita": 5965,
+      "services_pct_gdp": 43.7
+    },
+    {
+      "iso3": "SDN",
+      "name": "Sudan",
+      "population": 9988500.0,
+      "avg_exposure": 4.7,
+      "has_dedicated": false,
+      "gdp_per_capita": 797,
+      "services_pct_gdp": 41.4
+    },
+    {
+      "iso3": "NLD",
+      "name": "Netherlands",
+      "population": 9610900.0,
+      "avg_exposure": 5.4,
+      "has_dedicated": false,
+      "avg_exposure_ilostat": 5.8,
+      "has_eu_data": true,
+      "gdp_per_capita": 63516,
+      "services_pct_gdp": 70.1
+    },
+    {
+      "iso3": "CIV",
+      "name": "Côte d'Ivoire",
+      "population": 9529900.0,
+      "avg_exposure": 4.4,
+      "has_dedicated": false,
+      "gdp_per_capita": 2592,
+      "services_pct_gdp": 52.3
+    },
+    {
+      "iso3": "CHL",
+      "name": "Chile",
+      "population": 9428300.0,
+      "avg_exposure": 5.1,
+      "has_dedicated": false,
+      "gdp_per_capita": 17093,
+      "services_pct_gdp": 55.3
+    },
+    {
+      "iso3": "KHM",
+      "name": "Cambodia",
+      "population": 9247400.0,
+      "avg_exposure": 4.3,
+      "has_dedicated": false,
+      "gdp_per_capita": 2022,
+      "services_pct_gdp": 32.2
+    },
+    {
+      "iso3": "KAZ",
+      "name": "Kazakhstan",
+      "population": 9206400.0,
+      "avg_exposure": 5.3,
+      "has_dedicated": false,
+      "gdp_per_capita": 13587,
+      "services_pct_gdp": 55.4
+    },
+    {
+      "iso3": "GHA",
+      "name": "Ghana",
+      "population": 9206100.0,
+      "avg_exposure": 4.4,
+      "has_dedicated": false,
+      "gdp_per_capita": 2384,
+      "services_pct_gdp": 43.1
+    },
+    {
+      "iso3": "LKA",
+      "name": "Sri Lanka",
+      "population": 8662800.0,
+      "avg_exposure": 4.6,
+      "has_dedicated": false,
+      "gdp_per_capita": 3799,
+      "services_pct_gdp": 59.8
+    },
+    {
+      "iso3": "BFA",
+      "name": "Burkina Faso",
+      "population": 8483600.0,
+      "avg_exposure": 4.3,
+      "has_dedicated": false,
+      "gdp_per_capita": 873,
+      "services_pct_gdp": 47.6
+    },
+    {
+      "iso3": "ECU",
+      "name": "Ecuador",
+      "population": 8282799.999999999,
+      "avg_exposure": 4.7,
+      "has_dedicated": false,
+      "gdp_per_capita": 6738,
+      "services_pct_gdp": 58.6
+    },
+    {
+      "iso3": "AFG",
+      "name": "Afghanistan",
+      "population": 7893600.0,
+      "avg_exposure": 4.2,
+      "has_dedicated": false,
+      "gdp_per_capita": 414,
+      "services_pct_gdp": 46.4
+    },
+    {
+      "iso3": "ROU",
+      "name": "Romania",
+      "population": 7784300.0,
+      "avg_exposure": 4.0,
+      "has_dedicated": false,
+      "avg_exposure_ilostat": 5.4,
+      "has_eu_data": true,
+      "gdp_per_capita": 18244,
+      "services_pct_gdp": 60.9
+    },
+    {
+      "iso3": "CMR",
+      "name": "Cameroon",
+      "population": 7783700.0,
+      "avg_exposure": 4.4,
+      "has_dedicated": false,
+      "gdp_per_capita": 1720,
+      "services_pct_gdp": 50.9
+    },
+    {
+      "iso3": "GTM",
+      "name": "Guatemala",
+      "population": 7321900.0,
+      "avg_exposure": 4.5,
+      "has_dedicated": false,
+      "gdp_per_capita": 5758,
+      "services_pct_gdp": 61.4
+    },
+    {
+      "iso3": "ARE",
+      "name": "United Arab Emirates",
+      "population": 7103400.0,
+      "avg_exposure": 4.9,
+      "has_dedicated": false,
+      "gdp_per_capita": 49851,
+      "services_pct_gdp": 53.8
+    },
+    {
+      "iso3": "NER",
+      "name": "Niger",
+      "population": 7068100.0,
+      "avg_exposure": 4.3,
+      "has_dedicated": false,
+      "gdp_per_capita": 638,
+      "services_pct_gdp": 46.5
+    },
+    {
+      "iso3": "MWI",
+      "name": "Malawi",
+      "population": 6854400.0,
+      "avg_exposure": 4.4,
+      "has_dedicated": false,
+      "gdp_per_capita": 474,
+      "services_pct_gdp": 48.7
+    },
+    {
+      "iso3": "BOL",
+      "name": "Bolivia (Plurinational State of)",
+      "population": 6002900.0,
+      "avg_exposure": 4.7,
+      "has_dedicated": false,
+      "gdp_per_capita": 4275,
+      "services_pct_gdp": 53.8
+    },
+    {
+      "iso3": "ZWE",
+      "name": "Zimbabwe",
+      "population": 5766400.0,
+      "avg_exposure": 4.5,
+      "has_dedicated": false,
+      "gdp_per_capita": 2195,
+      "services_pct_gdp": 49.6
+    },
+    {
+      "iso3": "BDI",
+      "name": "Burundi",
+      "population": 5610600.0,
+      "avg_exposure": 4.3,
+      "has_dedicated": false,
+      "gdp_per_capita": 251,
+      "services_pct_gdp": 43.6
+    },
+    {
+      "iso3": "SYR",
+      "name": "Syrian Arab Republic",
+      "population": 5601100.0,
+      "avg_exposure": 4.5,
+      "has_dedicated": false
+    },
+    {
+      "iso3": "YEM",
+      "name": "Yemen",
+      "population": 5541600.0,
+      "avg_exposure": 4.2,
+      "has_dedicated": false
+    },
+    {
+      "iso3": "ZMB",
+      "name": "Zambia",
+      "population": 5429200.0,
+      "avg_exposure": 4.5,
+      "has_dedicated": false,
+      "gdp_per_capita": 1331,
+      "services_pct_gdp": 56.8
+    },
+    {
+      "iso3": "RWA",
+      "name": "Rwanda",
+      "population": 5427100.0,
+      "avg_exposure": 4.5,
+      "has_dedicated": false,
+      "gdp_per_capita": 1027,
+      "services_pct_gdp": 45.7
+    },
+    {
+      "iso3": "AZE",
+      "name": "Azerbaijan",
+      "population": 5238800.0,
+      "avg_exposure": 5.1,
+      "has_dedicated": false,
+      "gdp_per_capita": 7133,
+      "services_pct_gdp": 39.8
+    },
+    {
+      "iso3": "SWE",
+      "name": "Sweden",
+      "population": 5221400.0,
+      "avg_exposure": 5.2,
+      "has_dedicated": false,
+      "avg_exposure_ilostat": 5.6,
+      "has_eu_data": true,
+      "gdp_per_capita": 54950,
+      "services_pct_gdp": 65.5
+    },
+    {
+      "iso3": "BEL",
+      "name": "Belgium",
+      "population": 5118400.0,
+      "avg_exposure": 5.3,
+      "has_dedicated": false,
+      "avg_exposure_ilostat": 5.6,
+      "has_eu_data": true,
+      "gdp_per_capita": 55291,
+      "services_pct_gdp": 70.3
+    },
+    {
+      "iso3": "CZE",
+      "name": "Czechia",
+      "population": 5097100.0,
+      "avg_exposure": 4.7,
+      "has_dedicated": false,
+      "avg_exposure_ilostat": 5.1,
+      "has_eu_data": true,
+      "gdp_per_capita": 31762,
+      "services_pct_gdp": 59.7
+    },
+    {
+      "iso3": "PRT",
+      "name": "Portugal",
+      "population": 5073200.0,
+      "avg_exposure": 4.5,
+      "has_dedicated": false,
+      "avg_exposure_ilostat": 5.5,
+      "has_eu_data": true,
+      "gdp_per_capita": 27635,
+      "services_pct_gdp": 66.3
+    },
+    {
+      "iso3": "MLI",
+      "name": "Mali",
+      "population": 4979200.0,
+      "avg_exposure": 4.3,
+      "has_dedicated": false,
+      "gdp_per_capita": 1044,
+      "services_pct_gdp": 35.9
+    },
+    {
+      "iso3": "DOM",
+      "name": "Dominican Republic",
+      "population": 4869700.0,
+      "avg_exposure": 4.9,
+      "has_dedicated": false,
+      "gdp_per_capita": 10630,
+      "services_pct_gdp": 59.6
+    },
+    {
+      "iso3": "CHE",
+      "name": "Switzerland",
+      "population": 4800500.0,
+      "avg_exposure": 5.4,
+      "has_dedicated": false,
+      "avg_exposure_ilostat": 5.7,
+      "has_eu_data": true,
+      "gdp_per_capita": 99994,
+      "services_pct_gdp": 72.3
+    },
+    {
+      "iso3": "CUB",
+      "name": "Cuba",
+      "population": 4754400.0,
+      "avg_exposure": 5.3,
+      "has_dedicated": false,
+      "services_pct_gdp": 73.2
+    },
+    {
+      "iso3": "GIN",
+      "name": "Guinea",
+      "population": 4735200.0,
+      "avg_exposure": 4.3,
+      "has_dedicated": false,
+      "gdp_per_capita": 1555,
+      "services_pct_gdp": 37.2
+    },
+    {
+      "iso3": "HUN",
+      "name": "Hungary",
+      "population": 4720400.0,
+      "avg_exposure": 4.7,
+      "has_dedicated": false,
+      "avg_exposure_ilostat": 5.3,
+      "has_eu_data": true,
+      "gdp_per_capita": 22231,
+      "services_pct_gdp": 58.3
+    },
+    {
+      "iso3": "BEN",
+      "name": "Benin",
+      "population": 4609300.0,
+      "avg_exposure": 4.3,
+      "has_dedicated": false,
+      "gdp_per_capita": 1394,
+      "services_pct_gdp": 47.7
+    },
+    {
+      "iso3": "AUT",
+      "name": "Austria",
+      "population": 4487400.0,
+      "avg_exposure": 5.0,
+      "has_dedicated": false,
+      "avg_exposure_ilostat": 5.4,
+      "has_eu_data": true,
+      "gdp_per_capita": 56580,
+      "services_pct_gdp": 62.6
+    },
+    {
+      "iso3": "HTI",
+      "name": "Haiti",
+      "population": 4479100.0,
+      "avg_exposure": 4.4,
+      "has_dedicated": false,
+      "gdp_per_capita": 1706,
+      "services_pct_gdp": 47.5
+    },
+    {
+      "iso3": "SEN",
+      "name": "Senegal",
+      "population": 4452300.0,
+      "avg_exposure": 4.3,
+      "has_dedicated": false,
+      "gdp_per_capita": 1689,
+      "services_pct_gdp": 50.1
+    },
+    {
+      "iso3": "TCD",
+      "name": "Chad",
+      "population": 4413600.0,
+      "avg_exposure": 4.2,
+      "has_dedicated": false,
+      "gdp_per_capita": 949,
+      "services_pct_gdp": 30.3
+    },
+    {
+      "iso3": "ISR",
+      "name": "Israel",
+      "population": 4306700.0,
+      "avg_exposure": 5.5,
+      "has_dedicated": false,
+      "gdp_per_capita": 52004,
+      "services_pct_gdp": 72.1
+    },
+    {
+      "iso3": "HND",
+      "name": "Honduras",
+      "population": 4275600.0,
+      "avg_exposure": 4.6,
+      "has_dedicated": false,
+      "gdp_per_capita": 3227,
+      "services_pct_gdp": 57.6
+    },
+    {
+      "iso3": "GRC",
+      "name": "Greece",
+      "population": 4216700.0,
+      "avg_exposure": 4.4,
+      "has_dedicated": false,
+      "avg_exposure_ilostat": 5.4,
+      "has_eu_data": true,
+      "gdp_per_capita": 23344,
+      "services_pct_gdp": 68.7
+    },
+    {
+      "iso3": "HKG",
+      "name": "Hong Kong, China",
+      "population": 3817900.0,
+      "avg_exposure": 5.8,
+      "has_dedicated": false,
+      "gdp_per_capita": 50562,
+      "services_pct_gdp": 91.4
+    },
+    {
+      "iso3": "LAO",
+      "name": "Lao People's Democratic Republic",
+      "population": 3653600.0,
+      "avg_exposure": 4.5,
+      "has_dedicated": false,
+      "gdp_per_capita": 2067,
+      "services_pct_gdp": 44.0
+    },
+    {
+      "iso3": "TUN",
+      "name": "Tunisia",
+      "population": 3651600.0,
+      "avg_exposure": 5.0,
+      "has_dedicated": false,
+      "gdp_per_capita": 3951,
+      "services_pct_gdp": 62.1
+    },
+    {
+      "iso3": "PNG",
+      "name": "Papua New Guinea",
+      "population": 3502500.0,
+      "avg_exposure": 4.5,
+      "has_dedicated": false,
+      "gdp_per_capita": 2966,
+      "services_pct_gdp": 42.0
+    },
+    {
+      "iso3": "PRY",
+      "name": "Paraguay",
+      "population": 3501300.0,
+      "avg_exposure": 4.9,
+      "has_dedicated": false,
+      "gdp_per_capita": 6300,
+      "services_pct_gdp": 48.1
+    },
+    {
+      "iso3": "SOM",
+      "name": "Somalia",
+      "population": 3483300.0,
+      "avg_exposure": 4.2,
+      "has_dedicated": false,
+      "gdp_per_capita": 597
+    },
+    {
+      "iso3": "TJK",
+      "name": "Tajikistan",
+      "population": 3255500.0,
+      "avg_exposure": 5.4,
+      "has_dedicated": false,
+      "gdp_per_capita": 1178,
+      "services_pct_gdp": 34.7
+    },
+    {
+      "iso3": "SRB",
+      "name": "Serbia",
+      "population": 3167700.0,
+      "avg_exposure": 5.2,
+      "has_dedicated": false,
+      "gdp_per_capita": 12282,
+      "services_pct_gdp": 57.8
+    },
+    {
+      "iso3": "TGO",
+      "name": "Togo",
+      "population": 3102100.0,
+      "avg_exposure": 4.3,
+      "has_dedicated": false,
+      "gdp_per_capita": 1055,
+      "services_pct_gdp": 48.8
+    },
+    {
+      "iso3": "NIC",
+      "name": "Nicaragua",
+      "population": 3084200.0,
+      "avg_exposure": 4.7,
+      "has_dedicated": false,
+      "gdp_per_capita": 2609,
+      "services_pct_gdp": 46.5
+    },
+    {
+      "iso3": "SGP",
+      "name": "Singapore",
+      "population": 3060300.0,
+      "avg_exposure": 5.9,
+      "has_dedicated": false,
+      "gdp_per_capita": 84734,
+      "services_pct_gdp": 70.2
+    },
+    {
+      "iso3": "SLV",
+      "name": "El Salvador",
+      "population": 3034500.0,
+      "avg_exposure": 4.8,
+      "has_dedicated": false,
+      "gdp_per_capita": 5651,
+      "services_pct_gdp": 60.7
+    },
+    {
+      "iso3": "DNK",
+      "name": "Denmark",
+      "population": 3032400.0,
+      "avg_exposure": 5.1,
+      "has_dedicated": false,
+      "avg_exposure_ilostat": 5.5,
+      "has_eu_data": true,
+      "gdp_per_capita": 68044,
+      "services_pct_gdp": 63.9
+    },
+    {
+      "iso3": "BGR",
+      "name": "Bulgaria",
+      "population": 3027700.0,
+      "avg_exposure": 4.6,
+      "has_dedicated": false,
+      "avg_exposure_ilostat": 5.2,
+      "has_eu_data": true,
+      "gdp_per_capita": 15853,
+      "services_pct_gdp": 62.4
+    },
+    {
+      "iso3": "NOR",
+      "name": "Norway",
+      "population": 2876200.0,
+      "avg_exposure": 5.0,
+      "has_dedicated": false,
+      "avg_exposure_ilostat": 5.5,
+      "has_eu_data": true,
+      "gdp_per_capita": 87497,
+      "services_pct_gdp": 50.0
+    },
+    {
+      "iso3": "NZL",
+      "name": "New Zealand",
+      "population": 2795400.0,
+      "avg_exposure": 5.5,
+      "has_dedicated": false,
+      "gdp_per_capita": 49076
+    },
+    {
+      "iso3": "SVK",
+      "name": "Slovakia",
+      "population": 2670800.0,
+      "avg_exposure": 4.7,
+      "has_dedicated": false,
+      "avg_exposure_ilostat": 5.2,
+      "has_eu_data": true,
+      "gdp_per_capita": 24615,
+      "services_pct_gdp": 60.0
+    },
+    {
+      "iso3": "IRL",
+      "name": "Ireland",
+      "population": 2652500.0,
+      "avg_exposure": 5.2,
+      "has_dedicated": false,
+      "avg_exposure_ilostat": 5.6,
+      "has_eu_data": true,
+      "gdp_per_capita": 106819,
+      "services_pct_gdp": 60.3
+    },
+    {
+      "iso3": "FIN",
+      "name": "Finland",
+      "population": 2629100.0,
+      "avg_exposure": 5.1,
+      "has_dedicated": false,
+      "avg_exposure_ilostat": 5.3,
+      "has_eu_data": true,
+      "gdp_per_capita": 52834,
+      "services_pct_gdp": 63.2
+    },
+    {
+      "iso3": "KGZ",
+      "name": "Kyrgyzstan",
+      "population": 2618000.0,
+      "avg_exposure": 5.3,
+      "has_dedicated": false,
+      "gdp_per_capita": 1867,
+      "services_pct_gdp": 50.1
+    },
+    {
+      "iso3": "SLE",
+      "name": "Sierra Leone",
+      "population": 2384200.0,
+      "avg_exposure": 4.3,
+      "has_dedicated": false,
+      "gdp_per_capita": 464,
+      "services_pct_gdp": 44.0
+    },
+    {
+      "iso3": "CRI",
+      "name": "Costa Rica",
+      "population": 2309200.0,
+      "avg_exposure": 5.3,
+      "has_dedicated": false,
+      "gdp_per_capita": 16942,
+      "services_pct_gdp": 68.0
+    },
+    {
+      "iso3": "LBY",
+      "name": "Libya",
+      "population": 2194000.0,
+      "avg_exposure": 5.1,
+      "has_dedicated": false,
+      "gdp_per_capita": 6027,
+      "services_pct_gdp": 24.0
+    },
+    {
+      "iso3": "OMN",
+      "name": "Oman",
+      "population": 2147500.0,
+      "avg_exposure": 4.7,
+      "has_dedicated": false,
+      "gdp_per_capita": 21028,
+      "services_pct_gdp": 45.3
+    },
+    {
+      "iso3": "QAT",
+      "name": "Qatar",
+      "population": 2115700.0,
+      "avg_exposure": 5.1,
+      "has_dedicated": false,
+      "gdp_per_capita": 81817,
+      "services_pct_gdp": 44.7
+    },
+    {
+      "iso3": "JOR",
+      "name": "Jordan",
+      "population": 2056600.0,
+      "avg_exposure": 5.3,
+      "has_dedicated": false,
+      "gdp_per_capita": 4466,
+      "services_pct_gdp": 60.8
+    },
+    {
+      "iso3": "PAN",
+      "name": "Panama",
+      "population": 2010200.0,
+      "avg_exposure": 5.1,
+      "has_dedicated": false,
+      "gdp_per_capita": 18797,
+      "services_pct_gdp": 67.8
+    },
+    {
+      "iso3": "CAF",
+      "name": "Central African Republic",
+      "population": 1884900.0,
+      "avg_exposure": 4.3,
+      "has_dedicated": false,
+      "gdp_per_capita": 515,
+      "services_pct_gdp": 37.5
+    },
+    {
+      "iso3": "URY",
+      "name": "Uruguay",
+      "population": 1736900.0,
+      "avg_exposure": 5.3,
+      "has_dedicated": false,
+      "gdp_per_capita": 22225,
+      "services_pct_gdp": 60.2
+    },
+    {
+      "iso3": "MDA",
+      "name": "Republic of Moldova",
+      "population": 1731600.0,
+      "avg_exposure": 5.0,
+      "has_dedicated": false,
+      "gdp_per_capita": 6800,
+      "services_pct_gdp": 61.5
+    },
+    {
+      "iso3": "ERI",
+      "name": "Eritrea",
+      "population": 1611500.0,
+      "avg_exposure": 3.7,
+      "has_dedicated": false,
+      "gdp_per_capita": 642
+    },
+    {
+      "iso3": "COG",
+      "name": "Congo",
+      "population": 1567900.0,
+      "avg_exposure": 4.4,
+      "has_dedicated": false,
+      "gdp_per_capita": 2478,
+      "services_pct_gdp": 40.4
+    },
+    {
+      "iso3": "KWT",
+      "name": "Kuwait",
+      "population": 1564700.0,
+      "avg_exposure": 5.0,
+      "has_dedicated": false,
+      "gdp_per_capita": 34076,
+      "services_pct_gdp": 52.1
+    },
+    {
+      "iso3": "HRV",
+      "name": "Croatia",
+      "population": 1543800.0,
+      "avg_exposure": 4.5,
+      "has_dedicated": false,
+      "avg_exposure_ilostat": 5.2,
+      "has_eu_data": true,
+      "gdp_per_capita": 22184,
+      "services_pct_gdp": 59.8
+    },
+    {
+      "iso3": "LBN",
+      "name": "Lebanon",
+      "population": 1483200.0,
+      "avg_exposure": 5.2,
+      "has_dedicated": false,
+      "gdp_per_capita": 3478,
+      "services_pct_gdp": 42.4
+    },
+    {
+      "iso3": "LBR",
+      "name": "Liberia",
+      "population": 1453600.0,
+      "avg_exposure": 4.4,
+      "has_dedicated": false,
+      "gdp_per_capita": 799,
+      "services_pct_gdp": 40.5
+    },
+    {
+      "iso3": "LTU",
+      "name": "Lithuania",
+      "population": 1428200.0,
+      "avg_exposure": 4.6,
+      "has_dedicated": false,
+      "avg_exposure_ilostat": 5.3,
+      "has_eu_data": true,
+      "gdp_per_capita": 27786,
+      "services_pct_gdp": 63.1
+    },
+    {
+      "iso3": "GEO",
+      "name": "Georgia",
+      "population": 1374200.0,
+      "avg_exposure": 5.4,
+      "has_dedicated": false,
+      "gdp_per_capita": 8284,
+      "services_pct_gdp": 62.1
+    },
+    {
+      "iso3": "ALB",
+      "name": "Albania",
+      "population": 1327100.0,
+      "avg_exposure": 4.7,
+      "has_dedicated": false,
+      "gdp_per_capita": 9731,
+      "services_pct_gdp": 47.7
+    },
+    {
+      "iso3": "MNG",
+      "name": "Mongolia",
+      "population": 1305000.0,
+      "avg_exposure": 5.3,
+      "has_dedicated": false,
+      "gdp_per_capita": 5584,
+      "services_pct_gdp": 42.5
+    },
+    {
+      "iso3": "ARM",
+      "name": "Armenia",
+      "population": 1260600.0,
+      "avg_exposure": 5.1,
+      "has_dedicated": false,
+      "gdp_per_capita": 8159,
+      "services_pct_gdp": 60.3
+    },
+    {
+      "iso3": "JAM",
+      "name": "Jamaica",
+      "population": 1245700.0,
+      "avg_exposure": 5.0,
+      "has_dedicated": false,
+      "gdp_per_capita": 7542,
+      "services_pct_gdp": 59.9
+    },
+    {
+      "iso3": "PSE",
+      "name": "Occupied Palestinian Territory",
+      "population": 1230500.0,
+      "avg_exposure": 5.2,
+      "has_dedicated": false,
+      "gdp_per_capita": 3455,
+      "services_pct_gdp": 58.5
+    },
+    {
+      "iso3": "BIH",
+      "name": "Bosnia and Herzegovina",
+      "population": 1105000.0,
+      "avg_exposure": 5.1,
+      "has_dedicated": false,
+      "gdp_per_capita": 8663,
+      "services_pct_gdp": 55.9
+    },
+    {
+      "iso3": "MRT",
+      "name": "Mauritania",
+      "population": 1056600.0,
+      "avg_exposure": 4.1,
+      "has_dedicated": false,
+      "gdp_per_capita": 2493,
+      "services_pct_gdp": 52.2
+    },
+    {
+      "iso3": "SVN",
+      "name": "Slovenia",
+      "population": 1008400.0,
+      "avg_exposure": 4.7,
+      "has_dedicated": false,
+      "avg_exposure_ilostat": 5.3,
+      "has_eu_data": true,
+      "gdp_per_capita": 32660,
+      "services_pct_gdp": 57.9
+    },
+    {
+      "iso3": "LVA",
+      "name": "Latvia",
+      "population": 896800.0,
+      "avg_exposure": 4.8,
+      "has_dedicated": false,
+      "avg_exposure_ilostat": 5.3,
+      "has_eu_data": true,
+      "gdp_per_capita": 22710,
+      "services_pct_gdp": 63.9
+    },
+    {
+      "iso3": "BHR",
+      "name": "Bahrain",
+      "population": 738100.0,
+      "avg_exposure": 4.9,
+      "has_dedicated": false,
+      "gdp_per_capita": 29290,
+      "services_pct_gdp": 51.9
+    },
+    {
+      "iso3": "LSO",
+      "name": "Lesotho",
+      "population": 730700.0,
+      "avg_exposure": 4.8,
+      "has_dedicated": false,
+      "gdp_per_capita": 916,
+      "services_pct_gdp": 50.6
+    },
+    {
+      "iso3": "MKD",
+      "name": "North Macedonia",
+      "population": 694500.0,
+      "avg_exposure": 5.1,
+      "has_dedicated": false,
+      "gdp_per_capita": 8674,
+      "services_pct_gdp": 56.9
+    },
+    {
+      "iso3": "EST",
+      "name": "Estonia",
+      "population": 694100.0,
+      "avg_exposure": 4.9,
+      "has_dedicated": false,
+      "avg_exposure_ilostat": 5.3,
+      "has_eu_data": true,
+      "gdp_per_capita": 30264,
+      "services_pct_gdp": 65.1
+    },
+    {
+      "iso3": "GAB",
+      "name": "Gabon",
+      "population": 669000.0,
+      "avg_exposure": 4.9,
+      "has_dedicated": false,
+      "gdp_per_capita": 10266,
+      "services_pct_gdp": 43.3
+    },
+    {
+      "iso3": "NAM",
+      "name": "Namibia",
+      "population": 622500.0,
+      "avg_exposure": 5.1,
+      "has_dedicated": false,
+      "gdp_per_capita": 4188,
+      "services_pct_gdp": 53.3
+    },
+    {
+      "iso3": "TTO",
+      "name": "Trinidad and Tobago",
+      "population": 605100.0,
+      "avg_exposure": 5.1,
+      "has_dedicated": false,
+      "gdp_per_capita": 18308,
+      "services_pct_gdp": 60.3
+    },
+    {
+      "iso3": "MUS",
+      "name": "Mauritius",
+      "population": 582000.0,
+      "avg_exposure": 5.3,
+      "has_dedicated": false,
+      "gdp_per_capita": 12186,
+      "services_pct_gdp": 67.1
+    },
+    {
+      "iso3": "GNB",
+      "name": "Guinea-Bissau",
+      "population": 573600.0,
+      "avg_exposure": 4.1,
+      "has_dedicated": false,
+      "gdp_per_capita": 988,
+      "services_pct_gdp": 42.1
+    },
+    {
+      "iso3": "BWA",
+      "name": "Botswana",
+      "population": 541100.0,
+      "avg_exposure": 5.3,
+      "has_dedicated": false,
+      "gdp_per_capita": 7826,
+      "services_pct_gdp": 59.2
+    },
+    {
+      "iso3": "CYP",
+      "name": "Cyprus",
+      "population": 474100.0,
+      "avg_exposure": 4.9,
+      "has_dedicated": false,
+      "avg_exposure_ilostat": 5.4,
+      "has_eu_data": true,
+      "gdp_per_capita": 36624,
+      "services_pct_gdp": 76.2
+    },
+    {
+      "iso3": "GMB",
+      "name": "Gambia",
+      "population": 470200.0,
+      "avg_exposure": 4.7,
+      "has_dedicated": false,
+      "gdp_per_capita": 883,
+      "services_pct_gdp": 55.0
+    },
+    {
+      "iso3": "MAC",
+      "name": "Macao, China",
+      "population": 413800.0,
+      "avg_exposure": 5.9,
+      "has_dedicated": false,
+      "gdp_per_capita": 67216,
+      "services_pct_gdp": 90.9
+    },
+    {
+      "iso3": "TLS",
+      "name": "Timor-Leste",
+      "population": 386300.0,
+      "avg_exposure": 5.1,
+      "has_dedicated": false,
+      "gdp_per_capita": 1502,
+      "services_pct_gdp": 61.0
+    },
+    {
+      "iso3": "FJI",
+      "name": "Fiji",
+      "population": 366700.0,
+      "avg_exposure": 5.0,
+      "has_dedicated": false,
+      "gdp_per_capita": 6688,
+      "services_pct_gdp": 56.2
+    },
+    {
+      "iso3": "BTN",
+      "name": "Bhutan",
+      "population": 334700.0,
+      "avg_exposure": 4.9,
+      "has_dedicated": false,
+      "gdp_per_capita": 3831,
+      "services_pct_gdp": 52.8
+    },
+    {
+      "iso3": "LUX",
+      "name": "Luxembourg",
+      "population": 306900.0,
+      "avg_exposure": 5.2,
+      "has_dedicated": false,
+      "avg_exposure_ilostat": 5.7,
+      "has_eu_data": true,
+      "gdp_per_capita": 133231,
+      "services_pct_gdp": 81.8
+    },
+    {
+      "iso3": "MLT",
+      "name": "Malta",
+      "population": 299900.0,
+      "avg_exposure": 5.1,
+      "has_dedicated": false,
+      "avg_exposure_ilostat": 5.4,
+      "has_eu_data": true,
+      "gdp_per_capita": 40906,
+      "services_pct_gdp": 81.7
+    },
+    {
+      "iso3": "SWZ",
+      "name": "Eswatini",
+      "population": 277200.0,
+      "avg_exposure": 4.7,
+      "has_dedicated": false,
+      "gdp_per_capita": 3756,
+      "services_pct_gdp": 51.9
+    },
+    {
+      "iso3": "MDV",
+      "name": "Maldives",
+      "population": 256800.0,
+      "avg_exposure": 5.5,
+      "has_dedicated": false,
+      "gdp_per_capita": 12588,
+      "services_pct_gdp": 70.8
+    },
+    {
+      "iso3": "BRN",
+      "name": "Brunei Darussalam",
+      "population": 256000.0,
+      "avg_exposure": 5.2,
+      "has_dedicated": false,
+      "gdp_per_capita": 32891,
+      "services_pct_gdp": 38.8
+    },
+    {
+      "iso3": "MNE",
+      "name": "Montenegro",
+      "population": 242200.0,
+      "avg_exposure": 5.2,
+      "has_dedicated": false,
+      "gdp_per_capita": 12260,
+      "services_pct_gdp": 64.0
+    },
+    {
+      "iso3": "ESH",
+      "name": "Western Sahara",
+      "population": 237500.0,
+      "avg_exposure": 4.8,
+      "has_dedicated": false
+    },
+    {
+      "iso3": "GUY",
+      "name": "Guyana",
+      "population": 234900.0,
+      "avg_exposure": 5.1,
+      "has_dedicated": false,
+      "gdp_per_capita": 20474,
+      "services_pct_gdp": 18.8
+    },
+    {
+      "iso3": "SUR",
+      "name": "Suriname",
+      "population": 234600.0,
+      "avg_exposure": 5.0,
+      "has_dedicated": false,
+      "gdp_per_capita": 5522,
+      "services_pct_gdp": 48.8
+    },
+    {
+      "iso3": "BHS",
+      "name": "Bahamas",
+      "population": 211800.0,
+      "avg_exposure": 5.1,
+      "has_dedicated": false,
+      "gdp_per_capita": 38232,
+      "services_pct_gdp": 78.6
+    },
+    {
+      "iso3": "ISL",
+      "name": "Iceland",
+      "population": 211700.0,
+      "avg_exposure": 5.5,
+      "has_dedicated": false,
+      "gdp_per_capita": 82139,
+      "services_pct_gdp": 65.4
+    },
+    {
+      "iso3": "CPV",
+      "name": "Cabo Verde",
+      "population": 168700.0,
+      "avg_exposure": 5.0,
+      "has_dedicated": false,
+      "gdp_per_capita": 4795,
+      "services_pct_gdp": 68.9
+    },
+    {
+      "iso3": "BLZ",
+      "name": "Belize",
+      "population": 160200.0,
+      "avg_exposure": 5.1,
+      "has_dedicated": false,
+      "gdp_per_capita": 7425,
+      "services_pct_gdp": 62.1
+    },
+    {
+      "iso3": "DJI",
+      "name": "Djibouti",
+      "population": 155800.0,
+      "avg_exposure": 4.6,
+      "has_dedicated": false,
+      "gdp_per_capita": 3381,
+      "services_pct_gdp": 77.1
+    },
+    {
+      "iso3": "BRB",
+      "name": "Barbados",
+      "population": 137400.0,
+      "avg_exposure": 5.3,
+      "has_dedicated": false,
+      "gdp_per_capita": 25584,
+      "services_pct_gdp": 75.5
+    },
+    {
+      "iso3": "COM",
+      "name": "Comoros",
+      "population": 127000.0,
+      "avg_exposure": 4.8,
+      "has_dedicated": false,
+      "gdp_per_capita": 1560,
+      "services_pct_gdp": 50.6
+    },
+    {
+      "iso3": "GNQ",
+      "name": "Equatorial Guinea",
+      "population": 125100.0,
+      "avg_exposure": 4.8,
+      "has_dedicated": false,
+      "gdp_per_capita": 6678,
+      "services_pct_gdp": 50.4
+    },
+    {
+      "iso3": "VUT",
+      "name": "Vanuatu",
+      "population": 88700.0,
+      "avg_exposure": 4.6,
+      "has_dedicated": false,
+      "gdp_per_capita": 3483
+    },
+    {
+      "iso3": "WSM",
+      "name": "Samoa",
+      "population": 52400.0,
+      "avg_exposure": 5.0,
+      "has_dedicated": false,
+      "gdp_per_capita": 4823,
+      "services_pct_gdp": 70.7
+    },
+    {
+      "iso3": "STP",
+      "name": "Sao Tome and Principe",
+      "population": 31100.0,
+      "avg_exposure": 4.5,
+      "has_dedicated": false,
+      "gdp_per_capita": 2991,
+      "services_pct_gdp": 77.6
+    },
+    {
+      "iso3": "PLW",
+      "name": "Palau",
+      "population": 10500.0,
+      "avg_exposure": 5.4,
+      "has_dedicated": false,
+      "gdp_per_capita": 15611,
+      "services_pct_gdp": 74.8
+    }
+  ],
+  "top10_most_exposed": [
+    {
+      "rank": 1,
+      "iso3": "SGP",
+      "name": "Singapore",
+      "avg_exposure": 5.9,
+      "workers_millions": 3.1,
+      "has_dedicated": false
+    },
+    {
+      "rank": 2,
+      "iso3": "HKG",
+      "name": "Hong Kong, China",
+      "avg_exposure": 5.8,
+      "workers_millions": 3.8,
+      "has_dedicated": false
+    },
+    {
+      "rank": 3,
+      "iso3": "JPN",
+      "name": "Japan",
+      "avg_exposure": 5.5,
+      "workers_millions": 68.1,
+      "has_dedicated": false
+    },
+    {
+      "rank": 4,
+      "iso3": "KOR",
+      "name": "Republic of Korea",
+      "avg_exposure": 5.5,
+      "workers_millions": 28.8,
+      "has_dedicated": false
+    },
+    {
+      "rank": 5,
+      "iso3": "TWN",
+      "name": "Taiwan, China",
+      "avg_exposure": 5.5,
+      "workers_millions": 11.7,
+      "has_dedicated": false
+    },
+    {
+      "rank": 6,
+      "iso3": "ISR",
+      "name": "Israel",
+      "avg_exposure": 5.5,
+      "workers_millions": 4.3,
+      "has_dedicated": false
+    },
+    {
+      "rank": 7,
+      "iso3": "NZL",
+      "name": "New Zealand",
+      "avg_exposure": 5.5,
+      "workers_millions": 2.8,
+      "has_dedicated": false
+    },
+    {
+      "rank": 8,
+      "iso3": "GBR",
+      "name": "United Kingdom",
+      "avg_exposure": 5.4,
+      "workers_millions": 33.8,
+      "has_dedicated": true
+    },
+    {
+      "rank": 9,
+      "iso3": "CAN",
+      "name": "Canada",
+      "avg_exposure": 5.4,
+      "workers_millions": 20.8,
+      "has_dedicated": true
+    },
+    {
+      "rank": 10,
+      "iso3": "MYS",
+      "name": "Malaysia",
+      "avg_exposure": 5.4,
+      "workers_millions": 16.7,
+      "has_dedicated": false
+    }
+  ],
+  "top10_least_exposed": [
+    {
+      "rank": 1,
+      "iso3": "ERI",
+      "name": "Eritrea",
+      "avg_exposure": 3.7,
+      "workers_millions": 1.6,
+      "has_dedicated": false
+    },
+    {
+      "rank": 2,
+      "iso3": "MDG",
+      "name": "Madagascar",
+      "avg_exposure": 4.0,
+      "workers_millions": 16.1,
+      "has_dedicated": false
+    },
+    {
+      "rank": 3,
+      "iso3": "ROU",
+      "name": "Romania",
+      "avg_exposure": 4.0,
+      "workers_millions": 7.8,
+      "has_dedicated": false
+    },
+    {
+      "rank": 4,
+      "iso3": "MAR",
+      "name": "Morocco",
+      "avg_exposure": 4.1,
+      "workers_millions": 11.4,
+      "has_dedicated": false
+    },
+    {
+      "rank": 5,
+      "iso3": "MRT",
+      "name": "Mauritania",
+      "avg_exposure": 4.1,
+      "workers_millions": 1.1,
+      "has_dedicated": false
+    },
+    {
+      "rank": 6,
+      "iso3": "UGA",
+      "name": "Uganda",
+      "avg_exposure": 4.2,
+      "workers_millions": 21.6,
+      "has_dedicated": false
+    },
+    {
+      "rank": 7,
+      "iso3": "AFG",
+      "name": "Afghanistan",
+      "avg_exposure": 4.2,
+      "workers_millions": 7.9,
+      "has_dedicated": false
+    },
+    {
+      "rank": 8,
+      "iso3": "YEM",
+      "name": "Yemen",
+      "avg_exposure": 4.2,
+      "workers_millions": 5.5,
+      "has_dedicated": false
+    },
+    {
+      "rank": 9,
+      "iso3": "TCD",
+      "name": "Chad",
+      "avg_exposure": 4.2,
+      "workers_millions": 4.4,
+      "has_dedicated": false
+    },
+    {
+      "rank": 10,
+      "iso3": "SOM",
+      "name": "Somalia",
+      "avg_exposure": 4.2,
+      "workers_millions": 3.5,
+      "has_dedicated": false
+    }
+  ],
+  "score_distribution": [
+    {
+      "bucket": 3.5,
+      "label": "3.5",
+      "count": 1
+    },
+    {
+      "bucket": 4.0,
+      "label": "4.0",
+      "count": 11
+    },
+    {
+      "bucket": 4.5,
+      "label": "4.5",
+      "count": 51
+    },
+    {
+      "bucket": 5.0,
+      "label": "5.0",
+      "count": 57
+    },
+    {
+      "bucket": 5.5,
+      "label": "5.5",
+      "count": 52
+    },
+    {
+      "bucket": 6.0,
+      "label": "6.0",
+      "count": 4
+    }
+  ],
+  "isco_exposure_breakdown": [
+    {
+      "code": "4",
+      "name": "Clerical support workers",
+      "exposure": 8.0,
+      "archetype": "Data entry, bookkeeping, secretarial"
+    },
+    {
+      "code": "2",
+      "name": "Professionals",
+      "exposure": 6.6,
+      "archetype": "Engineers, doctors, teachers, lawyers"
+    },
+    {
+      "code": "1",
+      "name": "Managers",
+      "exposure": 6.1,
+      "archetype": "CEOs, department heads, operations managers"
+    },
+    {
+      "code": "3",
+      "name": "Technicians & associates",
+      "exposure": 5.8,
+      "archetype": "Technicians, sales agents, admin assistants"
+    },
+    {
+      "code": "5",
+      "name": "Service & sales workers",
+      "exposure": 4.3,
+      "archetype": "Retail, hospitality, personal care, security"
+    },
+    {
+      "code": "8",
+      "name": "Machine operators",
+      "exposure": 4.1,
+      "archetype": "Drivers, factory operators, assemblers"
+    },
+    {
+      "code": "0",
+      "name": "Armed forces",
+      "exposure": 4.0,
+      "archetype": "Military personnel"
+    },
+    {
+      "code": "6",
+      "name": "Agricultural workers",
+      "exposure": 2.9,
+      "archetype": "Farmers, fishers, forestry workers"
+    },
+    {
+      "code": "7",
+      "name": "Craft & trades workers",
+      "exposure": 2.3,
+      "archetype": "Electricians, plumbers, carpenters, welders"
+    },
+    {
+      "code": "9",
+      "name": "Elementary occupations",
+      "exposure": 1.8,
+      "archetype": "Cleaners, labourers, food prep helpers"
+    }
+  ],
+  "at_stake": {
+    "threshold": 7,
+    "threshold_label": "High exposure (score 7+)",
+    "global_estimate": {
+      "at_risk_workers": 413389433,
+      "total_workers": 2289590700,
+      "at_risk_pct": 18.1,
+      "note": "Global estimate uses EU occupational patterns to estimate what proportion of workers within each broad ISCO group are in high-exposure sub-groups."
+    },
+    "by_dedicated_dataset": [
+      {
+        "id": "us",
+        "label": "United States",
+        "flag": "🇺🇸",
+        "at_risk_workers": 49009400,
+        "total_workers": 143066500,
+        "at_risk_pct": 34.3
+      },
+      {
+        "id": "uk",
+        "label": "United Kingdom",
+        "flag": "🇬🇧",
+        "at_risk_workers": 8976000,
+        "total_workers": 23123000,
+        "at_risk_pct": 38.8
+      },
+      {
+        "id": "ca",
+        "label": "Canada",
+        "flag": "🇨🇦",
+        "at_risk_workers": 3829030,
+        "total_workers": 9379415,
+        "at_risk_pct": 40.8
+      },
+      {
+        "id": "au",
+        "label": "Australia",
+        "flag": "🇦🇺",
+        "at_risk_workers": 5374300,
+        "total_workers": 14093000,
+        "at_risk_pct": 38.1
+      },
+      {
+        "id": "eu",
+        "label": "European Union",
+        "flag": "🇪🇺",
+        "at_risk_workers": 47743500,
+        "total_workers": 203303300,
+        "at_risk_pct": 23.5
+      }
+    ],
+    "top10_by_absolute": [
+      {
+        "iso3": "CHN",
+        "name": "China",
+        "total_workers": 500955100,
+        "at_risk_workers": 81615432,
+        "at_risk_pct": 16.3,
+        "has_dedicated": false
+      },
+      {
+        "iso3": "USA",
+        "name": "United States of America",
+        "total_workers": 150578800,
+        "at_risk_workers": 43973746,
+        "at_risk_pct": 29.2,
+        "has_dedicated": true
+      },
+      {
+        "iso3": "IND",
+        "name": "India",
+        "total_workers": 314067700,
+        "at_risk_workers": 32738165,
+        "at_risk_pct": 10.4,
+        "has_dedicated": false
+      },
+      {
+        "iso3": "BRA",
+        "name": "Brazil",
+        "total_workers": 80367600,
+        "at_risk_workers": 18380651,
+        "at_risk_pct": 22.9,
+        "has_dedicated": false
+      },
+      {
+        "iso3": "JPN",
+        "name": "Japan",
+        "total_workers": 55801400,
+        "at_risk_workers": 16989635,
+        "at_risk_pct": 30.4,
+        "has_dedicated": false
+      },
+      {
+        "iso3": "IDN",
+        "name": "Indonesia",
+        "total_workers": 91331800,
+        "at_risk_workers": 12950428,
+        "at_risk_pct": 14.2,
+        "has_dedicated": false
+      },
+      {
+        "iso3": "RUS",
+        "name": "Russian Federation",
+        "total_workers": 56376800,
+        "at_risk_workers": 12821517,
+        "at_risk_pct": 22.7,
+        "has_dedicated": false
+      },
+      {
+        "iso3": "DEU",
+        "name": "Germany",
+        "total_workers": 36139800,
+        "at_risk_workers": 10130403,
+        "at_risk_pct": 28.0,
+        "has_dedicated": false
+      },
+      {
+        "iso3": "GBR",
+        "name": "United Kingdom",
+        "total_workers": 31116600,
+        "at_risk_workers": 8287509,
+        "at_risk_pct": 26.6,
+        "has_dedicated": true
+      },
+      {
+        "iso3": "MEX",
+        "name": "Mexico",
+        "total_workers": 43055300,
+        "at_risk_workers": 7566716,
+        "at_risk_pct": 17.6,
+        "has_dedicated": false
+      }
+    ],
+    "top10_by_percentage": [
+      {
+        "iso3": "HKG",
+        "name": "Hong Kong, China",
+        "total_workers": 3143600,
+        "at_risk_workers": 1001954,
+        "at_risk_pct": 31.9,
+        "has_dedicated": false
+      },
+      {
+        "iso3": "SGP",
+        "name": "Singapore",
+        "total_workers": 2788000,
+        "at_risk_workers": 860774,
+        "at_risk_pct": 30.9,
+        "has_dedicated": false
+      },
+      {
+        "iso3": "JPN",
+        "name": "Japan",
+        "total_workers": 55801400,
+        "at_risk_workers": 16989635,
+        "at_risk_pct": 30.4,
+        "has_dedicated": false
+      },
+      {
+        "iso3": "TWN",
+        "name": "Taiwan, China",
+        "total_workers": 11121600,
+        "at_risk_workers": 3299659,
+        "at_risk_pct": 29.7,
+        "has_dedicated": false
+      },
+      {
+        "iso3": "NLD",
+        "name": "Netherlands",
+        "total_workers": 8760500,
+        "at_risk_workers": 2604663,
+        "at_risk_pct": 29.7,
+        "has_dedicated": false
+      },
+      {
+        "iso3": "CHE",
+        "name": "Switzerland",
+        "total_workers": 4526200,
+        "at_risk_workers": 1325378,
+        "at_risk_pct": 29.3,
+        "has_dedicated": false
+      },
+      {
+        "iso3": "USA",
+        "name": "United States of America",
+        "total_workers": 150578800,
+        "at_risk_workers": 43973746,
+        "at_risk_pct": 29.2,
+        "has_dedicated": true
+      },
+      {
+        "iso3": "KOR",
+        "name": "Republic of Korea",
+        "total_workers": 24770600,
+        "at_risk_workers": 7002413,
+        "at_risk_pct": 28.3,
+        "has_dedicated": false
+      },
+      {
+        "iso3": "DEU",
+        "name": "Germany",
+        "total_workers": 36139800,
+        "at_risk_workers": 10130403,
+        "at_risk_pct": 28.0,
+        "has_dedicated": false
+      },
+      {
+        "iso3": "BEL",
+        "name": "Belgium",
+        "total_workers": 4583800,
+        "at_risk_workers": 1265735,
+        "at_risk_pct": 27.6,
+        "has_dedicated": false
+      }
+    ],
+    "top_us_occupations_at_risk": [
+      {
+        "title": "Secretaries and administrative assistants",
+        "slug": "secretaries-and-administrative-assistants",
+        "jobs": 3453100,
+        "exposure": 8
+      },
+      {
+        "title": "Cashiers",
+        "slug": "cashiers",
+        "jobs": 3157200,
+        "exposure": 7
+      },
+      {
+        "title": "Customer service representatives",
+        "slug": "customer-service-representatives",
+        "jobs": 2814000,
+        "exposure": 9
+      },
+      {
+        "title": "General office clerks",
+        "slug": "general-office-clerks",
+        "jobs": 2646000,
+        "exposure": 9
+      },
+      {
+        "title": "Software developers, quality assurance analysts, and testers",
+        "slug": "software-developers",
+        "jobs": 1895500,
+        "exposure": 9
+      },
+      {
+        "title": "Wholesale and manufacturing sales representatives",
+        "slug": "wholesale-and-manufacturing-sales-representatives",
+        "jobs": 1613600,
+        "exposure": 7
+      },
+      {
+        "title": "Bookkeeping, accounting, and auditing clerks",
+        "slug": "bookkeeping-accounting-and-auditing-clerks",
+        "jobs": 1613400,
+        "exposure": 9
+      },
+      {
+        "title": "Accountants and auditors",
+        "slug": "accountants-and-auditors",
+        "jobs": 1579800,
+        "exposure": 8
+      },
+      {
+        "title": "Postsecondary teachers",
+        "slug": "postsecondary-teachers",
+        "jobs": 1415600,
+        "exposure": 7
+      },
+      {
+        "title": "Information clerks",
+        "slug": "information-clerks",
+        "jobs": 1336600,
+        "exposure": 7
+      },
+      {
+        "title": "Material recording clerks",
+        "slug": "material-recording-clerks",
+        "jobs": 1300800,
+        "exposure": 7
+      },
+      {
+        "title": "Financial clerks",
+        "slug": "financial-clerks",
+        "jobs": 1193000,
+        "exposure": 9
+      },
+      {
+        "title": "High school teachers",
+        "slug": "high-school-teachers",
+        "jobs": 1094500,
+        "exposure": 7
+      },
+      {
+        "title": "Management analysts",
+        "slug": "management-analysts",
+        "jobs": 1075100,
+        "exposure": 7
+      },
+      {
+        "title": "Project management specialists",
+        "slug": "project-management-specialists",
+        "jobs": 1046300,
+        "exposure": 7
+      }
+    ],
+    "at_stake_text": "Across the globe, an estimated 413 million workers are in occupations with high AI exposure (score 7+). But this figure, based on broad occupation groups, is conservative. In the US, UK, Canada, and Australia, where we have detailed occupation-level data, 35-41% of workers are in high-exposure jobs, nearly double the 18% global estimate. The largest at-risk workforces by absolute numbers are China (82 million), the US (49 million), and the EU (48 million). The most exposed occupations are secretaries, cashiers, customer service representatives, office clerks, and software developers.",
+    "fine_grained_caveat": "The global estimate of 18.1% is derived from broad ISCO occupation groups and likely understates true exposure. In countries with fine-grained data, the at-risk share is significantly higher: US 34.3%, UK 38.8%, Canada 40.8%, Australia 38.1%. This is because broad groups average high-exposure and low-exposure occupations together, masking the true distribution. If the fine-grained pattern (~35–41%) were to hold globally, the number of highly exposed workers would be closer to 800 million to 1 billion."
+  },
+  "structural_insight": "AI exposure is fundamentally shaped by economic structure. The most exposed countries are advanced service economies (Singapore, Hong Kong, Japan, South Korea), where large professional and clerical workforces drive up the average. At the other end, agriculture and manual-trade-heavy economies cluster around 4.0-4.5. But the distribution is tight: 160 of 176 countries fall between 4.5 and 5.5. The real variation lies not between countries, but within them, between the clerical worker scored at 8.0 and the tradesperson at 2.3.",
+  "economic_context": {
+    "correlations": {
+      "exposure_vs_log_gdp_per_capita": 0.839,
+      "exposure_vs_services_pct_gdp": 0.621,
+      "interpretation": "AI exposure correlates strongly with national wealth (r=0.84 vs log GDP per capita) and moderately with services sector share (r=0.62). Wealthier, more service-oriented economies have systematically higher exposure."
+    },
+    "gdp_at_risk": {
+      "global_total_trillions": 10.2,
+      "note": "Rough proxy: at-risk workers × GDP per capita. Not a precise wage bill, but directionally indicates the economic weight sitting in high-exposure occupations.",
+      "top10_by_gdp_at_risk": [
+        {
+          "iso3": "USA",
+          "name": "United States of America",
+          "gdp_per_capita": 82035,
+          "at_risk_workers": 43973746,
+          "at_risk_pct": 29.2,
+          "gdp_at_risk_billions": 3607.4,
+          "services_pct": 77.6
+        },
+        {
+          "iso3": "CHN",
+          "name": "China",
+          "gdp_per_capita": 12541,
+          "at_risk_workers": 81615432,
+          "at_risk_pct": 16.3,
+          "gdp_at_risk_billions": 1023.5,
+          "services_pct": 54.6
+        },
+        {
+          "iso3": "JPN",
+          "name": "Japan",
+          "gdp_per_capita": 33836,
+          "at_risk_workers": 16989635,
+          "at_risk_pct": 30.4,
+          "gdp_at_risk_billions": 574.9,
+          "services_pct": 69.8
+        },
+        {
+          "iso3": "DEU",
+          "name": "Germany",
+          "gdp_per_capita": 54777,
+          "at_risk_workers": 10130403,
+          "at_risk_pct": 28.0,
+          "gdp_at_risk_billions": 554.9,
+          "services_pct": 63.6
+        },
+        {
+          "iso3": "GBR",
+          "name": "United Kingdom",
+          "gdp_per_capita": 48866,
+          "at_risk_workers": 8287509,
+          "at_risk_pct": 26.6,
+          "gdp_at_risk_billions": 405.0,
+          "services_pct": 72.9
+        },
+        {
+          "iso3": "FRA",
+          "name": "France",
+          "gdp_per_capita": 44408,
+          "at_risk_workers": 6929697,
+          "at_risk_pct": 26.5,
+          "gdp_at_risk_billions": 307.7,
+          "services_pct": 70.6
+        },
+        {
+          "iso3": "CAN",
+          "name": "Canada",
+          "gdp_per_capita": 53247,
+          "at_risk_workers": 5117492,
+          "at_risk_pct": 26.8,
+          "gdp_at_risk_billions": 272.5,
+          "services_pct": 64.7
+        },
+        {
+          "iso3": "KOR",
+          "name": "Republic of Korea",
+          "gdp_per_capita": 32422,
+          "at_risk_workers": 7002413,
+          "at_risk_pct": 28.3,
+          "gdp_at_risk_billions": 227.0,
+          "services_pct": 57.7
+        },
+        {
+          "iso3": "AUS",
+          "name": "Australia",
+          "gdp_per_capita": 65058,
+          "at_risk_workers": 3122530,
+          "at_risk_pct": 24.5,
+          "gdp_at_risk_billions": 203.1,
+          "services_pct": 63.6
+        },
+        {
+          "iso3": "ITA",
+          "name": "Italy",
+          "gdp_per_capita": 39277,
+          "at_risk_workers": 5071385,
+          "at_risk_pct": 25.4,
+          "gdp_at_risk_billions": 199.2,
+          "services_pct": 64.3
+        }
+      ]
+    },
+    "economic_insight": "The economic value concentrated in high-exposure jobs is staggering. Using GDP per capita as a proxy, roughly $10 trillion in economic output sits in occupations scoring 7 or above, equivalent to about 10% of global GDP. The US alone accounts for $3607B, followed by China ($1024B) and Japan ($575B). This reveals a core tension: the most economically valuable work is also the most exposed to AI."
+  },
+  "complementarity": {
+    "description": "AI Complementarity measures whether AI augments or displaces a worker. Score 1-10: 1-3 = displacement (AI replaces), 4-6 = mixed, 7-10 = augmentation (AI amplifies).",
+    "total_occupations": 342,
+    "avg_complementarity": 4.9,
+    "quadrants": {
+      "ai_supercharged": {
+        "label": "AI-Supercharged",
+        "description": "High exposure + high complementarity: AI makes these workers dramatically more productive",
+        "total_jobs": 17270700,
+        "count": 69,
+        "top_occupations": [
+          {
+            "slug": "software-developers",
+            "title": "Software developers, quality assurance analysts, and testers",
+            "exposure": 9,
+            "complementarity": 9,
+            "jobs": 1895500
+          },
+          {
+            "slug": "postsecondary-teachers",
+            "title": "Postsecondary teachers",
+            "exposure": 7,
+            "complementarity": 7,
+            "jobs": 1415600
+          },
+          {
+            "slug": "high-school-teachers",
+            "title": "High school teachers",
+            "exposure": 7,
+            "complementarity": 7,
+            "jobs": 1094500
+          },
+          {
+            "slug": "management-analysts",
+            "title": "Management analysts",
+            "exposure": 7,
+            "complementarity": 7,
+            "jobs": 1075100
+          },
+          {
+            "slug": "project-management-specialists",
+            "title": "Project management specialists",
+            "exposure": 7,
+            "complementarity": 7,
+            "jobs": 1046300
+          },
+          {
+            "slug": "market-research-analysts",
+            "title": "Market research analysts",
+            "exposure": 9,
+            "complementarity": 7,
+            "jobs": 941700
+          },
+          {
+            "slug": "financial-managers",
+            "title": "Financial managers",
+            "exposure": 7,
+            "complementarity": 8,
+            "jobs": 868600
+          },
+          {
+            "slug": "lawyers",
+            "title": "Lawyers",
+            "exposure": 8,
+            "complementarity": 8,
+            "jobs": 864800
+          },
+          {
+            "slug": "computer-and-information-systems-managers",
+            "title": "Computer and information systems managers",
+            "exposure": 7,
+            "complementarity": 8,
+            "jobs": 667100
+          },
+          {
+            "slug": "sales-managers",
+            "title": "Sales managers",
+            "exposure": 7,
+            "complementarity": 7,
+            "jobs": 619500
+          }
+        ]
+      },
+      "at_risk": {
+        "label": "At-Risk",
+        "description": "High exposure + low complementarity: AI directly replaces core tasks with little augmentation benefit",
+        "total_jobs": 15908200,
+        "count": 16,
+        "top_occupations": [
+          {
+            "slug": "cashiers",
+            "title": "Cashiers",
+            "exposure": 7,
+            "complementarity": 1,
+            "jobs": 3157200
+          },
+          {
+            "slug": "customer-service-representatives",
+            "title": "Customer service representatives",
+            "exposure": 9,
+            "complementarity": 2,
+            "jobs": 2814000
+          },
+          {
+            "slug": "general-office-clerks",
+            "title": "General office clerks",
+            "exposure": 9,
+            "complementarity": 3,
+            "jobs": 2646000
+          },
+          {
+            "slug": "bookkeeping-accounting-and-auditing-clerks",
+            "title": "Bookkeeping, accounting, and auditing clerks",
+            "exposure": 9,
+            "complementarity": 2,
+            "jobs": 1613400
+          },
+          {
+            "slug": "information-clerks",
+            "title": "Information clerks",
+            "exposure": 7,
+            "complementarity": 2,
+            "jobs": 1336600
+          },
+          {
+            "slug": "material-recording-clerks",
+            "title": "Material recording clerks",
+            "exposure": 7,
+            "complementarity": 2,
+            "jobs": 1300800
+          },
+          {
+            "slug": "financial-clerks",
+            "title": "Financial clerks",
+            "exposure": 9,
+            "complementarity": 2,
+            "jobs": 1193000
+          },
+          {
+            "slug": "receptionists",
+            "title": "Receptionists",
+            "exposure": 7,
+            "complementarity": 2,
+            "jobs": 1007200
+          },
+          {
+            "slug": "tellers",
+            "title": "Tellers",
+            "exposure": 7,
+            "complementarity": 2,
+            "jobs": 347400
+          },
+          {
+            "slug": "medical-records-and-health-information-technicians",
+            "title": "Medical records specialists",
+            "exposure": 9,
+            "complementarity": 3,
+            "jobs": 194800
+          }
+        ]
+      },
+      "mixed": {
+        "label": "Mixed Impact",
+        "description": "Moderate exposure or complementarity: some tasks augmented, some displaced",
+        "total_jobs": 56452900,
+        "count": 165,
+        "top_occupations": [
+          {
+            "slug": "retail-sales-workers",
+            "title": "Retail sales workers",
+            "exposure": 4,
+            "complementarity": 3,
+            "jobs": 4208800
+          },
+          {
+            "slug": "top-executives",
+            "title": "Top executives",
+            "exposure": 6,
+            "complementarity": 8,
+            "jobs": 4022200
+          },
+          {
+            "slug": "secretaries-and-administrative-assistants",
+            "title": "Secretaries and administrative assistants",
+            "exposure": 8,
+            "complementarity": 4,
+            "jobs": 3453100
+          },
+          {
+            "slug": "registered-nurses",
+            "title": "Registered nurses",
+            "exposure": 4,
+            "complementarity": 5,
+            "jobs": 3391000
+          },
+          {
+            "slug": "heavy-and-tractor-trailer-truck-drivers",
+            "title": "Heavy and tractor-trailer truck drivers",
+            "exposure": 5,
+            "complementarity": 3,
+            "jobs": 2235100
+          },
+          {
+            "slug": "wholesale-and-manufacturing-sales-representatives",
+            "title": "Wholesale and manufacturing sales representatives",
+            "exposure": 7,
+            "complementarity": 5,
+            "jobs": 1613600
+          },
+          {
+            "slug": "accountants-and-auditors",
+            "title": "Accountants and auditors",
+            "exposure": 8,
+            "complementarity": 6,
+            "jobs": 1579800
+          },
+          {
+            "slug": "kindergarten-and-elementary-school-teachers",
+            "title": "Kindergarten and elementary school teachers",
+            "exposure": 6,
+            "complementarity": 7,
+            "jobs": 1539800
+          },
+          {
+            "slug": "teacher-assistants",
+            "title": "Teacher assistants",
+            "exposure": 4,
+            "complementarity": 4,
+            "jobs": 1422800
+          },
+          {
+            "slug": "security-guards",
+            "title": "Security guards and gambling surveillance officers",
+            "exposure": 5,
+            "complementarity": 3,
+            "jobs": 1272400
+          }
+        ]
+      },
+      "ai_resistant": {
+        "label": "AI-Resistant",
+        "description": "Low exposure: physical, interpersonal, or environmental work that AI cannot easily touch",
+        "total_jobs": 53434700,
+        "count": 92,
+        "top_occupations": [
+          {
+            "slug": "hand-laborers-and-material-movers",
+            "title": "Hand laborers and material movers",
+            "exposure": 2,
+            "complementarity": 2,
+            "jobs": 6950000
+          },
+          {
+            "slug": "food-and-beverage-serving-and-related-workers",
+            "title": "Food and beverage serving and related workers",
+            "exposure": 3,
+            "complementarity": 2,
+            "jobs": 5030600
+          },
+          {
+            "slug": "home-health-aides-and-personal-care-aides",
+            "title": "Home health and personal care aides",
+            "exposure": 2,
+            "complementarity": 2,
+            "jobs": 4347700
+          },
+          {
+            "slug": "cooks",
+            "title": "Cooks",
+            "exposure": 3,
+            "complementarity": 2,
+            "jobs": 2805100
+          },
+          {
+            "slug": "janitors-and-building-cleaners",
+            "title": "Janitors and building cleaners",
+            "exposure": 1,
+            "complementarity": 2,
+            "jobs": 2447700
+          },
+          {
+            "slug": "waiters-and-waitresses",
+            "title": "Waiters and waitresses",
+            "exposure": 3,
+            "complementarity": 2,
+            "jobs": 2329700
+          },
+          {
+            "slug": "assemblers-and-fabricators",
+            "title": "Assemblers and fabricators",
+            "exposure": 3,
+            "complementarity": 2,
+            "jobs": 1885400
+          },
+          {
+            "slug": "construction-laborers-and-helpers",
+            "title": "Construction laborers and helpers",
+            "exposure": 1,
+            "complementarity": 2,
+            "jobs": 1649100
+          },
+          {
+            "slug": "general-maintenance-and-repair-workers",
+            "title": "General maintenance and repair workers",
+            "exposure": 2,
+            "complementarity": 3,
+            "jobs": 1629700
+          },
+          {
+            "slug": "delivery-truck-drivers-and-driver-sales-workers",
+            "title": "Delivery truck drivers and driver/sales workers",
+            "exposure": 3,
+            "complementarity": 3,
+            "jobs": 1531300
+          }
+        ]
+      }
+    },
+    "quadrant_insight": "The 2x2 of exposure and complementarity reveals the real story behind the headline numbers. Of the workers in high-exposure jobs (score 7+), roughly 17 million are in 'AI-supercharged' roles (software developers, engineers, scientists, lawyers) where AI makes them dramatically more productive. Another 16 million are in truly 'at-risk' roles (clerks, cashiers, transcriptionists, collectors) where AI directly substitutes their work. The distinction matters enormously for policy: the supercharged group needs retraining to use AI tools; the at-risk group needs pathways to entirely new careers."
+  }
+}

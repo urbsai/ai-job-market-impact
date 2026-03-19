@@ -1,0 +1,14 @@
+{
+  "intro": {
+    "tab": "summary",
+    "subtab": "intro",
+    "duration_estimate_seconds": 70,
+    "script": "How exposed is your job to AI? This project attempts to answer that question, not just for one country, but globally. It starts with Andrej Karpathy's scoring of 342 US occupations, each rated zero to ten based on how much of the work AI can already do. From that foundation, we mapped scores to equivalent occupations in the UK, Canada, Australia, the European Union, and 176 countries worldwide through ILO labor data. The headline number: an estimated 413 million workers globally hold jobs with high AI exposure, a score of seven or above. That's roughly one in five. But exposure alone doesn't tell you what happens next. So we added a second dimension: AI complementarity. This measures whether AI replaces a worker or makes them more productive. A cashier and a software developer might both score high on exposure, but the outcomes are completely different. One faces displacement. The other gets supercharged. Use the tabs below to explore the data by country, by occupation, and by category."
+  },
+  "analysis": {
+    "tab": "summary",
+    "subtab": "analysis",
+    "duration_estimate_seconds": 60,
+    "script": "Let's look at what the numbers actually tell us. Globally, 3.5 billion workers across 176 countries. The average exposure score is 4.7 out of ten, with 413 million in the high-exposure zone above seven. But here's the key insight. That 18 percent figure is almost certainly an undercount. In countries where we have detailed occupation-level data, the US, UK, Canada, and Australia, the real share of high-exposure workers is 34 to 41 percent. If that pattern holds globally, the true number could be closer to 800 million. Now layer in complementarity. Of the 49 million highly exposed US workers, 17 million are in roles where AI amplifies their work: software developers, lawyers, financial managers. Another 16 million are in roles where AI directly substitutes for what they do: cashiers, data entry clerks, telemarketers. Roughly equal numbers on opposite sides of the divide. That's the story the raw exposure score alone doesn't tell you."
+  }
+}
